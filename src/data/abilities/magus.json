@@ -34,37 +34,37 @@
     8506,
     672,
     797,
-	8473,
-	14410,
-	14411,
-	14412,
-	15100,
-	15101,
-	15102,
-	15115,
-	15116,
-	15117,
-	15124,
-	15125,
-	15126,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    8473,
+    14410,
+    14411,
+    14412,
+    15100,
+    15101,
+    15102,
+    15115,
+    15116,
+    15117,
+    15124,
+    15125,
+    15126,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -207,7 +207,7 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You surround yourself with daemonic protection, increasing your Armor by 644 for up to 1 hours.",
+      "description": "You surround yourself with daemonic protection, increasing your Armor by 560 for up to 1 hours.",
       "category": "Ability"
     },
     {
@@ -222,7 +222,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Deals 328 Spirit damage and reduces movement speed by 40% for 10 seconds.",
+      "description": "Deals 262 Spirit damage and reduces movement speed by 40% for 10 seconds.",
       "category": "Ability"
     },
     {
@@ -252,7 +252,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Whenever one of your spells hits an enemy, you have a 25% chance to regain 30 Action Points. This effect cannot occur more than once every 2 seconds.",
+      "description": "Whenever one of your spells hits an enemy, you have a 25% chance to regain 30 Action Points. This effect can not occur more than once every 2 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -282,7 +282,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Rend Winds and Flickering Red Fire are now undefendable.",
+      "description": "Rend Winds and Flickering Red Fire are now un-defendable.",
       "category": "CareerTactic"
     },
     {
@@ -297,7 +297,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -342,7 +342,7 @@
       "incant": "Instant cast",
       "cooldown": "15s cooldown",
       "note": "",
-      "description": "Horrifying images distract your opponent, causing them to deal only 50% damage against you for 15 seconds.  You will stop attacking when you use this ability, and the effect will fade if you attack someone that you have detaunted.",
+      "description": "Horrifying images distract your opponent, causing them to deal only 50% damage against you for 15 seconds. You will stop attacking when you use this ability, and the effect will fade if you attack someone that you have detaunted.",
       "category": "Ability"
     },
     {
@@ -372,7 +372,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Surge of Insanity will now cause an additional 345 damage over 6 seconds to all targets hit.",
+      "description": "Surge of Insanity will now cause an additional 246 damage over 6 seconds to all targets hit.",
       "category": "CareerTactic"
     },
     {
@@ -387,7 +387,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "Requires a summoned minion.",
-      "description": "You force so much power into your daemon that it explodes from within, dealing 370 Spirit damage to all targets within 30 feet, knocking them down for 3 seconds.",
+      "description": "You force so much power into your daemon that it explodes from within, dealing 337 Spirit damage to all targets within 30 feet, knocking them down for 3 seconds.",
       "category": "Ability"
     },
     {
@@ -477,7 +477,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1200 damage to your target, and staggers them for 15 seconds, preventing all actions until they take damage.",
+      "description": "Deals 1,200 damage to your target, and staggers them for 9 seconds, preventing all actions until they take damage.",
       "category": "Morale"
     },
     {
@@ -597,7 +597,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "A summoning wave passes over those within 30 feet of you, calling fourth tentacles to bind their movement for 10 seconds. There is a 50% chance of the root breaking with every hit.",
+      "description": "A summoning wave passes over those within 30 feet of you, calling fourth tentacles to bind their movement for 5 seconds. There is a 50% chance of the root breaking with every hit.",
       "category": "Ability"
     },
     {
@@ -627,7 +627,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Pink Horrors, Blue Horrors and Flamers of Tzeentch now have a 15% chance to taunt their targets with every attack. This enrages the target, interrupting any building actions and forces monsters to target your pet for 5 seconds. Taunted targets receive  20% more damage from your daemon. If your daemon is struck 3 times by their taunted target, taunt will be broken.",
+      "description": "Pink Horrors, Blue horrors and Flamers of Tzeentch now have a 15% chance to taunt their targets with every attack. This enrages the target, interrupting any building actions and forces monsters to target your pet for 5 seconds. Taunted targets receive 20% more damage from your daemon. If your daemon is struck 3 times by their taunted target, taunt will be broken.",
       "category": "CareerTactic"
     },
     {
@@ -642,7 +642,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1800 damage to all enemies within 30 feet, and knocks them away from you.",
+      "description": "Deals 1,800 damage to all enemies within 30 feet, and knocks them away from you.",
       "category": "Morale"
     },
     {
@@ -657,7 +657,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Any time you are attacked, there is a 25% chance that you will absorb up to 375 damage.<BR>This effect will not trigger more than once every 3 seconds.",
+      "description": "Any time you are attacked, there is a 25% chance that you will absorb up to 375 damage.<br>This effect will not trigger more than once every 3 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -687,8 +687,27 @@
       "incant": "2.0s cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You open a rift dealing 488 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
-      "category": "Ability"
+      "description": "You open a rift dealing 400 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You open a rift dealing 400 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 412 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 425 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 440 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 452 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 465 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 480 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 492 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 505 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 520 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 532 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 545 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 560 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 572 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 585 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds.",
+        "You open a rift dealing 600 Elemental damage and weakens the fabric of reality surrounding your target, disarming them for 3 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 8516,
@@ -717,8 +736,27 @@
       "incant": "3.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "An un-defendable bolt of far traveling force that inflicts 633 Elemental damage.",
-      "category": "Ability"
+      "description": "An un-defendable bolt of far traveling force that inflicts 500 Elemental damage.",
+      "category": "Ability",
+      "descriptions": [
+        "An un-defendable bolt of far traveling force that inflicts 500 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 516 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 532 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 550 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 566 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 582 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 600 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 616 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 632 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 650 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 666 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 682 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 700 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 716 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 732 Elemental damage.",
+        "An un-defendable bolt of far traveling force that inflicts 750 Elemental damage."
+      ],
+      "path": "a"
     },
     {
       "id": 8518,
@@ -732,7 +770,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases the critical hit rate of all Path of Havoc spells by 15%.",
+      "description": "Increases critical chance for all Path Of Havoc spells by 15%.",
       "category": "CareerTactic"
     },
     {
@@ -742,13 +780,32 @@
       "type": "Damaging",
       "spec": "Path of Changing",
       "minrank": "25",
-      "cost": "15 Action Points / Sec",
+      "cost": "30 Action Points / Sec",
       "range": "100ft range",
       "incant": "6.0s cast",
       "cooldown": "16s cooldown",
       "note": "",
-      "description": "A horrible torrent of energy that deals 387 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
-      "category": "Ability"
+      "description": "A horrible torrent of energy that deals 299 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+      "category": "Ability",
+      "descriptions": [
+        "A horrible torrent of energy that deals 299 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 308 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 319 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 328 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 339 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 348 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 359 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 368 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 379 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 388 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 399 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 408 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 418 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 428 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 438 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you.",
+        "A horrible torrent of energy that deals 448 Spirit damage every 2 seconds for 6 seconds. Victims killed while bathed in this flame will return 120 Action Points over 6 seconds to you."
+      ],
+      "path": "b"
     },
     {
       "id": 8533,
@@ -762,8 +819,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1596 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
-      "category": "Morale"
+      "description": "Deals 1,596 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+      "category": "Morale",
+      "descriptions": [
+        "Deals 1,596 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 1,638 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 1,698 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 1,752 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 1,800 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 1,854 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 1,914 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 1,962 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 2,016 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 2,070 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 2,118 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 2,178 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 2,232 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 2,280 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 2,334 damage over 10 seconds and removes 50 Action Points every 2 seconds.",
+        "Deals 2,394 damage over 10 seconds and removes 50 Action Points every 2 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 8519,
@@ -777,7 +853,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Pandemonium will now reapply its damage effect 50% of the time after it ends or is removed.",
+      "description": "Pandemonium will now reapply it's damage effect 50% of the time after it ends or is removed.",
       "category": "CareerTactic"
     },
     {
@@ -792,8 +868,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "Grows a seed inside your target dealing 435 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 183 Spirit damage to all targets within 20 feet.",
-      "category": "Ability"
+      "description": "Grows a seed inside your target dealing 335 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 166 Spirit damage to all targets within 20 feet.",
+      "category": "Ability",
+      "descriptions": [
+        "Grows a seed inside your target dealing 335 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 166 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 345 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 171 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 355 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 176 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 370 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 182 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 380 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 187 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 390 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 192 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 405 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 199 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 415 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 204 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 425 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 210 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 435 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 215 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 445 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 220 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 460 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 226 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 470 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 232 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 480 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 238 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 490 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 243 Spirit damage to all targets within 20 feet.",
+        "Grows a seed inside your target dealing 505 Spirit damage over 15 seconds. After this time expires or the target is killed, the seed will explode using the victims life force to deal 248 Spirit damage to all targets within 20 feet."
+      ],
+      "path": "b"
     },
     {
       "id": 8520,
@@ -817,13 +912,32 @@
       "type": "Damaging",
       "spec": "Path of Havoc",
       "minrank": "29",
-      "cost": "13 Action Points / Sec",
+      "cost": "25 Action Points / Sec",
       "range": "80ft range",
       "incant": "6.0s cast",
       "cooldown": "16s cooldown",
       "note": "",
-      "description": "Creates a great column of wind and flame that deals 243 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
-      "category": "Ability"
+      "description": "Creates a great column of wind and flame that deals 199 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+      "category": "Ability",
+      "descriptions": [
+        "Creates a great column of wind and flame that deals 199 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 206 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 212 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 219 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 226 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 232 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 239 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 246 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 252 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 259 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 266 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 272 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 279 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 285 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 292 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit.",
+        "Creates a great column of wind and flame that deals 299 Elemental damage every 2 seconds to all targets within 20 feet of the area for 6 seconds. This spell requires a high amount of concentration and you will be set back by .5 seconds whenever hit."
+      ],
+      "path": "a"
     },
     {
       "id": 8521,
@@ -837,7 +951,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases the critical hit rate of all Path of Changing spells by 15%.",
+      "description": "Increases critical chance for all Path Of Changing spells by 15%",
       "category": "CareerTactic"
     },
     {
@@ -852,8 +966,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "Summons a cloud of caustic mist that deals 79 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds  the cloud doubles in strength, dealing 146 Spirit damage and 10 seconds later will double in strength again, dealing 212 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
-      "category": "Ability"
+      "description": "Summons a cloud of caustic mist that deals 66 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 133 Spirit damage and 10 seconds later will double in strength again, dealing 199 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+      "category": "Ability",
+      "descriptions": [
+        "Summons a cloud of caustic mist that deals 66 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 133 Spirit damage and 10 seconds later will double in strength again, dealing 199 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 67 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 136 Spirit damage and 10 seconds later will double in strength again, dealing 206 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 70 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 140 Spirit damage and 10 seconds later will double in strength again, dealing 212 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 73 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 146 Spirit damage and 10 seconds later will double in strength again, dealing 219 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 74 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 150 Spirit damage and 10 seconds later will double in strength again, dealing 226 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 77 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 154 Spirit damage and 10 seconds later will double in strength again, dealing 232 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 79 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 159 Spirit damage and 10 seconds later will double in strength again, dealing 239 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 81 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 163 Spirit damage and 10 seconds later will double in strength again, dealing 246 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 83 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 167 Spirit damage and 10 seconds later will double in strength again, dealing 252 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 86 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 172 Spirit damage and 10 seconds later will double in strength again, dealing 259 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 87 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 176 Spirit damage and 10 seconds later will double in strength again, dealing 266 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 90 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 180 Spirit damage and 10 seconds later will double in strength again, dealing 272 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 93 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 186 Spirit damage and 10 seconds later will double in strength again, dealing 279 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 94 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 190 Spirit damage and 10 seconds later will double in strength again, dealing 285 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 97 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 194 Spirit damage and 10 seconds later will double in strength again, dealing 292 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage.",
+        "Summons a cloud of caustic mist that deals 99 Spirit damage every 2 seconds to targets within 20 feet of the summoning point. After 10 seconds the cloud doubles in strength, dealing 199 Spirit damage and 10 seconds later will double in strength again, dealing 299 Spirit damage.<br> If there are multiple Dissolving Mist in the same area only the highest level mist will deal damage."
+      ],
+      "path": "b"
     },
     {
       "id": 8534,
@@ -867,8 +1000,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1600 damage to all targets in a line in front of you up to 65 feet away.",
-      "category": "Morale"
+      "description": "Deals 1,600 damage to all targets in a line in front of you up to 65 feet away.",
+      "category": "Morale",
+      "descriptions": [
+        "Deals 1,600 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 1,648 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 1,704 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 1,760 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 1,808 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 1,864 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 1,920 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 1,968 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 2,024 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 2,080 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 2,128 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 2,184 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 2,240 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 2,288 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 2,344 damage to all targets in a line in front of you up to 65 feet away.",
+        "Deals 2,400 damage to all targets in a line in front of you up to 65 feet away."
+      ],
+      "path": "b"
     },
     {
       "id": 8509,
@@ -882,7 +1034,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "When you summon a daemon, it will restore 20 Action Points to everyone within 30 feet every 2 seconds.",
+      "description": "When you construct a Daemon, it will restore 20 Action Points to everyone within 30 feet every 2 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -897,8 +1049,27 @@
       "incant": "1.0s cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "Your disk emanates an aura of pain that inflicts 188 Spirit damage every 3 seconds for 9 seconds.",
-      "category": "Ability"
+      "description": "Your disk emanates an aura of pain that inflicts 166 Spirit damage every 3 seconds for 9 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Your disk emanates an aura of pain that inflicts 166 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 171 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 176 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 182 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 187 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 192 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 199 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 204 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 210 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 215 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 220 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 226 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 232 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 238 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 243 Spirit damage every 3 seconds for 9 seconds.",
+        "Your disk emanates an aura of pain that inflicts 248 Spirit damage every 3 seconds for 9 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 8524,
@@ -928,7 +1099,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "You summon and absorb orange flames to increase your Wounds by 150, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 232 Elemental damage from your flames.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You summon and absorb orange flames to increase your Wounds by 150, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 232 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 156, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 239 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 162, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 247 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 168, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 255 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 174, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 263 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 180, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 271 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 186, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 279 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 192, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 285 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 198, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 293 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 204, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 301 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 210, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 309 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 216, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 317 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 222, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 325 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 228, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 332 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 234, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 340 Elemental damage from your flames.",
+        "You summon and absorb orange flames to increase your Wounds by 240, increasing your total life for 20 seconds. During this time, any enemies striking you has a 25% chance to receive 348 Elemental damage from your flames."
+      ],
+      "path": "c"
     },
     {
       "id": 8523,
@@ -943,7 +1133,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 100 while it remains in this realm.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 100 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 104 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 108 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 112 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 116 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 120 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 124 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 128 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 132 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 136 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 140 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 144 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 148 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 152 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 156 while it remains in this realm.",
+        "Forms a pact with newly summoned daemons that increases both you and your daemon's Toughness by 160 while it remains in this realm."
+      ],
+      "path": "c"
     },
     {
       "id": 8499,
@@ -957,7 +1166,7 @@
       "incant": "1.0s cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "A rift in the warp is opened briefly, pulling up to six enemy players within 75 feet of the vortex towards its center and then snaring everyone within 30 feet a second later by 40% for 4 seconds. Monsters will be knocked down by the initial pull.",
+      "description": "A rift in the warp is opened briefly, pulling up to six enemy players within 75 feet of the vortex towards it's center and then snaring everyone within 30 feet a second later by 40% for 4 seconds. Monsters will be knocked down by the initial pull.",
       "category": "Ability"
     },
     {
@@ -987,8 +1196,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "Your malice is forced directly into your target's soul, inflicting 1240 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
-      "category": "Ability"
+      "description": "Your malice is forced directly into your target's soul, inflicting 970 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+      "category": "Ability",
+      "descriptions": [
+        "Your malice is forced directly into your target's soul, inflicting 970 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,000 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,030 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,070 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,100 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,130 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,170 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,200 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,230 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,260 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,290 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,320 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,360 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,390 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,420 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%.",
+        "Your malice is forced directly into your target's soul, inflicting 1,460 Elemental damage over 20 seconds while reducing their Disrupt chance by 5%."
+      ],
+      "path": "a"
     },
     {
       "id": 8479,
@@ -1002,8 +1230,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "Tendrils of writhing violet flame coil around your target, burning them for 241 Elemental damage.",
-      "category": "Ability"
+      "description": "Tendrils of writhing violet flame coil around your target, burning them for 175 Elemental damage.",
+      "category": "Ability",
+      "descriptions": [
+        "Tendrils of writhing violet flame coil around your target, burning them for 175 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 180 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 186 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 192 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 198 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 204 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 210 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 215 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 221 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 227 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 233 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 239 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 245 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 250 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 256 Elemental damage.",
+        "Tendrils of writhing violet flame coil around your target, burning them for 262 Elemental damage."
+      ],
+      "path": "a"
     },
     {
       "id": 8486,
@@ -1017,8 +1264,27 @@
       "incant": "3.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A column of blue flame washes over your target, dealing 516 Elemental damage and then dealing an additional 429 Elemental damage over 9 seconds.",
-      "category": "Ability"
+      "description": "A column of blue flame washes over your target, dealing 450 Elemental damage and then dealing an additional 297 Elemental damage over 9 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A column of blue flame washes over your target, dealing 450 Elemental damage and then dealing an additional 297 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 464 Elemental damage and then dealing an additional 306 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 480 Elemental damage and then dealing an additional 315 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 494 Elemental damage and then dealing an additional 324 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 510 Elemental damage and then dealing an additional 336 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 524 Elemental damage and then dealing an additional 345 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 540 Elemental damage and then dealing an additional 354 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 554 Elemental damage and then dealing an additional 363 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 570 Elemental damage and then dealing an additional 375 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 584 Elemental damage and then dealing an additional 384 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 600 Elemental damage and then dealing an additional 396 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 614 Elemental damage and then dealing an additional 405 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 630 Elemental damage and then dealing an additional 414 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 644 Elemental damage and then dealing an additional 423 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 660 Elemental damage and then dealing an additional 435 Elemental damage over 9 seconds.",
+        "A column of blue flame washes over your target, dealing 674 Elemental damage and then dealing an additional 444 Elemental damage over 9 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 8470,
@@ -1032,8 +1298,27 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 320 Elemental damage.",
-      "category": "Ability"
+      "description": "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 232 Elemental damage.",
+      "category": "Ability",
+      "descriptions": [
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 232 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 239 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 247 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 255 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 263 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 271 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 279 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 285 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 293 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 301 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 309 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 317 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 325 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 332 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 340 Elemental damage.",
+        "Summons a chaotic bundle of red flame that flies toward your opponent to inflict 348 Elemental damage."
+      ],
+      "path": "a"
     },
     {
       "id": 8488,
@@ -1047,8 +1332,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Bends and twists your target from within to deal 835 Elemental damage over 15 seconds.",
-      "category": "Ability"
+      "description": "Bends and twists your target from within to deal 635 Elemental damage over 15 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Bends and twists your target from within to deal 635 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 655 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 675 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 700 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 720 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 740 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 765 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 785 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 805 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 825 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 845 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 865 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 890 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 910 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 930 Elemental damage over 15 seconds.",
+        "Bends and twists your target from within to deal 955 Elemental damage over 15 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 8483,
@@ -1062,8 +1366,27 @@
       "incant": "1.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "Energy spirals towards your foe, dealing 291 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
-      "category": "Ability"
+      "description": "Energy spirals towards your foe, dealing 225 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+      "category": "Ability",
+      "descriptions": [
+        "Energy spirals towards your foe, dealing 225 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 232 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 240 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 247 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 255 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 262 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 270 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 277 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 285 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 292 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 300 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 307 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 315 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 322 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 330 Spirit damage and knocking them back a short distance. Monsters will be knocked down.",
+        "Energy spirals towards your foe, dealing 337 Spirit damage and knocking them back a short distance. Monsters will be knocked down."
+      ],
+      "path": "b"
     },
     {
       "id": 8475,
@@ -1077,8 +1400,27 @@
       "incant": "1.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A surge of chaotic bliss overcomes your target, dealing 403 Spirit damage.  The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
-      "category": "Ability"
+      "description": "A surge of chaotic bliss overcomes your target, dealing 225 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+      "category": "Ability",
+      "descriptions": [
+        "A surge of chaotic bliss overcomes your target, dealing 225 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 232 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 240 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 247 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 255 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 262 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 270 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 277 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 285 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 292 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 300 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 307 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 315 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 322 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 330 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up.",
+        "A surge of chaotic bliss overcomes your target, dealing 337 Spirit damage. The victim and any other enemies within 20 feet of them are also interruped, cancelling any abilities that they are building up."
+      ],
+      "path": "b"
     },
     {
       "id": 8471,
@@ -1092,8 +1434,27 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Tears at your foe with fierce winds, hitting them three times for a total of 264 Spirit damage.",
-      "category": "Ability"
+      "description": "Tears at your foe with fierce winds, hitting them three times for a total of 198 Spirit damage.",
+      "category": "Ability",
+      "descriptions": [
+        "Tears at your foe with fierce winds, hitting them three times for a total of 198 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 201 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 210 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 216 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 222 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 228 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 237 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 243 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 249 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 255 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 261 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 270 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 276 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 282 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 288 Spirit damage.",
+        "Tears at your foe with fierce winds, hitting them three times for a total of 297 Spirit damage."
+      ],
+      "path": "b"
     },
     {
       "id": 8489,
@@ -1107,8 +1468,27 @@
       "incant": "1.0s cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "Chaotic swirls of power inflict 735 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
-      "category": "Ability"
+      "description": "Chaotic swirls of power inflict 635 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+      "category": "Ability",
+      "descriptions": [
+        "Chaotic swirls of power inflict 635 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 655 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 675 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 700 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 720 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 740 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 765 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 785 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 805 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 825 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 845 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 865 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 890 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 910 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 930 Spirit damage over 15 seconds to your target and those within 20 feet of them.",
+        "Chaotic swirls of power inflict 955 Spirit damage over 15 seconds to your target and those within 20 feet of them."
+      ],
+      "path": "b"
     },
     {
       "id": 8482,
@@ -1122,8 +1502,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 236 and dealing 420 Spirit damage over 20 seconds.",
-      "category": "Ability"
+      "description": "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 236 and dealing 290 Spirit damage over 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 236 and dealing 290 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 245 and dealing 300 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 255 and dealing 310 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 264 and dealing 320 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 274 and dealing 330 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 283 and dealing 340 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 292 and dealing 350 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 302 and dealing 360 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 311 and dealing 370 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 321 and dealing 370 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 330 and dealing 390 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 340 and dealing 390 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 349 and dealing 400 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 359 and dealing 410 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 368 and dealing 420 Spirit damage over 20 seconds.",
+        "You strip away the Spiritual protections of everyone 20 feet from your target, reducing their Spirit resistance by 378 and dealing 430 Spirit damage over 20 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 8485,
@@ -1137,8 +1536,27 @@
       "incant": "3.0s cast",
       "cooldown": "13s cooldown",
       "note": "",
-      "description": "You channel warping flame through your disk, dealing 155 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
-      "category": "Ability"
+      "description": "You channel warping flame through your disk, dealing 125 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You channel warping flame through your disk, dealing 125 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 129 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 133 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 137 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 141 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 145 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 150 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 154 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 158 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 162 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 166 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 170 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 175 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 179 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 183 Elemental damage to all targets within 30 feet of you every second for 3 seconds.",
+        "You channel warping flame through your disk, dealing 187 Elemental damage to all targets within 30 feet of you every second for 3 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 8487,
@@ -1152,8 +1570,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A daemonic wave that warps the air in front of you dealing 576 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
-      "category": "Ability"
+      "description": "A daemonic wave that warps the air in front of you dealing 468 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+      "category": "Ability",
+      "descriptions": [
+        "A daemonic wave that warps the air in front of you dealing 468 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 484 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 500 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 516 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 532 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 544 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 564 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 576 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 592 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 608 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 624 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 640 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 656 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 672 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 688 Elemental damage over 9 seconds to all targets 40 feet in front of you.",
+        "A daemonic wave that warps the air in front of you dealing 704 Elemental damage over 9 seconds to all targets 40 feet in front of you."
+      ],
+      "path": "c"
     },
     {
       "id": 8490,
@@ -1168,7 +1605,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your groupmember's Corporeal resistance by 157 if they are within 100 feet of you.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Increases your groupmember's Corporeal resistance by 157 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 163 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 170 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 176 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 182 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 189 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 195 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 201 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 207 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 214 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 220 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 226 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 233 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 239 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 245 if they are within 100 feet of you.",
+        "Increases your groupmember's Corporeal resistance by 252 if they are within 100 feet of you."
+      ],
+      "path": "c"
     },
     {
       "id": 8472,
@@ -1182,8 +1638,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "An ethereal tentacle swipes the target in front of you for 203 Spirit damage.",
-      "category": "Ability"
+      "description": "An ethereal tentacle swipes the target in front of you for 150 Spirit damage.",
+      "category": "Ability",
+      "descriptions": [
+        "An ethereal tentacle swipes the target in front of you for 150 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 155 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 160 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 165 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 170 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 175 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 180 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 185 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 190 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 195 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 200 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 205 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 210 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 215 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 220 Spirit damage.",
+        "An ethereal tentacle swipes the target in front of you for 225 Spirit damage."
+      ],
+      "path": "c"
     },
     {
       "id": 8541,
@@ -1197,11 +1672,30 @@
       "incant": "Instant cast",
       "cooldown": "15s cooldown",
       "note": "",
-      "description": "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 243 damage to all enemies within 30 feet and staggering them for 9 seconds, preventing all actions until they take damage.",
-      "category": "Ability"
+      "description": "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 199 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+      "category": "Ability",
+      "descriptions": [
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 199 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 206 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 212 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 219 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 226 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 232 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 239 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 246 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 252 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 259 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 266 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 272 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 279 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 285 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 292 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage.",
+        "You call fourth a small daemon which will persist in an area for 1 minute. The daemon will explode when an enemy gets too close dealing 299 damage to all enemies within 30 feet and staggering them for 3 seconds, preventing all actions until they take damage."
+      ],
+      "path": "c"
     },
-	{
-	  "id": 15102,
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1212,11 +1706,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1228,10 +1722,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1243,10 +1737,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1258,10 +1752,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1272,11 +1766,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1288,10 +1782,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1303,10 +1797,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1317,11 +1811,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1333,10 +1827,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1347,11 +1841,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1363,10 +1857,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1378,10 +1872,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1393,10 +1887,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1408,10 +1902,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1422,11 +1916,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1438,10 +1932,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1452,11 +1946,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1468,10 +1962,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1483,10 +1977,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1498,10 +1992,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1513,10 +2007,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1527,11 +2021,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1543,10 +2037,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1558,10 +2052,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1573,10 +2067,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1588,10 +2082,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1602,11 +2096,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 14412,
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 14412,
       "image": "new/23400",
       "name": "Abate War Engine",
       "type": "Debuff",
@@ -1618,10 +2112,10 @@
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
       "description": "Siege Targetted debuff. Decreases damage done by that siege engine to 98% for 10 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14410,
+      "category": "Ability"
+    },
+    {
+      "id": 14410,
       "image": "new/23407",
       "name": "Enhance War Engine",
       "type": "Buff",
@@ -1633,10 +2127,10 @@
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
       "description": "Siege Targetted buff. Increases damage done by that siege engine by 2% for 10 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14411,
+      "category": "Ability"
+    },
+    {
+      "id": 14411,
       "image": "new/23410",
       "name": "Hex War Engine",
       "type": "Debuff",
@@ -1648,7 +2142,7 @@
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
       "description": "Siege Targetted debuff. Increases the cooldown times of that siege engine by 50% for 10 seconds",
-      "category": "Ability"	  
-	}
+      "category": "Ability"
+    }
   ]
 }

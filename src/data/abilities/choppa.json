@@ -32,35 +32,35 @@
     1801,
     2860,
     1785,
-	14422,
-	14424,
-	15102,
-	15100,
-	15101,
-	15115,
-	15117,
-	15116,
-	15124,
-	15126,
-	15125,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    14422,
+    14424,
+    15102,
+    15100,
+    15101,
+    15115,
+    15117,
+    15116,
+    15124,
+    15126,
+    15125,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -82,7 +82,7 @@
         1742,
         1769,
         1750,
-		1749
+        1749
       ]
     },
     "b": {
@@ -104,7 +104,7 @@
         1760,
         1755,
         1745,
-		1761
+        1761
       ]
     },
     "c": {
@@ -203,7 +203,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You charge into the thick of battle, increasing your movement speed by 50% for 7 seconds.  If you use any abilities, the effect will immediately end.",
+      "description": "You charge into the thick of battle, increasing your movement speed by 50% for 7 seconds. If you use any abilities, the effect will immediately end.",
       "category": "Ability"
     },
     {
@@ -248,7 +248,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Absorbs 3600 damage for up to 20 seconds.",
+      "description": "Absorbs 3,600 damage for up to 20 seconds.",
       "category": "Morale"
     },
     {
@@ -368,7 +368,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -383,7 +383,7 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A basic throwing attack that inflicts 104 damage.",
+      "description": "A basic throwing attack that inflicts 75 damage.",
       "category": "Ability"
     },
     {
@@ -488,7 +488,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "All enemies within 30 feet are detaunted, making them hate you less and reducing the damage they deal against you to 50% for 5 seconds.  During this time, all of your attacks will cause enemies to hate you 25% less than normal. If you attack anyone you have detaunted, the effect will immediately end.",
+      "description": "All enemies within 30 feet are detaunted, making them hate you less and reducing the damage they deal against you to 50% for 5 seconds. During this time, all of your attacks will cause enemies to hate you 25% less than normal. If you attack anyone you have detaunted, the effect will immediately end.",
       "category": "Ability"
     },
     {
@@ -518,7 +518,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Each time you parry an enemy's attack, you will strike them back for 253 damage which they can not prevent.",
+      "description": "Each time you parry an enemy's attack, you will strike them back for 187 damage which they can not prevent.",
       "category": "CareerTactic"
     },
     {
@@ -533,7 +533,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A directed strike that inflicts 1200 damage to your target.",
+      "description": "A directed strike that inflicts 1,200 damage to your target.",
       "category": "Morale"
     },
     {
@@ -578,7 +578,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1800 damage and reduces Action Point costs by 50% for 10 seconds.",
+      "description": "Deals 1,800 damage and reduces Action Point costs by 50% for 10 seconds.",
       "category": "Morale"
     },
     {
@@ -594,7 +594,8 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "You deal an additional 300 damage, whenever you use an ability. This effect will fade after you damage 8 targets.",
-      "category": "Morale"
+      "category": "Morale",
+      "clientId": 1800
     },
     {
       "id": 1785,
@@ -638,8 +639,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Must be Furious or Berserk<br>Exhausts your Rage",
-      "description": "You chop deeply into your enemy, dealing 191 damage. Your love of battle fills you with energy, restoring 100 Action Points.If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
-      "category": "Ability"
+      "description": "You chop deeply into your enemy, dealing 125 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+      "category": "Ability",
+      "descriptions": [
+        "You chop deeply into your enemy, dealing 125 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 129 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 133 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 137 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 141 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 145 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 150 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 154 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 158 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 162 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 166 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 170 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 175 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 179 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 183 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop deeply into your enemy, dealing 187 damage. Your love of battle fills you with energy, restoring 100 Action Points.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus."
+      ],
+      "path": "a"
     },
     {
       "id": 1789,
@@ -668,8 +688,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You chop at your enemy, dealing 141 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
-      "category": "Ability"
+      "description": "You chop at your enemy, dealing 75 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You chop at your enemy, dealing 75 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 77 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 80 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 82 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 85 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 87 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 90 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 92 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 95 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 97 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 100 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 102 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 105 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 107 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 110 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds.",
+        "You chop at your enemy, dealing 112 damage and reducing the value of incoming heals on them by 50% for the next 10 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1790,
@@ -698,8 +737,27 @@
       "incant": "5.0s cast",
       "cooldown": "25s cooldown",
       "note": "",
-      "description": "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 194 damage. You will be healed for all damage this ability deals.",
-      "category": "Ability"
+      "description": "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 150 damage. You will be healed for all damage this ability deals.",
+      "category": "Ability",
+      "descriptions": [
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 150 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 155 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 160 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 165 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 170 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 175 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 180 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 185 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 190 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 195 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 200 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 205 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 210 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 215 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 220 damage. You will be healed for all damage this ability deals.",
+        "A merciless strike of attacks that repeatedly hits your target for up to 5 seconds, dealing up to 225 damage. You will be healed for all damage this ability deals."
+      ],
+      "path": "a"
     },
     {
       "id": 1802,
@@ -714,7 +772,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "Your rage inspires all around, causing groupmates' attacks to deal an additional 200 damage for 10 seconds while within 100 feet of you.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 200 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 206 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 213 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 220 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 226 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 233 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 240 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 246 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 253 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 260 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 266 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 273 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 280 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 286 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 293 damage for 10 seconds while within 100 feet of you.",
+        "Your rage inspires all around, causing groupmates' attacks to deal an additional 300 damage for 10 seconds while within 100 feet of you."
+      ],
+      "path": "a"
     },
     {
       "id": 1791,
@@ -744,7 +821,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Your target suffers 500 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Your target suffers 500 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 516 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 532 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 550 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 566 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 582 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 600 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 616 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 632 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 650 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 666 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 682 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 700 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 716 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 732 damage over the next 10 seconds. The damage will start low, and increase as the effect continues.",
+        "Your target suffers 750 damage over the next 10 seconds. The damage will start low, and increase as the effect continues."
+      ],
+      "path": "b"
     },
     {
       "id": 1772,
@@ -758,8 +854,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Requires Great Weapon<br>Must be Furious or Berserk<br>Exhausts your Rage",
-      "description": "You chop your target in a vital organ, dealing 166 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
-      "category": "Ability"
+      "description": "You chop your target in a vital organ, dealing 100 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+      "category": "Ability",
+      "descriptions": [
+        "You chop your target in a vital organ, dealing 100 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 103 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 106 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 110 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 113 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 116 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 120 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 123 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 126 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 130 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 133 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 136 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 140 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 143 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 146 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You chop your target in a vital organ, dealing 150 damage. For the next 10 seconds, any abilities that they use will take an additional 5 seconds to cooldown.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus."
+      ],
+      "path": "b"
     },
     {
       "id": 1793,
@@ -788,8 +903,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Must be Furious or Berserk<br>Exhausts your Rage<br>Requires Great Weapon",
-      "description": "A brutal attack which deals 266 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
-      "category": "Ability"
+      "description": "A brutal attack which deals 200 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+      "category": "Ability",
+      "descriptions": [
+        "A brutal attack which deals 200 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 206 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 213 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 220 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 226 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 233 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 240 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 246 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 253 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 260 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 266 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 273 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 280 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 286 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 293 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "A brutal attack which deals 300 damage to the target. For the next 10 seconds, any healing abilities that they use will be 50% as effective.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus."
+      ],
+      "path": "b"
     },
     {
       "id": 1803,
@@ -804,7 +938,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "You chop all enemies within 30 feet for 800 damage and all heals are reduced by 50% for 10 seconds.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "You chop all enemies within 30 feet for 800 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 824 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 852 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 880 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 904 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 932 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 960 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 984 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 1,012 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 1,040 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 1,064 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 1,092 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 1,120 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 1,144 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 1,172 damage and all heals are reduced by 50% for 10 seconds.",
+        "You chop all enemies within 30 feet for 1,200 damage and all heals are reduced by 50% for 10 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1794,
@@ -819,7 +972,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "While you are Furious, you regain 100 health every 4 seconds. While you are Berserk, you regain 175 health every 4 seconds.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "While you are Furious, you regain 100 health every 4 seconds. While you are Berserk, you regain 175 health every 4 seconds.",
+        "While you are Furious, you regain 103 health every 4 seconds. While you are Berserk, you regain 180 health every 4 seconds.",
+        "While you are Furious, you regain 106 health every 4 seconds. While you are Berserk, you regain 186 health every 4 seconds.",
+        "While you are Furious, you regain 110 health every 4 seconds. While you are Berserk, you regain 192 health every 4 seconds.",
+        "While you are Furious, you regain 113 health every 4 seconds. While you are Berserk, you regain 198 health every 4 seconds.",
+        "While you are Furious, you regain 116 health every 4 seconds. While you are Berserk, you regain 204 health every 4 seconds.",
+        "While you are Furious, you regain 120 health every 4 seconds. While you are Berserk, you regain 210 health every 4 seconds.",
+        "While you are Furious, you regain 123 health every 4 seconds. While you are Berserk, you regain 215 health every 4 seconds.",
+        "While you are Furious, you regain 126 health every 4 seconds. While you are Berserk, you regain 221 health every 4 seconds.",
+        "While you are Furious, you regain 130 health every 4 seconds. While you are Berserk, you regain 227 health every 4 seconds.",
+        "While you are Furious, you regain 133 health every 4 seconds. While you are Berserk, you regain 233 health every 4 seconds.",
+        "While you are Furious, you regain 136 health every 4 seconds. While you are Berserk, you regain 239 health every 4 seconds.",
+        "While you are Furious, you regain 140 health every 4 seconds. While you are Berserk, you regain 245 health every 4 seconds.",
+        "While you are Furious, you regain 143 health every 4 seconds. While you are Berserk, you regain 250 health every 4 seconds.",
+        "While you are Furious, you regain 146 health every 4 seconds. While you are Berserk, you regain 256 health every 4 seconds.",
+        "While you are Furious, you regain 150 health every 4 seconds. While you are Berserk, you regain 262 health every 4 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1774,
@@ -833,8 +1005,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Must be Furious or Berserk<br>Exhausts your Rage<br>Requires Dual Wield",
-      "description": "You lash out at all enemies within 30 feet, inflicting 105 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
-      "category": "Ability"
+      "description": "You lash out at all enemies within 30 feet, inflicting 75 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+      "category": "Ability",
+      "descriptions": [
+        "You lash out at all enemies within 30 feet, inflicting 75 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 77 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 80 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 82 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 85 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 87 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 90 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 92 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 95 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 97 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 100 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 102 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 105 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 107 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 110 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You lash out at all enemies within 30 feet, inflicting 112 damage. All of the victims will also become snared, reducing their run speed anywhere from 10% to 40% for up to 9 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus."
+      ],
+      "path": "c"
     },
     {
       "id": 1796,
@@ -879,7 +1070,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 250 damage.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 250 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 258 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 266 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 275 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 283 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 291 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 300 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 308 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 316 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 325 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 333 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 341 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 350 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 358 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 366 damage.",
+        "When you die, you have a 25% chance of ressurecting at 25% health and unleashing a blow to all enemies within 40 feet and dealing 375 damage."
+      ],
+      "path": "c"
     },
     {
       "id": 1776,
@@ -888,13 +1098,32 @@
       "type": "Damaging",
       "spec": "Path of Da' Wrecka",
       "minrank": "29",
-      "cost": "10 Action Points / Sec",
+      "cost": "20 Action Points / Sec",
       "range": "Self",
       "incant": "6.0s cast",
       "cooldown": "30s cooldown",
       "note": "Requires Dual Wield",
-      "description": "You frantically lash out at everything nearby for up to 6 seconds, dealing 138 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
-      "category": "Ability"
+      "description": "You frantically lash out at everything nearby for up to 6 seconds, dealing 99 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+      "category": "Ability",
+      "descriptions": [
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 99 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 102 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 106 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 109 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 113 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 115 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 119 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 122 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 126 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 129 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 133 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 135 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 139 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 142 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 146 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you.",
+        "You frantically lash out at everything nearby for up to 6 seconds, dealing 148 damage every 2 seconds to all enemies within 30 feet. Each time you deal damage, you'll randomly pull one of the victims in towards you."
+      ],
+      "path": "c"
     },
     {
       "id": 1804,
@@ -908,8 +1137,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1200 damage.",
-      "category": "Morale"
+      "description": "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,200 damage.",
+      "category": "Morale",
+      "descriptions": [
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,200 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,236 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,278 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,320 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,356 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,398 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,440 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,476 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,518 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,560 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,596 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,638 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,680 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,716 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,758 damage.",
+        "You stomp the ground, knocking down targets within 30 feet for 3 seconds and dealing 1,800 damage."
+      ],
+      "path": "c"
     },
     {
       "id": 1761,
@@ -923,8 +1171,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Must be Furious or Berserk<br>Exhausts your Rage",
-      "description": "Deals 191 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
-      "category": "Ability"
+      "description": "Deals 125 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 125 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 129 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 133 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 137 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 141 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 145 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 150 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 154 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 158 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 162 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 166 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 170 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 175 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 179 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 183 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "Deals 187 damage and for 10 seconds, your chance to be critically hit will be increased by 5%.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus."
+      ],
+      "path": "b"
     },
     {
       "id": 1744,
@@ -938,8 +1205,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A maiming attack which deals 141 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
-      "category": "Ability"
+      "description": "A maiming attack which deals 75 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A maiming attack which deals 75 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 77 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 80 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 82 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 85 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 87 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 90 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 92 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 95 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 97 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 100 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 102 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 105 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 107 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 110 damage to the target and snares them, reducing their run speed by 40% for 5 seconds.",
+        "A maiming attack which deals 112 damage to the target and snares them, reducing their run speed by 40% for 5 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1742,
@@ -953,8 +1239,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You slash at your opponent's throat, immediately inflicting 108 damage. The wound continues to bleed for 132 damage over 3 seconds.",
-      "category": "Ability"
+      "description": "You slash at your opponent's throat, immediately inflicting 75 damage. The wound continues to bleed for 99 damage over 3 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You slash at your opponent's throat, immediately inflicting 75 damage. The wound continues to bleed for 99 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 77 damage. The wound continues to bleed for 99 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 80 damage. The wound continues to bleed for 105 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 82 damage. The wound continues to bleed for 108 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 85 damage. The wound continues to bleed for 111 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 87 damage. The wound continues to bleed for 114 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 90 damage. The wound continues to bleed for 117 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 92 damage. The wound continues to bleed for 120 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 95 damage. The wound continues to bleed for 123 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 97 damage. The wound continues to bleed for 126 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 100 damage. The wound continues to bleed for 132 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 102 damage. The wound continues to bleed for 132 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 105 damage. The wound continues to bleed for 138 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 107 damage. The wound continues to bleed for 141 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 110 damage. The wound continues to bleed for 144 damage over 3 seconds.",
+        "You slash at your opponent's throat, immediately inflicting 112 damage. The wound continues to bleed for 147 damage over 3 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1769,
@@ -968,8 +1273,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 40, but your Initiative will also be reduced by 40 for the next 10 seconds. This effect can be stacked up to three times.",
-      "category": "Ability"
+      "description": "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 25, but your Initiative will also be reduced by 25 for the next 10 seconds. This effect can be stacked up to three times.",
+      "category": "Ability",
+      "descriptions": [
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 25, but your Initiative will also be reduced by 25 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 26, but your Initiative will also be reduced by 26 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 27, but your Initiative will also be reduced by 27 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 28, but your Initiative will also be reduced by 28 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 29, but your Initiative will also be reduced by 29 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 30, but your Initiative will also be reduced by 30 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 31, but your Initiative will also be reduced by 31 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 32, but your Initiative will also be reduced by 32 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 33, but your Initiative will also be reduced by 33 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 34, but your Initiative will also be reduced by 34 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 35, but your Initiative will also be reduced by 35 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 36, but your Initiative will also be reduced by 36 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 37, but your Initiative will also be reduced by 37 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 38, but your Initiative will also be reduced by 38 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 39, but your Initiative will also be reduced by 39 for the next 10 seconds. This effect can be stacked up to three times.",
+        "Each time that you attack an enemy within the next 10 seconds, Any group member within 100 feet will have their Weapon Skill increased by 40, but your Initiative will also be reduced by 40 for the next 10 seconds. This effect can be stacked up to three times."
+      ],
+      "path": "a"
     },
     {
       "id": 1750,
@@ -983,8 +1307,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Must be Furious or Berserk<br>Exhausts your Rage",
-      "description": "An exhaustive blow that deals 141 damage and reduces your target's chance to critically hit by 100% for 10 seconds.If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
-      "category": "Ability"
+      "description": "An exhaustive blow that deals 75 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+      "category": "Ability",
+      "descriptions": [
+        "An exhaustive blow that deals 75 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 77 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 80 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 82 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 85 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 87 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 90 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 92 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 95 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 97 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 100 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 102 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 105 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 107 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 110 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "An exhaustive blow that deals 112 damage and reduces your target's chance to critically hit by 100% for 10 seconds.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus."
+      ],
+      "path": "a"
     },
     {
       "id": 1749,
@@ -998,8 +1341,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Target must be facing away from you",
-      "description": "You deal 216 damage to your enemy.",
-      "category": "Ability"
+      "description": "You deal 150 damage to your enemy.",
+      "category": "Ability",
+      "descriptions": [
+        "You deal 150 damage to your enemy.",
+        "You deal 155 damage to your enemy.",
+        "You deal 160 damage to your enemy.",
+        "You deal 165 damage to your enemy.",
+        "You deal 170 damage to your enemy.",
+        "You deal 175 damage to your enemy.",
+        "You deal 180 damage to your enemy.",
+        "You deal 185 damage to your enemy.",
+        "You deal 190 damage to your enemy.",
+        "You deal 195 damage to your enemy.",
+        "You deal 200 damage to your enemy.",
+        "You deal 205 damage to your enemy.",
+        "You deal 210 damage to your enemy.",
+        "You deal 215 damage to your enemy.",
+        "You deal 220 damage to your enemy.",
+        "You deal 225 damage to your enemy."
+      ],
+      "path": "a"
     },
     {
       "id": 1751,
@@ -1013,8 +1375,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Must be Furious or Berserk<br>Exhausts your Rage<br>Requires Great Weapon",
-      "description": "You unleash a powerful blow, dealing 291 damage.If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
-      "category": "Ability"
+      "description": "You unleash a powerful blow, dealing 225 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+      "category": "Ability",
+      "descriptions": [
+        "You unleash a powerful blow, dealing 225 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 232 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 240 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 247 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 255 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 262 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 270 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 277 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 285 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 292 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 300 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 307 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 315 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 322 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 330 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You unleash a powerful blow, dealing 337 damage.<br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus."
+      ],
+      "path": "b"
     },
     {
       "id": 1760,
@@ -1029,7 +1410,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "While this ability is active, your melee attacks will deal an additional 100 damage , but you will also suffer 50 damage each time.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "While this ability is active, your melee attacks will deal an additional 100 damage , but you will also suffer 50 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 103 damage , but you will also suffer 51 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 106 damage , but you will also suffer 53 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 110 damage , but you will also suffer 55 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 113 damage , but you will also suffer 56 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 116 damage , but you will also suffer 58 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 120 damage , but you will also suffer 60 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 123 damage , but you will also suffer 61 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 126 damage , but you will also suffer 63 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 130 damage , but you will also suffer 65 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 133 damage , but you will also suffer 66 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 136 damage , but you will also suffer 68 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 140 damage , but you will also suffer 70 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 143 damage , but you will also suffer 71 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 146 damage , but you will also suffer 73 damage each time.",
+        "While this ability is active, your melee attacks will deal an additional 150 damage , but you will also suffer 75 damage each time."
+      ],
+      "path": "b"
     },
     {
       "id": 1755,
@@ -1043,8 +1443,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Must be Berserk<br>Exhausts your Rage",
-      "description": "Deals 166 damage and knocks down the target for 2 seconds. The attack is undefendable.",
-      "category": "Ability"
+      "description": "Deals 100 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 100 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 103 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 106 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 110 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 113 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 116 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 120 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 123 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 126 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 130 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 133 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 136 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 140 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 143 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 146 damage and knocks down the target for 3 seconds. The attack is undefendable.",
+        "Deals 150 damage and knocks down the target for 3 seconds. The attack is undefendable."
+      ],
+      "path": "b"
     },
     {
       "id": 1745,
@@ -1058,8 +1477,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A furious slash that deals 191 damage and reduces your target's Toughness by 25 for 9 seconds. This effect is stackable up to three times.",
-      "category": "Ability"
+      "description": "A furious slash that deals 125 damage and reduces your target's Toughness by 25 for 9 seconds. This effect is stackable up to three times.",
+      "category": "Ability",
+      "descriptions": [
+        "A furious slash that deals 125 damage and reduces your target's Toughness by 25 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 129 damage and reduces your target's Toughness by 26 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 133 damage and reduces your target's Toughness by 27 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 137 damage and reduces your target's Toughness by 28 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 141 damage and reduces your target's Toughness by 29 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 145 damage and reduces your target's Toughness by 30 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 150 damage and reduces your target's Toughness by 31 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 154 damage and reduces your target's Toughness by 32 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 158 damage and reduces your target's Toughness by 33 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 162 damage and reduces your target's Toughness by 34 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 166 damage and reduces your target's Toughness by 35 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 170 damage and reduces your target's Toughness by 36 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 175 damage and reduces your target's Toughness by 37 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 179 damage and reduces your target's Toughness by 38 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 183 damage and reduces your target's Toughness by 39 for 9 seconds. This effect is stackable up to three times.",
+        "A furious slash that deals 187 damage and reduces your target's Toughness by 40 for 9 seconds. This effect is stackable up to three times."
+      ],
+      "path": "b"
     },
     {
       "id": 1747,
@@ -1073,8 +1511,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 61 damage to 69 damage. May only hit up to three targets.",
-      "category": "Ability"
+      "description": "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 40 damage to 80 damage. May only hit up to three targets.",
+      "category": "Ability",
+      "descriptions": [
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 40 damage to 80 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 40 damage to 82 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 42 damage to 84 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 44 damage to 88 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 44 damage to 90 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 46 damage to 92 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 48 damage to 96 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 48 damage to 98 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 50 damage to 100 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 52 damage to 104 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 52 damage to 106 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 54 damage to 108 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 56 damage to 112 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 56 damage to 114 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 58 damage to 116 damage. May only hit up to three targets.",
+        "You wildly swing at enemies in front of you within 25 feet, dealing anywhere from 60 damage to 120 damage. May only hit up to three targets."
+      ],
+      "path": "c"
     },
     {
       "id": 1759,
@@ -1088,8 +1545,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Must be Furious or Berserk<br>Exhausts your Rage",
-      "description": "You strike enemies within 30 feet, dealing anywhere from 40 damage to 60 damage. If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
-      "category": "Ability"
+      "description": "You strike enemies within 30 feet, dealing anywhere from 50 damage to 150 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+      "category": "Ability",
+      "descriptions": [
+        "You strike enemies within 30 feet, dealing anywhere from 50 damage to 150 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 51 damage to 155 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 53 damage to 160 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 55 damage to 165 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 56 damage to 170 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 58 damage to 175 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 60 damage to 180 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 61 damage to 185 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 63 damage to 190 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 65 damage to 195 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 66 damage to 200 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 68 damage to 205 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 70 damage to 210 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 71 damage to 215 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 73 damage to 220 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus.",
+        "You strike enemies within 30 feet, dealing anywhere from 75 damage to 225 damage. <br><br>If you are Furious, gains a 75% damage bonus instead of the 25% bonus."
+      ],
+      "path": "c"
     },
     {
       "id": 1758,
@@ -1104,7 +1580,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "Increases your Toughness by 25 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Increases your Toughness by 25 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 26 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 27 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 28 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 29 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 30 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 31 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 32 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 33 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 34 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 35 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 36 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 37 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 38 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 39 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds.",
+        "Increases your Toughness by 40 for each enemy within 20 feet, up to a maximum of 6 enemies, for 10 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1748,
@@ -1118,8 +1613,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You swipe at the enemies in front of you, dealing 112 over 9 seconds to enemies within 40 feet.",
-      "category": "Ability"
+      "description": "You swipe at the enemies in front of you, dealing 236 over 9 seconds to enemies within 40 feet.",
+      "category": "Ability",
+      "descriptions": [
+        "You swipe at the enemies in front of you, dealing 236 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 244 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 252 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 260 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 268 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 276 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 284 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 292 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 300 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 308 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 316 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 324 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 332 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 340 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 348 over 9 seconds to enemies within 40 feet.",
+        "You swipe at the enemies in front of you, dealing 356 over 9 seconds to enemies within 40 feet."
+      ],
+      "path": "c"
     },
     {
       "id": 1762,
@@ -1133,11 +1647,30 @@
       "incant": "10.0s cast",
       "cooldown": "60s cooldown",
       "note": "Requires Dual Wield",
-      "description": "For the next 10 seconds, each time you are hit with an attack you will do 194 damage back to the attacker. This effect can only be triggered once every second.",
-      "category": "Ability"
+      "description": "For the next 10 seconds, each time you are hit with an attack you will do 150 damage back to the attacker. This effect can only be triggered once every second.",
+      "category": "Ability",
+      "descriptions": [
+        "For the next 10 seconds, each time you are hit with an attack you will do 150 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 155 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 160 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 165 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 170 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 175 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 180 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 185 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 190 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 195 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 200 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 205 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 210 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 215 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 220 damage back to the attacker. This effect can only be triggered once every second.",
+        "For the next 10 seconds, each time you are hit with an attack you will do 225 damage back to the attacker. This effect can only be triggered once every second."
+      ],
+      "path": "c"
     },
-	{
-	  "id": 15102,
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1148,11 +1681,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1164,10 +1697,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1179,10 +1712,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1194,10 +1727,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1208,11 +1741,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1224,10 +1757,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1239,10 +1772,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1253,11 +1786,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1269,10 +1802,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1283,11 +1816,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1299,10 +1832,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1314,10 +1847,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1329,10 +1862,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1344,10 +1877,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1358,11 +1891,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1374,10 +1907,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1388,11 +1921,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1404,10 +1937,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1419,10 +1952,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1434,10 +1967,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1449,10 +1982,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1463,11 +1996,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1479,10 +2012,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1494,10 +2027,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1509,10 +2042,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1524,10 +2057,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1538,9 +2071,9 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
     {
       "id": 14424,
       "image": "new/23408",
@@ -1571,8 +2104,8 @@
       "description": "You sabotage a siege ram, causing the ram to deal 98% of the original damage for the next 10 seconds.",
       "category": "Ability"
     },
-	{
-	  "id": 1792,
+    {
+      "id": 1792,
       "image": "new/22701",
       "name": "Wear Em Down",
       "type": "Defensive",
@@ -1584,7 +2117,7 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Your Exhaustive Blows have a 50% chance of returning 25% of your Rage.",
-      "category": "CareerTactic"	  
-	}
+      "category": "CareerTactic"
+    }
   ]
 }

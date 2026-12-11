@@ -31,37 +31,37 @@
     588,
     8237,
     777,
-	8293,
-	14414,
-	14415,
-	14416,
-	15100,
-	15101,
-	15102,
-	15115,
-	15116,
-	15117,
-	15124,
-	15125,
-	15126,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    8293,
+    14414,
+    14415,
+    14416,
+    15100,
+    15101,
+    15102,
+    15115,
+    15116,
+    15117,
+    15124,
+    15125,
+    15126,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -144,7 +144,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Resurrects all groupmates within 30 feet. Anyone who is brought back from the dead will also be healed for 424 over 9 seconds, and they will deal 20% more damage for 10 seconds.",
+      "description": "Resurrects all groupmates within 30 feet. Anyone who is brought back from the dead will also be healed for 160 over 9 seconds, and they will deal 20% more damage for 10 seconds.",
       "category": "Morale"
     },
     {
@@ -204,7 +204,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Restores 240 health over 7 seconds, and increases your armor by 1320.",
+      "description": "Restores 240 health over 7 seconds, and increases your armor by 1,320.",
       "category": "Morale"
     },
     {
@@ -219,7 +219,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A strong heal that will restore 1800 health to your target.",
+      "description": "A strong heal that will restore 1,800 health to your target.",
       "category": "Morale"
     },
     {
@@ -264,7 +264,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Each group member within 100 feet is surrounded by a protective shield for the next 10 seconds that will absorb up to 4500 damage from melee abilities.",
+      "description": "Each group member within 100 feet is surrounded by a protective shield for the next 10 seconds that will absorb up to 4,500 damage from melee abilities.",
       "category": "Morale"
     },
     {
@@ -309,7 +309,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Any time you are attacked, there is a 25% chance that you will become protected by a magical barrier for up to 10 seconds, which will absorb up to 375 damage.<BR>This effect will not trigger more than once every 3 seconds.",
+      "description": "Any time you are attacked, there is a 25% chance that you will become protected by a magical barrier for up to 10 seconds, which will absorb up to 375 damage.<br>This effect will not trigger more than once every 3 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -354,7 +354,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -384,7 +384,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Whenever you are hit by an enemy, you have a 25% chance to gain 35 Righteous Fury.  Tactic can not trigger more than once every 3 seconds.",
+      "description": "Whenever you are hit by an enemy, you have a 25% chance to gain 35 Righteous Fury. Tactic can not trigger more than once every 3 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -414,7 +414,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires 30 Righteous Fury",
-      "description": "Heals your target for 1700 points over 15 seconds.",
+      "description": "Heals your target for 1,500 points over 15 seconds.",
       "category": "Ability"
     },
     {
@@ -444,7 +444,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You attack all targets within 30 feet for 1200 damage and Stagger them for 9 seconds, preventing all actions unless they're damaged.",
+      "description": "You attack all targets within 30 feet for 1,200 damage and Stagger them for 6 seconds,preventing all actions unless they're damaged.",
       "category": "Morale"
     },
     {
@@ -459,7 +459,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Builds 25 Righteous Fury<br>Target must have an Enchantment",
-      "description": "A shattering attack that removes one Enchantment from your enemy and does 127 damage.",
+      "description": "A shattering attack that removes one Enchantment from your enemy and does 75 damage.",
       "category": "Ability"
     },
     {
@@ -594,7 +594,7 @@
       "incant": "5.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "For the next 5 seconds, you will convert 30 action points into 30 Righteous Fury every second.  If you run out of action points or break your concentration, this effect will end.",
+      "description": "For the next 5 seconds, you will convert 30 action points into 30 Righteous Fury every second. If you run out of action points or break your concentration, this effect will end.",
       "category": "Ability"
     },
     {
@@ -625,7 +625,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 475 damage.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 475 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 490 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 505 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 522 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 537 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 552 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 570 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 585 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 600 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 617 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 632 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 647 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 665 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 680 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 695 damage.",
+        "Any time your direct heal critically heals an ally, you will become surrounded by a protective barrier for up to 30 seconds which will absorb up to 712 damage."
+      ],
+      "path": "a"
     },
     {
       "id": 8264,
@@ -640,7 +659,26 @@
       "cooldown": "60s cooldown",
       "note": "Requires 40 Righteous Fury",
       "description": "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 775 damage for each person.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 775 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 799 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 824 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 852 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 877 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 902 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 930 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 954 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 979 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 1,007 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 1,032 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 1,057 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 1,085 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 1,109 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 1,134 damage for each person.",
+        "Your group mates within 100 feet become surrounded by a magical barrier for 10 seconds, which will absorb up to 1,162 damage for each person."
+      ],
+      "path": "a"
     },
     {
       "id": 8289,
@@ -669,8 +707,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires 40 Righteous Fury",
-      "description": "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 475 health over 15 seconds.",
-      "category": "Ability"
+      "description": "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 435 health over 9 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 435 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 447 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 462 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 477 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 492 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 504 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 522 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 534 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 549 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 564 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 579 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 591 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 609 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 621 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 636 health over 9 seconds.",
+        "You call upon Sigmar to Bless everyone in your group within 100 feet, restoring 651 health over 9 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 8287,
@@ -699,8 +756,27 @@
       "incant": "3.0s cast",
       "cooldown": "13s cooldown",
       "note": "Requires 20 Righteous Fury per second",
-      "description": "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration.  Each second, all allies within 30 feet of you will regain 179 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
-      "category": "Ability"
+      "description": "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 135 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+      "category": "Ability",
+      "descriptions": [
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 135 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 139 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 144 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 148 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 153 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 157 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 162 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 166 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 171 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 175 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 180 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 184 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 189 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 193 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 198 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury.",
+        "You open your soul to Sigmar and become a living force of holy power for up to 3 seconds, as long as you maintain your concentration. Each second, all allies within 30 feet of you will regain 202 health, and you will consume 20 Righteous Fury.<br>This effect will end if you lose your concentration or if you run out of Righteous Fury."
+      ],
+      "path": "a"
     },
     {
       "id": 8308,
@@ -715,7 +791,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "All of your group mates within 100 feet have their armor increased by 825, Block, Parry, Dodge and Disrupt by 25, and all Resists by 315 for the next 10 seconds.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "All of your group mates within 100 feet have their armor increased by 825, Block, Parry, Dodge and Disrupt by 25, and all Resists by 315 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 858, Block, Parry, Dodge and Disrupt by 25, and all Resists by 327 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 891, Block, Parry, Dodge and Disrupt by 25, and all Resists by 340 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 924, Block, Parry, Dodge and Disrupt by 25, and all Resists by 352 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 957, Block, Parry, Dodge and Disrupt by 25, and all Resists by 365 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 990, Block, Parry, Dodge and Disrupt by 25, and all Resists by 378 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 1,023, Block, Parry, Dodge and Disrupt by 25, and all Resists by 390 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 1,056, Block, Parry, Dodge and Disrupt by 25, and all Resists by 403 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 1,089, Block, Parry, Dodge and Disrupt by 25, and all Resists by 415 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 1,122, Block, Parry, Dodge and Disrupt by 25, and all Resists by 428 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 1,155, Block, Parry, Dodge and Disrupt by 25, and all Resists by 441 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 1,188, Block, Parry, Dodge and Disrupt by 25, and all Resists by 453 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 1,221, Block, Parry, Dodge and Disrupt by 25, and all Resists by 466 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 1,254, Block, Parry, Dodge and Disrupt by 25, and all Resists by 478 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 1,287, Block, Parry, Dodge and Disrupt by 25, and all Resists by 491 for the next 10 seconds.",
+        "All of your group mates within 100 feet have their armor increased by 1,320, Block, Parry, Dodge and Disrupt by 25, and all Resists by 504 for the next 10 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 8291,
@@ -730,7 +825,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 75.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 75.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 78.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 81.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 84.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 87.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 90.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 93.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 96.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 99.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 102.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 105.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 108.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 111.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 114.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 117.",
+        "Sigmar's Fist will now also increase your ally's Toughness as well, and will reduce your enemy's Strength and Toughness by 120."
+      ],
+      "path": "b"
     },
     {
       "id": 8267,
@@ -744,8 +858,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Builds 25 Righteous Fury",
-      "description": "You smash your weapon into your enemy, dealing 177 damage to them.  Your defensive target becomes Blessed for up to 20 seconds, and will regain 100 health each time they're attacked.  You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
-      "category": "Ability"
+      "description": "You smash your weapon into your enemy, dealing 125 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 100 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+      "category": "Ability",
+      "descriptions": [
+        "You smash your weapon into your enemy, dealing 125 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 100 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 129 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 103 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 133 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 106 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 137 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 110 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 141 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 113 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 145 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 116 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 150 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 120 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 154 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 123 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 158 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 126 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 162 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 130 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 166 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 133 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 170 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 136 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 175 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 140 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 179 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 143 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 183 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 146 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with.",
+        "You smash your weapon into your enemy, dealing 187 damage to them. Your defensive target becomes Blessed for up to 20 seconds, and will regain 150 health each time they're attacked. You will lose 20 Righteous Fury each time this blessing occurs, and the effect will end if you run out of Righteous Fury to power it with."
+      ],
+      "path": "b"
     },
     {
       "id": 8290,
@@ -775,7 +908,26 @@
       "cooldown": "5s cooldown",
       "note": "",
       "description": "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 50 for 1 hour.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 50 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 52 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 54 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 56 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 58 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 60 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 62 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 64 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 66 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 68 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 70 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 72 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 74 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 76 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 78 for 1 hour.",
+        "The might of Sigmar infuses everyone in your group within 100 feet, increasing their Wounds by 80 for 1 hour."
+      ],
+      "path": "b"
     },
     {
       "id": 2958,
@@ -789,8 +941,28 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "The base heal on Sigmar's Radiance is increased to 291 health and the healing from damage dealt increased to 75%.",
-      "category": "CareerTactic"
+      "description": "The base heal on Sigmar's Radiance is increased to 282 health and the healing from damage dealt increased to 75%.",
+      "category": "CareerTactic",
+      "clientId": 8292,
+      "descriptions": [
+        "The base heal on Sigmar's Radiance is increased to 282 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 291 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 300 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 310 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 319 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 328 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 339 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 348 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 357 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 367 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 376 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 385 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 395 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 404 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 413 health and the healing from damage dealt increased to 75%.",
+        "The base heal on Sigmar's Radiance is increased to 423 health and the healing from damage dealt increased to 75%."
+      ],
+      "path": "b"
     },
     {
       "id": 8310,
@@ -828,14 +1000,15 @@
       "name": "Absence of Faith",
       "type": "Curse",
       "spec": "Path of Wrath",
-      "minrank": "2",
+      "minrank": "25",
       "cost": "25 Action Points",
       "range": "5ft range",
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Builds 25 Righteous Fury",
       "description": "You call on Sigmar to Cripple your enemy for 10 seconds, causing all healing effects used on them to become 25% less effective.",
-      "category": "Ability"
+      "category": "Ability",
+      "clientId": 8270
     },
     {
       "id": 8279,
@@ -849,23 +1022,27 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Prayer of Righteousness will now deal 258 Spirit damage.",
-      "category": "CareerTactic"
-    },
-    {
-      "id": 2937,
-      "image": "new/7921",
-      "name": "Sigmar's Wrath",
-      "type": "Buff",
-      "spec": "Path of Wrath",
-      "minrank": "25",
-      "cost": "No AP Cost",
-      "range": "Self",
-      "incant": "Instant cast",
-      "cooldown": "60s cooldown",
-      "note": "Requires 60 Righteous Fury<br>Requires Great Weapon",
-      "description": "Sigmar's Wrath rises within you, your attacks will ignore 25% the victim's armor and the cooldowns of Path of Wrath abilities will be reduced by 5 seconds during the next 20 seconds.",
-      "category": "Ability"
+      "description": "Prayer of Righteousness will now deal 250 Spirit damage.",
+      "category": "CareerTactic",
+      "descriptions": [
+        "Prayer of Righteousness will now deal 250 Spirit damage.",
+        "Prayer of Righteousness will now deal 258 Spirit damage.",
+        "Prayer of Righteousness will now deal 266 Spirit damage.",
+        "Prayer of Righteousness will now deal 275 Spirit damage.",
+        "Prayer of Righteousness will now deal 283 Spirit damage.",
+        "Prayer of Righteousness will now deal 291 Spirit damage.",
+        "Prayer of Righteousness will now deal 300 Spirit damage.",
+        "Prayer of Righteousness will now deal 308 Spirit damage.",
+        "Prayer of Righteousness will now deal 316 Spirit damage.",
+        "Prayer of Righteousness will now deal 325 Spirit damage.",
+        "Prayer of Righteousness will now deal 333 Spirit damage.",
+        "Prayer of Righteousness will now deal 341 Spirit damage.",
+        "Prayer of Righteousness will now deal 350 Spirit damage.",
+        "Prayer of Righteousness will now deal 358 Spirit damage.",
+        "Prayer of Righteousness will now deal 366 Spirit damage.",
+        "Prayer of Righteousness will now deal 375 Spirit damage."
+      ],
+      "path": "c"
     },
     {
       "id": 2963,
@@ -879,8 +1056,28 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 405 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
-      "category": "CareerTactic"
+      "description": "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 303 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+      "category": "CareerTactic",
+      "clientId": 8295,
+      "descriptions": [
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 303 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 312 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 324 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 333 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 342 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 351 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 363 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 372 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 384 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 393 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 405 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 414 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 423 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 432 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 444 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt.",
+        "Any time you critically hit with a direct damage ability in the Path Of Wrath, your target will suffer an additional 453 Spirit Damage over 9 seconds. Your defensive target will also be healed for any damage dealt."
+      ],
+      "path": "c"
     },
     {
       "id": 2930,
@@ -894,8 +1091,28 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Builds 30 Righteous Fury",
-      "description": "Deals 127 damage to the target, or 277 damage if they are below 50% hit points.",
-      "category": "Ability"
+      "description": "Deals 75 damage to the target, or 225 damage if they are below 50% hit points.",
+      "category": "Ability",
+      "clientId": 8272,
+      "descriptions": [
+        "Deals 75 damage to the target, or 225 damage if they are below 50% hit points.",
+        "Deals 77 damage to the target, or 232 damage if they are below 50% hit points.",
+        "Deals 80 damage to the target, or 240 damage if they are below 50% hit points.",
+        "Deals 82 damage to the target, or 247 damage if they are below 50% hit points.",
+        "Deals 85 damage to the target, or 255 damage if they are below 50% hit points.",
+        "Deals 87 damage to the target, or 262 damage if they are below 50% hit points.",
+        "Deals 90 damage to the target, or 270 damage if they are below 50% hit points.",
+        "Deals 92 damage to the target, or 277 damage if they are below 50% hit points.",
+        "Deals 95 damage to the target, or 285 damage if they are below 50% hit points.",
+        "Deals 97 damage to the target, or 292 damage if they are below 50% hit points.",
+        "Deals 100 damage to the target, or 300 damage if they are below 50% hit points.",
+        "Deals 102 damage to the target, or 307 damage if they are below 50% hit points.",
+        "Deals 105 damage to the target, or 315 damage if they are below 50% hit points.",
+        "Deals 107 damage to the target, or 322 damage if they are below 50% hit points.",
+        "Deals 110 damage to the target, or 330 damage if they are below 50% hit points.",
+        "Deals 112 damage to the target, or 337 damage if they are below 50% hit points."
+      ],
+      "path": "c"
     },
     {
       "id": 8309,
@@ -910,7 +1127,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 50 for 30 seconds.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 50 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 52 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 54 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 56 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 58 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 60 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 62 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 64 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 66 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 68 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 70 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 72 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 74 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 76 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 78 for 30 seconds.",
+        "Increases the Strength, Willpower, Toughness, Initiative, Weapon Skill, Ballistic Skill, and Intelligence of all group mates withing 100 feet by 80 for 30 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 8247,
@@ -922,10 +1158,29 @@
       "cost": "No AP Cost",
       "range": "Self",
       "incant": "1.0s cast",
-      "cooldown": "1.5s cooldown",
+      "cooldown": "No cooldown",
       "note": "Requires 60 Righteous Fury",
-      "description": "Restores 643 health to all group mates within 100 feet of you.",
-      "category": "Ability"
+      "description": "Restores 255 health to all group mates within 100 feet of you.",
+      "category": "Ability",
+      "descriptions": [
+        "Restores 255 health to all group mates within 100 feet of you.",
+        "Restores 263 health to all group mates within 100 feet of you.",
+        "Restores 271 health to all group mates within 100 feet of you.",
+        "Restores 280 health to all group mates within 100 feet of you.",
+        "Restores 288 health to all group mates within 100 feet of you.",
+        "Restores 296 health to all group mates within 100 feet of you.",
+        "Restores 306 health to all group mates within 100 feet of you.",
+        "Restores 314 health to all group mates within 100 feet of you.",
+        "Restores 322 health to all group mates within 100 feet of you.",
+        "Restores 331 health to all group mates within 100 feet of you.",
+        "Restores 339 health to all group mates within 100 feet of you.",
+        "Restores 347 health to all group mates within 100 feet of you.",
+        "Restores 357 health to all group mates within 100 feet of you.",
+        "Restores 365 health to all group mates within 100 feet of you.",
+        "Restores 373 health to all group mates within 100 feet of you.",
+        "Restores 382 health to all group mates within 100 feet of you."
+      ],
+      "path": "a"
     },
     {
       "id": 8242,
@@ -940,7 +1195,26 @@
       "cooldown": "10s cooldown",
       "note": "Only one Prayer may be active at a time.",
       "description": "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 412.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 412.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 429.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 445.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 462.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 478.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 495.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 511.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 528.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 544.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 561.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 577.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 594.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 610.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 627.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 643.",
+        "You chant a bolstering prayer, increasing the armor of group mates who stay within 100 feet of you by 660."
+      ],
+      "path": "a"
     },
     {
       "id": 8236,
@@ -954,8 +1228,27 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "Builds 15 Righteous Fury",
-      "description": "You call down the holy judgement of Sigmar, dealing 102 Spirit damage to the enemy.",
-      "category": "Ability"
+      "description": "You call down the holy judgement of Sigmar, dealing 50 Spirit damage to the enemy.",
+      "category": "Ability",
+      "descriptions": [
+        "You call down the holy judgement of Sigmar, dealing 50 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 51 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 53 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 55 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 56 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 58 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 60 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 61 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 63 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 65 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 66 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 68 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 70 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 71 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 73 Spirit damage to the enemy.",
+        "You call down the holy judgement of Sigmar, dealing 75 Spirit damage to the enemy."
+      ],
+      "path": "a"
     },
     {
       "id": 8239,
@@ -969,8 +1262,27 @@
       "incant": "0.5s cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "A quick heal that restores 468 health.Not affected by cooldown modification abilities.",
-      "category": "Ability"
+      "description": "A quick heal that restores 240 health.<br>Not affected by cooldown modification abilities.",
+      "category": "Ability",
+      "descriptions": [
+        "A quick heal that restores 240 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 247 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 255 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 264 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 271 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 279 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 288 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 295 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 303 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 312 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 319 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 327 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 336 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 343 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 351 health.<br>Not affected by cooldown modification abilities.",
+        "A quick heal that restores 360 health.<br>Not affected by cooldown modification abilities."
+      ],
+      "path": "a"
     },
     {
       "id": 8238,
@@ -984,8 +1296,27 @@
       "incant": "0.5s cast",
       "cooldown": "No cooldown",
       "note": "Requires 55 Righteous Fury",
-      "description": "Heals an ally for 258 points, and an additional 315 over 5 seconds.",
-      "category": "Ability"
+      "description": "Heals an ally for 225 points, and an additional 260 over 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Heals an ally for 225 points, and an additional 260 over 5 seconds.",
+        "Heals an ally for 232 points, and an additional 270 over 5 seconds.",
+        "Heals an ally for 239 points, and an additional 275 over 5 seconds.",
+        "Heals an ally for 247 points, and an additional 285 over 5 seconds.",
+        "Heals an ally for 254 points, and an additional 295 over 5 seconds.",
+        "Heals an ally for 261 points, and an additional 305 over 5 seconds.",
+        "Heals an ally for 270 points, and an additional 315 over 5 seconds.",
+        "Heals an ally for 277 points, and an additional 320 over 5 seconds.",
+        "Heals an ally for 284 points, and an additional 330 over 5 seconds.",
+        "Heals an ally for 292 points, and an additional 340 over 5 seconds.",
+        "Heals an ally for 299 points, and an additional 345 over 5 seconds.",
+        "Heals an ally for 306 points, and an additional 355 over 5 seconds.",
+        "Heals an ally for 315 points, and an additional 365 over 5 seconds.",
+        "Heals an ally for 322 points, and an additional 375 over 5 seconds.",
+        "Heals an ally for 329 points, and an additional 380 over 5 seconds.",
+        "Heals an ally for 337 points, and an additional 390 over 5 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 8256,
@@ -999,8 +1330,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Builds 25 Righteous Fury",
-      "description": "A powerful strike which deals 177 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
-      "category": "Ability"
+      "description": "A powerful strike which deals 125 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+      "category": "Ability",
+      "descriptions": [
+        "A powerful strike which deals 125 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 129 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 133 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 137 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 141 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 145 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 150 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 154 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 158 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 162 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 166 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 170 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 175 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 179 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 183 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic.",
+        "A powerful strike which deals 187 damage to your enemy and knocks the wind out of them for 4 seconds, Silencing them and making them unable to use magic."
+      ],
+      "path": "b"
     },
     {
       "id": 2504,
@@ -1014,8 +1364,28 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Builds 40 Righteous Fury",
-      "description": "You smash into your enemy, dealing 155 damage to them.  The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 232 health plus 50% of the damage that you dealt.",
-      "category": "Ability"
+      "description": "You smash into your enemy, dealing 100 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 225 health plus 50% of the damage that you dealt.",
+      "category": "Ability",
+      "clientId": 8252,
+      "descriptions": [
+        "You smash into your enemy, dealing 100 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 225 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 103 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 232 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 106 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 239 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 110 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 247 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 113 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 254 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 116 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 261 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 120 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 270 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 123 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 277 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 126 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 284 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 130 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 292 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 133 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 299 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 136 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 306 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 140 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 315 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 143 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 322 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 146 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 329 health plus 50% of the damage that you dealt.",
+        "You smash into your enemy, dealing 150 damage to them. The power of Sigmar erupts from your weapon, healing any of your groupmates within 100 feet for 337 health plus 50% of the damage that you dealt."
+      ],
+      "path": "b"
     },
     {
       "id": 8253,
@@ -1029,8 +1399,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Builds 25 Righteous Fury",
-      "description": "A blessed attack which deals 127 damage to your target, and increases your defensive target's Strength by 75 for 20 seconds.",
-      "category": "Ability"
+      "description": "A blessed attack which deals 75 damage to your target, and increases your defensive target's Strength by 75 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A blessed attack which deals 75 damage to your target, and increases your defensive target's Strength by 75 for 20 seconds.",
+        "A blessed attack which deals 77 damage to your target, and increases your defensive target's Strength by 78 for 20 seconds.",
+        "A blessed attack which deals 80 damage to your target, and increases your defensive target's Strength by 81 for 20 seconds.",
+        "A blessed attack which deals 82 damage to your target, and increases your defensive target's Strength by 84 for 20 seconds.",
+        "A blessed attack which deals 85 damage to your target, and increases your defensive target's Strength by 87 for 20 seconds.",
+        "A blessed attack which deals 87 damage to your target, and increases your defensive target's Strength by 90 for 20 seconds.",
+        "A blessed attack which deals 90 damage to your target, and increases your defensive target's Strength by 93 for 20 seconds.",
+        "A blessed attack which deals 92 damage to your target, and increases your defensive target's Strength by 96 for 20 seconds.",
+        "A blessed attack which deals 95 damage to your target, and increases your defensive target's Strength by 99 for 20 seconds.",
+        "A blessed attack which deals 97 damage to your target, and increases your defensive target's Strength by 102 for 20 seconds.",
+        "A blessed attack which deals 100 damage to your target, and increases your defensive target's Strength by 105 for 20 seconds.",
+        "A blessed attack which deals 102 damage to your target, and increases your defensive target's Strength by 108 for 20 seconds.",
+        "A blessed attack which deals 105 damage to your target, and increases your defensive target's Strength by 111 for 20 seconds.",
+        "A blessed attack which deals 107 damage to your target, and increases your defensive target's Strength by 114 for 20 seconds.",
+        "A blessed attack which deals 110 damage to your target, and increases your defensive target's Strength by 117 for 20 seconds.",
+        "A blessed attack which deals 112 damage to your target, and increases your defensive target's Strength by 120 for 20 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 8249,
@@ -1045,7 +1434,26 @@
       "cooldown": "10s cooldown",
       "note": "Only one Prayer may be active at a time.",
       "description": "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 200 health.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 200 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 206 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 212 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 220 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 226 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 232 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 240 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 246 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 252 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 260 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 266 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 272 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 280 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 286 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 292 health.",
+        "Any time a groupmate within 100 feet of you attacks an enemy, there is a 20% chance that they will regain 300 health."
+      ],
+      "path": "b"
     },
     {
       "id": 8244,
@@ -1053,14 +1461,33 @@
       "name": "Divine Assault",
       "type": "Damaging",
       "spec": "Path of Grace",
-      "minrank": "8",
+      "minrank": "6",
       "cost": "No AP Cost",
       "range": "5ft range",
       "incant": "3.0s cast",
       "cooldown": "8s cooldown",
       "note": "Requires 25 Righteous Fury per second",
-      "description": "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will.  You strike the target up to four times over 3 seconds, dealing 84 Spirit damage per hit.  Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
-      "category": "Ability"
+      "description": "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 50 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+      "category": "Ability",
+      "descriptions": [
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 50 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 51 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 53 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 55 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 56 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 58 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 60 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 61 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 63 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 65 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 66 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 68 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 70 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 71 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 73 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury.",
+        "You repeatedly assault an enemy, attacking their very spirit and offering it up to Sigmar's will. You strike the target up to four times over 3 seconds, dealing 75 Spirit damage per hit. Each hit heals your defensive target for 350% of the damage that was dealt.<br>This effect will end if you break your concentration, or run out of Righteous Fury."
+      ],
+      "path": "b"
     },
     {
       "id": 8268,
@@ -1074,8 +1501,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Builds 30 Righteous Fury",
-      "description": "Deals 177 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
-      "category": "Ability"
+      "description": "Deals 125 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 125 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 129 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 133 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 137 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 141 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 145 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 150 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 154 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 158 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 162 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 166 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 170 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 175 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 179 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 183 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%.",
+        "Deals 187 damage to your enemy and Blesses your defensive target for 15 seconds, increasing their chance to parry attacks by 10%."
+      ],
+      "path": "b"
     },
     {
       "id": 8255,
@@ -1089,8 +1535,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Builds 30 Righteous Fury",
-      "description": "Deals 177 damage to your target.  If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
-      "category": "Ability"
+      "description": "Deals 125 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 125 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 129 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 133 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 137 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 141 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 145 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 150 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 154 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 158 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 162 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 166 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 170 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 175 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 179 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 183 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds.",
+        "Deals 187 damage to your target. If they are Cursed, then they will also become snared, reducing their run speed by 40% for 6 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 8250,
@@ -1101,11 +1566,30 @@
       "minrank": "12",
       "cost": "45 Action Points",
       "range": "Self",
-      "incant": "1s cast",
+      "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Builds 45 Righteous Fury",
-      "description": "A sweeping blow which deals 103 damage to all enemies in front of you, up to 50 feet away.Builds an additional 15 Righteous Fury for each enemy that you strike.",
-      "category": "Ability"
+      "description": "A sweeping blow which deals 75 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+      "category": "Ability",
+      "descriptions": [
+        "A sweeping blow which deals 75 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 77 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 80 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 82 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 85 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 87 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 90 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 92 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 95 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 97 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 100 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 102 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 105 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 107 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 110 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike.",
+        "A sweeping blow which deals 112 damage to all enemies in front of you, up to 50 feet away.<br>Builds an additional 15 Righteous Fury for each enemy that you strike."
+      ],
+      "path": "c"
     },
     {
       "id": 8243,
@@ -1120,7 +1604,26 @@
       "cooldown": "10s cooldown",
       "note": "Only one Prayer may be active at a time.",
       "description": "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 150 Spirit damage.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 150 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 155 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 160 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 165 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 170 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 175 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 180 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 185 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 190 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 195 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 200 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 205 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 210 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 215 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 220 Spirit damage.",
+        "Any time one of your groupmates within 100 feet hits an enemy, there is a 20% chance they will deal an additional 225 Spirit damage."
+      ],
+      "path": "c"
     },
     {
       "id": 8257,
@@ -1134,8 +1637,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Builds 20 Righteous Fury",
-      "description": "A strike that deals 76 damage to your enemy, and an additional 115 damage over 10 seconds, and reduces their Initiative by 50.",
-      "category": "Ability"
+      "description": "A strike that deals 50 damage to your enemy, and an additional 65 damage over 10 seconds, and reduces their Initiative by 50.",
+      "category": "Ability",
+      "descriptions": [
+        "A strike that deals 50 damage to your enemy, and an additional 65 damage over 10 seconds, and reduces their Initiative by 50.",
+        "A strike that deals 51 damage to your enemy, and an additional 65 damage over 10 seconds, and reduces their Initiative by 52.",
+        "A strike that deals 53 damage to your enemy, and an additional 70 damage over 10 seconds, and reduces their Initiative by 54.",
+        "A strike that deals 55 damage to your enemy, and an additional 70 damage over 10 seconds, and reduces their Initiative by 56.",
+        "A strike that deals 56 damage to your enemy, and an additional 75 damage over 10 seconds, and reduces their Initiative by 58.",
+        "A strike that deals 58 damage to your enemy, and an additional 75 damage over 10 seconds, and reduces their Initiative by 60.",
+        "A strike that deals 60 damage to your enemy, and an additional 80 damage over 10 seconds, and reduces their Initiative by 62.",
+        "A strike that deals 61 damage to your enemy, and an additional 80 damage over 10 seconds, and reduces their Initiative by 64.",
+        "A strike that deals 63 damage to your enemy, and an additional 85 damage over 10 seconds, and reduces their Initiative by 66.",
+        "A strike that deals 65 damage to your enemy, and an additional 85 damage over 10 seconds, and reduces their Initiative by 68.",
+        "A strike that deals 66 damage to your enemy, and an additional 85 damage over 10 seconds, and reduces their Initiative by 70.",
+        "A strike that deals 68 damage to your enemy, and an additional 90 damage over 10 seconds, and reduces their Initiative by 72.",
+        "A strike that deals 70 damage to your enemy, and an additional 90 damage over 10 seconds, and reduces their Initiative by 74.",
+        "A strike that deals 71 damage to your enemy, and an additional 95 damage over 10 seconds, and reduces their Initiative by 76.",
+        "A strike that deals 73 damage to your enemy, and an additional 95 damage over 10 seconds, and reduces their Initiative by 78.",
+        "A strike that deals 75 damage to your enemy, and an additional 100 damage over 10 seconds, and reduces their Initiative by 80."
+      ],
+      "path": "c"
     },
     {
       "id": 8240,
@@ -1149,8 +1671,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Builds 30 Righteous Fury",
-      "description": "A powerful attack which deals 152 damage to your enemy.",
-      "category": "Ability"
+      "description": "A powerful attack which deals 100 damage to your enemy.",
+      "category": "Ability",
+      "descriptions": [
+        "A powerful attack which deals 100 damage to your enemy.",
+        "A powerful attack which deals 103 damage to your enemy.",
+        "A powerful attack which deals 106 damage to your enemy.",
+        "A powerful attack which deals 110 damage to your enemy.",
+        "A powerful attack which deals 113 damage to your enemy.",
+        "A powerful attack which deals 116 damage to your enemy.",
+        "A powerful attack which deals 120 damage to your enemy.",
+        "A powerful attack which deals 123 damage to your enemy.",
+        "A powerful attack which deals 126 damage to your enemy.",
+        "A powerful attack which deals 130 damage to your enemy.",
+        "A powerful attack which deals 133 damage to your enemy.",
+        "A powerful attack which deals 136 damage to your enemy.",
+        "A powerful attack which deals 140 damage to your enemy.",
+        "A powerful attack which deals 143 damage to your enemy.",
+        "A powerful attack which deals 146 damage to your enemy.",
+        "A powerful attack which deals 150 damage to your enemy."
+      ],
+      "path": "c"
     },
     {
       "id": 2936,
@@ -1164,11 +1705,31 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "Builds 35 Righteous Fury",
-      "description": "Deals 390 Spirit damage over 9 seconds to all enemies within 30 feet.",
-      "category": "Ability"
+      "description": "Deals 330 Spirit damage over 9 seconds to all enemies within 30 feet.",
+      "category": "Ability",
+      "clientId": 8271,
+      "descriptions": [
+        "Deals 330 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 339 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 351 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 363 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 372 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 384 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 396 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 405 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 417 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 429 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 438 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 450 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 462 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 471 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 483 Spirit damage over 9 seconds to all enemies within 30 feet.",
+        "Deals 495 Spirit damage over 9 seconds to all enemies within 30 feet."
+      ],
+      "path": "c"
     },
-	{
-	  "id": 14415,
+    {
+      "id": 14415,
       "image": "new/23404",
       "name": "Cleanse War Engine",
       "type": "Buff",
@@ -1180,10 +1741,10 @@
       "cooldown": "20s cooldown",
       "note": "Only usable on Siege Engines ",
       "description": "Siege Targetted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14414,
+      "category": "Ability"
+    },
+    {
+      "id": 14414,
       "image": "new/23414",
       "name": "Reinforce War Engine",
       "type": "Buff",
@@ -1195,10 +1756,10 @@
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
       "description": "You heal the ram for 750 health over the next 5 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14416,
+      "category": "Ability"
+    },
+    {
+      "id": 14416,
       "image": "new/23415",
       "name": "Shield the Skies",
       "type": "Buff",
@@ -1209,11 +1770,11 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "Ranged siege engines will deal 90% of the normal damage to you. You will also protect two other groupmates within 40 feet. Only one effect of this type may be on a player at a time.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 15102,
+      "description": "Ranged siege engines will deal 90% of the normal damage to you. You will also protect two other group mates within 40 feet. Only one effect of this type may be on a player at a time.",
+      "category": "Ability"
+    },
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1224,11 +1785,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1240,10 +1801,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1255,10 +1816,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1270,10 +1831,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1284,11 +1845,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1300,10 +1861,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1315,10 +1876,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1329,11 +1890,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1345,10 +1906,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1359,11 +1920,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1375,10 +1936,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1390,10 +1951,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1405,10 +1966,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1420,10 +1981,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1434,11 +1995,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1450,10 +2011,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1464,11 +2025,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1480,10 +2041,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1495,10 +2056,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1510,10 +2071,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1525,10 +2086,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1539,11 +2100,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1555,10 +2116,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1570,10 +2131,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1585,10 +2146,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1600,10 +2161,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1614,8 +2175,8 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	}
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    }
   ]
 }

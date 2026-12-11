@@ -30,37 +30,37 @@
     588,
     9281,
     9265,
-    9255, 
-	14414,
-	14415,
-	14416,
-	15102,
-	15100,
-	15101,
-	15115,
-	15117,
-	15116,
-	15124,
-	15126,
-	15125,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    9255,
+    14414,
+    14415,
+    14416,
+    15102,
+    15100,
+    15101,
+    15115,
+    15117,
+    15116,
+    15124,
+    15126,
+    15125,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -143,7 +143,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Resurrects all groupmates within 30 feet. Anyone who is brought back from the dead will also be healed for 424 over 9 seconds, and they will deal 20% more damage for 10 seconds.",
+      "description": "Resurrects all groupmates within 30 feet. Anyone who is brought back from the dead will also be healed for 160 over 9 seconds, and they will deal 20% more damage for 10 seconds.",
       "category": "Morale"
     },
     {
@@ -219,7 +219,8 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Your healing abilities become 40% more effective when the target is below 25% hit points.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "clientId": 9283
     },
     {
       "id": 823,
@@ -278,7 +279,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A strong heal that will restore 1800 health to your target.",
+      "description": "A strong heal that will restore 1,800 health to your target.",
       "category": "Morale"
     },
     {
@@ -293,7 +294,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 25% more damage, but all of your casted heals become 20% less effective.",
+      "description": "You deal 25% more damage, but all of your healing becomes 20% less effective.",
       "category": "CareerTactic"
     },
     {
@@ -308,7 +309,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Each group member within 100 feet is surrounded by a protective shield for the next 10 seconds that will absorb up to 4500 damage from melee abilities.",
+      "description": "Each group member within 100 feet is surrounded by a protective shield for the next 10 seconds that will absorb up to 4,500 damage from melee abilities.",
       "category": "Morale"
     },
     {
@@ -353,7 +354,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -428,7 +429,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "If Cleansing Light successfully removes an effect from an ally, then they will also regain 534 health over 9 seconds.",
+      "description": "If Cleansing Light successfully removes an effect from an ally, then they will also regain 336 health over 9 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -443,8 +444,9 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You gain a shield that absorbs 3600 damage for 60 seconds.",
-      "category": "Morale"
+      "description": "You gain a shield that absorbs 3,600 damage for 60 seconds.",
+      "category": "Morale",
+      "clientId": 9302
     },
     {
       "id": 9238,
@@ -458,7 +460,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Force increases effectiveness.<br>Builds Tranquility",
-      "description": "Heals your target for 1700 health over 15 seconds.",
+      "description": "Heals your target for 1,500 health over 15 seconds.",
       "category": "Ability"
     },
     {
@@ -608,7 +610,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You call forth a powerful gust of wind which slams into enemies within 30 feet of you, knocking players away a medium distance and knocking monsters down.  Anyone hit by the wind becomes snared, reducing their run speed by 20% for 10 seconds.",
+      "description": "You call forth a powerful gust of wind which slams into enemies within 30 feet of you, knocking players away a medium distance and knocking monsters down. Anyone hit by the wind becomes snared, reducing their run speed by 20% for 10 seconds.",
       "category": "Ability"
     },
     {
@@ -638,8 +640,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 711 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
-      "category": "Ability"
+      "description": "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 645 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 645 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 665 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 686 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 709 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 730 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 750 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 774 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 794 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 815 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 838 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 859 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 879 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 903 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 923 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 944 health if they are still alive. A player may only be affected by a single Magical Infusion at a time.",
+        "Infuses protective magic into an ally for 30 seconds, allowing them to recover from near fatal wounds.If the allies health is reduced below 20%, this effect will immediately dispel itself to restore 967 health if they are still alive. A player may only be affected by a single Magical Infusion at a time."
+      ],
+      "path": "a"
     },
     {
       "id": 9293,
@@ -669,22 +690,26 @@
       "cooldown": "20s cooldown",
       "note": "",
       "description": "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 50 and become snared, reducing their run speed by 60%.",
-      "category": "Ability"
-    },
-    {
-      "id": 9297,
-      "image": "new/22706",
-      "name": "Apotheosis",
-      "type": "Buff",
-      "spec": "Path of Isha",
-      "minrank": "27",
-      "cost": "Tactic",
-      "range": "Self",
-      "incant": "Passive",
-      "cooldown": "No cooldown",
-      "note": "",
-      "description": "Any time you use Cleansing Light on an ally, you will now remove one Hex or Ailment from all groupmates within 50 feet of them.",
-      "category": "CareerTactic"
+      "category": "Ability",
+      "descriptions": [
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 50 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 52 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 54 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 56 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 58 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 60 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 62 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 64 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 66 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 68 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 70 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 72 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 74 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 76 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 78 and become snared, reducing their run speed by 60%.",
+        "For 10 seconds, all enemies within 20 feet of a spot that you select will have their Initiative reduced by 80 and become snared, reducing their run speed by 60%."
+      ],
+      "path": "a"
     },
     {
       "id": 9258,
@@ -698,8 +723,27 @@
       "incant": "3.0s cast",
       "cooldown": "13s cooldown",
       "note": "Force increases effectiveness.<br>Builds Tranquility.",
-      "description": "You focus your powers on your defensive target, restoring up to 1256 health to them over 3 seconds.  This effect will end if you break your concentration, or if you run out of action points.",
-      "category": "Ability"
+      "description": "You focus your powers on your defensive target, restoring up to 1,080 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+      "category": "Ability",
+      "descriptions": [
+        "You focus your powers on your defensive target, restoring up to 1,080 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,112 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,148 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,188 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,220 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,256 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,296 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,328 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,364 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,404 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,436 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,472 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,512 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,544 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,580 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points.",
+        "You focus your powers on your defensive target, restoring up to 1,620 health to them over 3 seconds. This effect will end if you break your concentration, or if you run out of action points."
+      ],
+      "path": "a"
     },
     {
       "id": 9308,
@@ -713,8 +757,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "All group mates within 100 feet regain 800 health over 15 seconds, and become surrounded by a magical barrier which will absorb 2400 damage.",
-      "category": "Morale"
+      "description": "All group mates within 100 feet regain 800 health over 15 seconds, and become surrounded by a magical barrier which will absorb 2,400 damage.",
+      "category": "Morale",
+      "descriptions": [
+        "All group mates within 100 feet regain 800 health over 15 seconds, and become surrounded by a magical barrier which will absorb 2,400 damage.",
+        "All group mates within 100 feet regain 820 health over 15 seconds, and become surrounded by a magical barrier which will absorb 2,472 damage.",
+        "All group mates within 100 feet regain 850 health over 15 seconds, and become surrounded by a magical barrier which will absorb 2,556 damage.",
+        "All group mates within 100 feet regain 880 health over 15 seconds, and become surrounded by a magical barrier which will absorb 2,640 damage.",
+        "All group mates within 100 feet regain 900 health over 15 seconds, and become surrounded by a magical barrier which will absorb 2,712 damage.",
+        "All group mates within 100 feet regain 930 health over 15 seconds, and become surrounded by a magical barrier which will absorb 2,796 damage.",
+        "All group mates within 100 feet regain 960 health over 15 seconds, and become surrounded by a magical barrier which will absorb 2,880 damage.",
+        "All group mates within 100 feet regain 980 health over 15 seconds, and become surrounded by a magical barrier which will absorb 2,952 damage.",
+        "All group mates within 100 feet regain 1,010 health over 15 seconds, and become surrounded by a magical barrier which will absorb 3,036 damage.",
+        "All group mates within 100 feet regain 1,040 health over 15 seconds, and become surrounded by a magical barrier which will absorb 3,120 damage.",
+        "All group mates within 100 feet regain 1,060 health over 15 seconds, and become surrounded by a magical barrier which will absorb 3,192 damage.",
+        "All group mates within 100 feet regain 1,090 health over 15 seconds, and become surrounded by a magical barrier which will absorb 3,276 damage.",
+        "All group mates within 100 feet regain 1,120 health over 15 seconds, and become surrounded by a magical barrier which will absorb 3,360 damage.",
+        "All group mates within 100 feet regain 1,140 health over 15 seconds, and become surrounded by a magical barrier which will absorb 3,432 damage.",
+        "All group mates within 100 feet regain 1,170 health over 15 seconds, and become surrounded by a magical barrier which will absorb 3,516 damage.",
+        "All group mates within 100 feet regain 1,200 health over 15 seconds, and become surrounded by a magical barrier which will absorb 3,600 damage."
+      ],
+      "path": "a"
     },
     {
       "id": 9266,
@@ -728,8 +791,27 @@
       "incant": "2.0s cast",
       "cooldown": "20s cooldown",
       "note": "Tranquility reduces cast time.<br>Builds Force.",
-      "description": "Deals 205 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
-      "category": "Ability"
+      "description": "Deals 166 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 166 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 171 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 176 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 182 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 187 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 192 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 199 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 204 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 210 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 215 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 220 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 226 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 232 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 238 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 243 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards.",
+        "Deals 248 Spirit damage to your target and all other enemies within 20 feet of them, and knocks them backwards."
+      ],
+      "path": "b"
     },
     {
       "id": 9290,
@@ -743,8 +825,27 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim.  Whenever this happens, they will also suffer an additional 150 Spirit damage.",
-      "category": "CareerTactic"
+      "description": "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 150 Spirit damage.",
+      "category": "CareerTactic",
+      "descriptions": [
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 150 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 155 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 160 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 165 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 170 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 175 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 180 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 185 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 190 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 195 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 200 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 205 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 210 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 215 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 220 Spirit damage.",
+        "All of your damaging spells gain a 25% chance to remove 1 Blessing from the victim. Whenever this happens, they will also suffer an additional 225 Spirit damage."
+      ],
+      "path": "b"
     },
     {
       "id": 9247,
@@ -758,23 +859,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Tranquility increases effectiveness.<br>Builds Force.",
-      "description": "Deals 552 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
-      "category": "Ability"
-    },
-    {
-      "id": 2748,
-      "image": "new/22696",
-      "name": "Khaine's Touch",
-      "type": "Buff",
-      "spec": "Path of Asuryan",
-      "minrank": "27",
-      "cost": "Tactic",
-      "range": "Self",
-      "incant": "Passive",
-      "cooldown": "No cooldown",
-      "note": "",
-      "description": "Reduces the duration and tick interval of Searing Touch by 50%. Khaine's price however will reduce the effectiveness of your healing abilities by 20% and increases the cooldown of Searing Touch by 50%.",
-      "category": "CareerTactic"
+      "description": "Deals 435 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 435 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 447 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 462 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 477 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 492 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 504 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 522 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 534 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 549 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 564 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 579 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 591 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 609 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 621 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 636 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective.",
+        "Deals 651 Spirit damage to your target over 9 seconds, and causes all heals that they receive to become 50% less effective."
+      ],
+      "path": "b"
     },
     {
       "id": 9271,
@@ -788,8 +893,27 @@
       "incant": "2.0s cast",
       "cooldown": "60s cooldown",
       "note": "Tranquility reduces cast time.<br>Builds Force.",
-      "description": "A groupmate becomes surrounded by dangerous energies for 10 seconds.  Every 2 seconds, all enemies within 30 feet of them will suffer 146 Spirit damage.",
-      "category": "Ability"
+      "description": "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 133 Spirit damage.",
+      "category": "Ability",
+      "descriptions": [
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 133 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 136 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 140 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 146 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 150 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 154 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 159 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 163 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 167 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 172 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 176 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 180 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 186 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 190 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 194 Spirit damage.",
+        "A groupmate becomes surrounded by dangerous energies for 10 seconds. Every 2 seconds, all enemies within 30 feet of them will suffer 199 Spirit damage."
+      ],
+      "path": "b"
     },
     {
       "id": 9309,
@@ -833,8 +957,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": " Builds Force.",
-      "description": "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 338 Spirit damage and reducing their Spirit resistance by 236 for 20 seconds.",
-      "category": "Ability"
+      "description": "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 275 Spirit damage and reducing their Spirit resistance by 236 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 275 Spirit damage and reducing their Spirit resistance by 236 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 283 Spirit damage and reducing their Spirit resistance by 245 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 292 Spirit damage and reducing their Spirit resistance by 255 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 302 Spirit damage and reducing their Spirit resistance by 264 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 311 Spirit damage and reducing their Spirit resistance by 274 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 320 Spirit damage and reducing their Spirit resistance by 283 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 330 Spirit damage and reducing their Spirit resistance by 292 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 338 Spirit damage and reducing their Spirit resistance by 302 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 347 Spirit damage and reducing their Spirit resistance by 311 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 357 Spirit damage and reducing their Spirit resistance by 321 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 366 Spirit damage and reducing their Spirit resistance by 330 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 375 Spirit damage and reducing their Spirit resistance by 340 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 385 Spirit damage and reducing their Spirit resistance by 349 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 393 Spirit damage and reducing their Spirit resistance by 359 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 402 Spirit damage and reducing their Spirit resistance by 368 for 20 seconds.",
+        "A cone of energy strikes enemies in front of you, up to 65 feet away, dealing 412 Spirit damage and reducing their Spirit resistance by 378 for 20 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9292,
@@ -863,23 +1006,27 @@
       "incant": "1.0s cast",
       "cooldown": "30s cooldown",
       "note": "Tranquility reduces cast time.<br>Builds Force.",
-      "description": "Deals 284 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
-      "category": "Ability"
-    },
-    {
-      "id": 2305,
-      "image": "new/22705",
-      "name": "Penetrating Siphon",
-      "type": "Buff",
-      "spec": "Path of Vaul",
-      "minrank": "1",
-      "cost": "Tactic",
-      "range": "Self",
-      "incant": "Passive",
-      "cooldown": "No cooldown",
-      "note": "",
-      "description": "Balance Essence and Energy of Vaul will now inflict 458 Spirit damage, but no longer receive a base healing value, instead healing for only 50% of the damage dealt.",
-      "category": "CareerTactic"
+      "description": "Deals 225 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 225 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 232 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 240 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 247 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 255 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 262 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 270 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 277 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 285 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 292 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 300 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 307 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 315 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 322 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 330 Spirit damage and silences your target, making them unable to use magic for 5 seconds.",
+        "Deals 337 Spirit damage and silences your target, making them unable to use magic for 5 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 2302,
@@ -893,8 +1040,28 @@
       "incant": "2.0s cast",
       "cooldown": "5s cooldown",
       "note": "Tranquility reduces cast time.<br>Builds Force.",
-      "description": "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 251 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
-      "category": "Ability"
+      "description": "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 199 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+      "category": "Ability",
+      "clientId": 9274,
+      "descriptions": [
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 199 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 206 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 212 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 219 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 226 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 232 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 239 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 246 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 252 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 259 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 266 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 272 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 279 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 285 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 292 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage.",
+        "A wash of power leeches the breath from your target and up to four other enemies within 20 feet of them, dealing 299 Spirit damage to each. Their stolen breath will heal your defensive target for 150% of the inflicted damage."
+      ],
+      "path": "c"
     },
     {
       "id": 9248,
@@ -909,7 +1076,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases all resistances of everyone in your group within 100 feet by 157 for 1 hour.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Increases all resistances of everyone in your group within 100 feet by 157 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 163 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 170 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 176 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 182 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 189 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 195 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 201 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 207 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 214 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 220 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 226 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 233 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 239 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 245 for 1 hour.",
+        "Increases all resistances of everyone in your group within 100 feet by 252 for 1 hour."
+      ],
+      "path": "a"
     },
     {
       "id": 9236,
@@ -923,8 +1109,27 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "Force reduces cast time.<br>Builds Tranquility",
-      "description": "Your target regains 258 health immediately, then continues to gain another 315 health over 5 seconds.",
-      "category": "Ability"
+      "description": "Your target regains 225 health immediately, then continues to gain another 260 health over 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Your target regains 225 health immediately, then continues to gain another 260 health over 5 seconds.",
+        "Your target regains 232 health immediately, then continues to gain another 270 health over 5 seconds.",
+        "Your target regains 239 health immediately, then continues to gain another 275 health over 5 seconds.",
+        "Your target regains 247 health immediately, then continues to gain another 285 health over 5 seconds.",
+        "Your target regains 254 health immediately, then continues to gain another 295 health over 5 seconds.",
+        "Your target regains 261 health immediately, then continues to gain another 305 health over 5 seconds.",
+        "Your target regains 270 health immediately, then continues to gain another 315 health over 5 seconds.",
+        "Your target regains 277 health immediately, then continues to gain another 320 health over 5 seconds.",
+        "Your target regains 284 health immediately, then continues to gain another 330 health over 5 seconds.",
+        "Your target regains 292 health immediately, then continues to gain another 340 health over 5 seconds.",
+        "Your target regains 299 health immediately, then continues to gain another 345 health over 5 seconds.",
+        "Your target regains 306 health immediately, then continues to gain another 355 health over 5 seconds.",
+        "Your target regains 315 health immediately, then continues to gain another 365 health over 5 seconds.",
+        "Your target regains 322 health immediately, then continues to gain another 375 health over 5 seconds.",
+        "Your target regains 329 health immediately, then continues to gain another 380 health over 5 seconds.",
+        "Your target regains 337 health immediately, then continues to gain another 390 health over 5 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9244,
@@ -939,7 +1144,26 @@
       "cooldown": "5s cooldown",
       "note": "Target must be Hexed or Ailing",
       "description": "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 175 damage over 10 seconds.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 175 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 180 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 186 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 192 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 198 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 204 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 210 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 215 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 221 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 227 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 233 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 239 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 245 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 250 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 256 damage over 10 seconds.",
+        "You cleanse an ally's wound and remove one Ailment or Hex. If an effect is removed, your ally will absorb up to 262 damage over 10 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9242,
@@ -953,8 +1177,27 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "Force reduces cast time.<br>Builds Tranquility",
-      "description": "Heals your target for 883 health.This is a fragile spell, and will always be set back by a large amount if you are damaged while casting it.",
-      "category": "Ability"
+      "description": "Heals your target for 750 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+      "category": "Ability",
+      "descriptions": [
+        "Heals your target for 750 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 774 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 798 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 825 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 849 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 873 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 900 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 924 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 948 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 975 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 999 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 1,023 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 1,050 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 1,074 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 1,098 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 1,125 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it."
+      ],
+      "path": "a"
     },
     {
       "id": 9245,
@@ -968,8 +1211,27 @@
       "incant": "2.5s cast",
       "cooldown": "No cooldown",
       "note": "Force reduces cast time.<br>Builds Tranquility",
-      "description": "Heals your entire group for 643 health.",
-      "category": "Ability"
+      "description": "Heals your entire group for 510 health.",
+      "category": "Ability",
+      "descriptions": [
+        "Heals your entire group for 510 health.",
+        "Heals your entire group for 526 health.",
+        "Heals your entire group for 542 health.",
+        "Heals your entire group for 561 health.",
+        "Heals your entire group for 577 health.",
+        "Heals your entire group for 593 health.",
+        "Heals your entire group for 612 health.",
+        "Heals your entire group for 628 health.",
+        "Heals your entire group for 644 health.",
+        "Heals your entire group for 663 health.",
+        "Heals your entire group for 679 health.",
+        "Heals your entire group for 695 health.",
+        "Heals your entire group for 714 health.",
+        "Heals your entire group for 730 health.",
+        "Heals your entire group for 746 health.",
+        "Heals your entire group for 765 health."
+      ],
+      "path": "a"
     },
     {
       "id": 9250,
@@ -978,13 +1240,32 @@
       "type": "Damaging",
       "spec": "Path of Asuryan",
       "minrank": "6",
-      "cost": "13 Action Points / Sec",
+      "cost": "25 Action Points / Sec",
       "range": "100ft range",
       "incant": "6.0s cast",
       "cooldown": "11s cooldown",
       "note": "Tranquility increases effectiveness.<br>Builds Force",
-      "description": "You concentrate on your target for up to 6 seconds, repeatedly dealing  344 Spirit damage to them as long as you maintain your concentration.",
-      "category": "Ability"
+      "description": "You concentrate on your target for up to 6 seconds, repeatedly dealing 266 Spirit damage to them as long as you maintain your concentration.",
+      "category": "Ability",
+      "descriptions": [
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 266 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 273 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 283 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 292 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 300 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 309 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 319 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 327 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 336 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 345 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 353 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 363 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 372 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 380 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 389 Spirit damage to them as long as you maintain your concentration.",
+        "You concentrate on your target for up to 6 seconds, repeatedly dealing 399 Spirit damage to them as long as you maintain your concentration."
+      ],
+      "path": "b"
     },
     {
       "id": 9237,
@@ -998,8 +1279,27 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "Tranquility reduces cast time.<br>Builds Force",
-      "description": "A lance of brilliant energy erupts from your staff, dealing 344 Spirit damage to your target.",
-      "category": "Ability"
+      "description": "Deals 266 Spirit damage to your target.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 266 Spirit damage to your target.",
+        "Deals 273 Spirit damage to your target.",
+        "Deals 283 Spirit damage to your target.",
+        "Deals 292 Spirit damage to your target.",
+        "Deals 300 Spirit damage to your target.",
+        "Deals 309 Spirit damage to your target.",
+        "Deals 319 Spirit damage to your target.",
+        "Deals 327 Spirit damage to your target.",
+        "Deals 336 Spirit damage to your target.",
+        "Deals 345 Spirit damage to your target.",
+        "Deals 353 Spirit damage to your target.",
+        "Deals 363 Spirit damage to your target.",
+        "Deals 372 Spirit damage to your target.",
+        "Deals 380 Spirit damage to your target.",
+        "Deals 389 Spirit damage to your target.",
+        "Deals 399 Spirit damage to your target."
+      ],
+      "path": "b"
     },
     {
       "id": 9264,
@@ -1013,8 +1313,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Tranquility increases effectiveness.<br>Builds Force",
-      "description": "Deals 204 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
-      "category": "Ability"
+      "description": "Deals 435 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 435 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 447 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 462 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 477 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 492 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 504 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 522 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 534 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 549 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 564 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 579 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 591 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 609 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 621 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 636 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%.",
+        "Deals 651 Spirit damage over 9 seconds and reduces your target's damage and chance to critically hit by 5%."
+      ],
+      "path": "b"
     },
     {
       "id": 9239,
@@ -1028,8 +1347,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Tranquility increases effectiveness.<br>Builds Force",
-      "description": "Deals 710 Spirit damage to your target over 15 seconds.",
-      "category": "Ability"
+      "description": "Deals 535 Spirit damage to your target over 15 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 535 Spirit damage to your target over 15 seconds.",
+        "Deals 550 Spirit damage to your target over 15 seconds.",
+        "Deals 570 Spirit damage to your target over 15 seconds.",
+        "Deals 590 Spirit damage to your target over 15 seconds.",
+        "Deals 605 Spirit damage to your target over 15 seconds.",
+        "Deals 625 Spirit damage to your target over 15 seconds.",
+        "Deals 645 Spirit damage to your target over 15 seconds.",
+        "Deals 660 Spirit damage to your target over 15 seconds.",
+        "Deals 675 Spirit damage to your target over 15 seconds.",
+        "Deals 695 Spirit damage to your target over 15 seconds.",
+        "Deals 715 Spirit damage to your target over 15 seconds.",
+        "Deals 730 Spirit damage to your target over 15 seconds.",
+        "Deals 750 Spirit damage to your target over 15 seconds.",
+        "Deals 765 Spirit damage to your target over 15 seconds.",
+        "Deals 785 Spirit damage to your target over 15 seconds.",
+        "Deals 805 Spirit damage to your target over 15 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 9267,
@@ -1043,8 +1381,27 @@
       "incant": "1.0s cast",
       "cooldown": "5s cooldown",
       "note": "Tranquility reduces cast time.<br>Builds Force",
-      "description": "Calls forth the wrath of Asuryan in the form of a pillar of magical energy, dealing 309 Spirit damage to your target.",
-      "category": "Ability"
+      "description": "Deals 250 Spirit damage to a nearby target.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 250 Spirit damage to a nearby target.",
+        "Deals 258 Spirit damage to a nearby target.",
+        "Deals 266 Spirit damage to a nearby target.",
+        "Deals 275 Spirit damage to a nearby target.",
+        "Deals 283 Spirit damage to a nearby target.",
+        "Deals 291 Spirit damage to a nearby target.",
+        "Deals 300 Spirit damage to a nearby target.",
+        "Deals 308 Spirit damage to a nearby target.",
+        "Deals 316 Spirit damage to a nearby target.",
+        "Deals 325 Spirit damage to a nearby target.",
+        "Deals 333 Spirit damage to a nearby target.",
+        "Deals 341 Spirit damage to a nearby target.",
+        "Deals 350 Spirit damage to a nearby target.",
+        "Deals 358 Spirit damage to a nearby target.",
+        "Deals 366 Spirit damage to a nearby target.",
+        "Deals 375 Spirit damage to a nearby target."
+      ],
+      "path": "b"
     },
     {
       "id": 9241,
@@ -1058,8 +1415,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Tranquility increases effectiveness.<br>Builds Force",
-      "description": "Deals 1072 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
-      "category": "Ability"
+      "description": "Deals 840 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 840 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 864 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 888 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 920 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 944 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 976 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 1,008 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 1,032 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 1,056 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 1,088 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 1,112 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 1,144 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 1,176 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 1,200 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 1,224 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick.",
+        "Deals 1,256 Spirit damage to your target over 24 seconds and heals your defensive target for 150% of the damage done on each tick."
+      ],
+      "path": "c"
     },
     {
       "id": 9268,
@@ -1074,7 +1450,26 @@
       "cooldown": "20s cooldown",
       "note": "Force increases effectiveness.<br>Builds Tranquility<br>Target must be in your group or warband.",
       "description": "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 925 damage.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 925 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 954 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 984 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,017 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,047 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,076 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,110 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,139 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,169 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,202 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,232 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,261 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,295 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,324 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,354 damage.",
+        "Surrounds an ally with a magical barrier for up to 9 seconds which will absorb up to 1,387 damage."
+      ],
+      "path": "c"
     },
     {
       "id": 9240,
@@ -1089,7 +1484,26 @@
       "cooldown": "10s cooldown",
       "note": "",
       "description": "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 75 for 20 seconds.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 75 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 78 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 81 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 84 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 87 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 90 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 93 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 96 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 99 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 102 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 105 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 108 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 111 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 114 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 117 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Intelligence, Strength and Ballistic Skill reduced by 120 for 20 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9252,
@@ -1104,7 +1518,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Your target and all other enemies within 20 feet of them have their Toughness reduced by 75 for 20 seconds.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 75 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 78 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 81 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 84 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 87 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 90 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 93 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 96 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 99 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 102 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 105 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 108 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 111 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 114 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 117 for 20 seconds.",
+        "Your target and all other enemies within 20 feet of them have their Toughness reduced by 120 for 20 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 2300,
@@ -1118,11 +1551,31 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "Tranquility reduces cast time.<br>Builds Force",
-      "description": "Deals 277 damage to your target, and heals your defensive target for 150% of the damage done.",
-      "category": "Ability"
+      "description": "Deals 199 damage to your target, and heals your defensive target for 150% of the damage done.",
+      "category": "Ability",
+      "clientId": 9257,
+      "descriptions": [
+        "Deals 199 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 206 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 212 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 219 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 226 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 232 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 239 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 246 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 252 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 259 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 266 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 272 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 279 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 285 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 292 damage to your target, and heals your defensive target for 150% of the damage done.",
+        "Deals 299 damage to your target, and heals your defensive target for 150% of the damage done."
+      ],
+      "path": "c"
     },
-	{
-	  "id": 9291,
+    {
+      "id": 9291,
       "image": "new/22709",
       "name": "Expanded Control",
       "type": "Buff",
@@ -1134,10 +1587,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Reduces the build time of Balance Essence by 0.5 seconds but increases the cost by 10 Action Points",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 9289,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 9289,
       "image": "new/22703",
       "name": "Forked Lancing",
       "type": "Buff",
@@ -1149,10 +1602,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Radiant Lance will now affect two enemies within 15 feet of your target.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 9294,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 9294,
       "image": "new/22694",
       "name": "Increased Conductivity",
       "type": "Buff",
@@ -1164,10 +1617,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Your Path of Asuryan abilities are now 15% harder to Block or Disrupt.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 9287,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 9287,
       "image": "new/22706",
       "name": "Balanced Mending",
       "type": "Buff",
@@ -1179,10 +1632,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Your Healing Energy is 35% more effective on other people, but 15% less effective on you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 14415,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 14415,
       "image": "new/23404",
       "name": "Cleanse War Engine",
       "type": "Buff",
@@ -1194,10 +1647,10 @@
       "cooldown": "20s cooldown",
       "note": "Only usable on Siege Engines ",
       "description": "Siege Targetted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14414,
+      "category": "Ability"
+    },
+    {
+      "id": 14414,
       "image": "new/23414",
       "name": "Reinforce War Engine",
       "type": "Buff",
@@ -1209,10 +1662,10 @@
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
       "description": "You heal the ram for 750 health over the next 5 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14416,
+      "category": "Ability"
+    },
+    {
+      "id": 14416,
       "image": "new/23415",
       "name": "Shield the Skies",
       "type": "Buff",
@@ -1223,11 +1676,11 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "Ranged siege engines will deal 90% of the normal damage to you. You will also protect two other groupmates within 40 feet. Only one effect of this type may be on a player at a time.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 15102,
+      "description": "Ranged siege engines will deal 90% of the normal damage to you. You will also protect two other group mates within 40 feet. Only one effect of this type may be on a player at a time.",
+      "category": "Ability"
+    },
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1238,11 +1691,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1254,10 +1707,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1269,10 +1722,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1284,10 +1737,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1298,11 +1751,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1314,10 +1767,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1329,10 +1782,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1343,11 +1796,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1359,10 +1812,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1373,11 +1826,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1389,10 +1842,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1404,10 +1857,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1419,10 +1872,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1434,10 +1887,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1448,11 +1901,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1464,10 +1917,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1478,11 +1931,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1494,10 +1947,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1509,10 +1962,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1524,10 +1977,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1539,10 +1992,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1553,11 +2006,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1569,10 +2022,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1584,10 +2037,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1599,10 +2052,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1614,10 +2067,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1628,8 +2081,8 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	}
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    }
   ]
 }

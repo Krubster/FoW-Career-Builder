@@ -35,36 +35,36 @@
     1723,
     1681,
     1707,
-	14418,
-	14419,
-	14420,
-	15102,
-	15100,
-	15101,
-	15115,
-	15117,
-	15116,
-	15124,
-	15126,
-	15125,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    14418,
+    14419,
+    14420,
+    15102,
+    15100,
+    15101,
+    15115,
+    15117,
+    15116,
+    15124,
+    15126,
+    15125,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -147,7 +147,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Follow 'me Lead will deal an additional 375 damage over 5 seconds.",
+      "description": "Follow 'me Lead will deal an additional 300 damage over 5 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -177,7 +177,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Cooldown on Shut Yer Face is reduced by 5 seconds and damage is increased to 427",
+      "description": "Cooldown on Shut Yer Face is reduced by 5 seconds and damage is increased to 375",
       "category": "CareerTactic"
     },
     {
@@ -192,7 +192,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You challenge all opponents in front of you, making monsters hate you more. While challenged, your opponents will deal only 70% damage to everyone other than you. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
+      "description": "You challenge all opponents in front of you, forcing monsters to attack you. While challenged, your opponents will deal only 70% damage to everyone other than you. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
       "category": "Ability"
     },
     {
@@ -207,7 +207,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Both you and your target are held tightly in place for 10 seconds, and neither one of you can move.<BR>This effect cannot be dispelled or broken.",
+      "description": "Both you and your target are held tightly in place for 10 seconds, and neither one of you can move.<br>This effect can not be dispelled or broken.",
       "category": "Morale"
     },
     {
@@ -222,7 +222,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "You suddenly realize that you could smash things better with a different plan.<BR><BR>   No Plan:  You gain Da Good Plan.<BR>   Da Good Plan:  You gain Da Best Plan.<BR>   Da Best Plan:  You gain Da Good Plan.",
+      "description": "You suddenly realize that you could smash things better with a different plan.<br><br> No Plan: You gain Da Good Plan.<br> Da Good Plan: You gain Da Best Plan.<br> Da Best Plan: You gain Da Good Plan.",
       "category": "Ability"
     },
     {
@@ -252,7 +252,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "All targets within 30 feet of you take 1200 damage and are Silenced, unable to use Magic for 5 seconds.",
+      "description": "All targets within 30 feet of you take 1,200 damage and are Silenced, unable to use Magic for 5 seconds.",
       "category": "Morale"
     },
     {
@@ -267,7 +267,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A powerful melee attack that reduces your target's armor by 1056 and deals 900 damage over 15 seconds.",
+      "description": "A powerful melee attack that reduces armor by 1,056 and deals 900 damage over 15 seconds",
       "category": "Morale"
     },
     {
@@ -312,7 +312,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -372,7 +372,7 @@
       "incant": "12s cast",
       "cooldown": "No cooldown",
       "note": "Requires Shield",
-      "description": "You focus your defenses against enemy fire, increasing your chances to dodge and disrupt by 45% for 12 seconds. You will also defend all allies behind you, up to 50 feet away, increasing their chances to dodge and disrupt by 15% as long as they remain at your back. Allies may have this effect stacked on them up to 3 times.<BR>This effect will end if you break your concentration, or run out of action points.",
+      "description": "You focus your defenses against enemy fire, increasing your chances to dodge and disrupt by 45% for 12 seconds. You will also defend all allies behind you, up to 50 feet away, increasing their chances to dodge and disrupt by 15% as long as they remain at your back. Allies may have this effect stacked on them up to 3 times.<br>This effect will end if you break your concentration, or run out of action points.",
       "category": "Ability"
     },
     {
@@ -432,7 +432,7 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A basic throwing attack that inflicts 104 damage. Has a chance to deal 703 damage to a severely wounded target if you are behind them.",
+      "description": "A basic throwing attack that inflicts 75 damage. Has a chance to deal 674 damage to a severely wounded target if you are behind them.",
       "category": "Ability"
     },
     {
@@ -507,7 +507,7 @@
       "incant": "3.0s cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You repeatedly attack all enemies in a line in front of you, inflicting 300 damage every second for 3 seconds, up to 65 feet away, for as long as you maintain your concentration.",
+      "description": "Repeatedly attack all enemies in a line in front of you, inflicting 300 damage every second for 3 seconds, up to 65 feet away.",
       "category": "Morale"
     },
     {
@@ -552,7 +552,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Target must have an Enchantment",
-      "description": "A shattering attack that removes one Enchantment from your enemy and deals 127 damage.",
+      "description": "A shattering attack that removes one Enchantment from your enemy and do 75 damage.",
       "category": "Ability"
     },
     {
@@ -597,7 +597,7 @@
       "incant": "Instant cast",
       "cooldown": "15s cooldown",
       "note": "",
-      "description": "You enrage your opponent, interrupting any currently building abilities and making monsters hate you more. While taunted your opponent will take 30% more damage from your attacks. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
+      "description": "You enrage your opponent, interrupting any currently building abilities and forcing monsters to attack you. While taunted your opponent will take 30% more damage from your attacks. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
       "category": "Ability"
     },
     {
@@ -642,7 +642,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You root four enemies within 30 feet of you, preventing them fom moving for 10 seconds. There is a 50% chance of the root breaking with every hit.",
+      "description": "You root four enemies within 30 feet of you, preventing them fom moving for 5 seconds. There is a 50% chance of the root breaking with every hit.",
       "category": "Ability"
     },
     {
@@ -672,8 +672,27 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases damage on Big Slash to 180 and reduces cost by 10 Action Points.",
-      "category": "CareerTactic"
+      "description": "Increases damage on Big Slash to 150 and reduces cost by 10 Action Points.",
+      "category": "CareerTactic",
+      "descriptions": [
+        "Increases damage on Big Slash to 150 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 155 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 160 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 165 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 170 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 175 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 180 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 185 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 190 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 195 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 200 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 205 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 210 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 215 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 220 and reduces cost by 10 Action Points.",
+        "Increases damage on Big Slash to 225 and reduces cost by 10 Action Points."
+      ],
+      "path": "a"
     },
     {
       "id": 1687,
@@ -687,8 +706,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Leads to da' Gud Plan!",
-      "description": "Deals 127 damage. Removes 50 Action Points over 5 seconds.",
-      "category": "Ability"
+      "description": "Deals 75 damage. Removes 50 Action Points over 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 75 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 77 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 80 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 82 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 85 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 87 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 90 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 92 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 95 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 97 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 100 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 102 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 105 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 107 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 110 damage. Removes 50 Action Points over 5 seconds.",
+        "Deals 112 damage. Removes 50 Action Points over 5 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1712,
@@ -717,8 +755,28 @@
       "incant": "3.0s cast",
       "cooldown": "8s cooldown",
       "note": "Needs da' Best Plan!!<br>No Plan after dis!",
-      "description": "You swing your weapon lots, dealing 213 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
-      "category": "Ability"
+      "description": "You swing your weapon lots, dealing 187 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+      "category": "Ability",
+      "clientId": 1689,
+      "descriptions": [
+        "You swing your weapon lots, dealing 187 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 193 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 199 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 206 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 212 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 218 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 225 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 231 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 237 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 243 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 249 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 255 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 262 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 268 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 274 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\"",
+        "You swing your weapon lots, dealing 281 damage every 0.8 seconds for 3 seconds. As Da' Big Boss would say, \"Countin' is for Stuntiez.\""
+      ],
+      "path": "a"
     },
     {
       "id": 1713,
@@ -732,23 +790,8 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "When you are wielding a great weapon, your chance to parry is increased by 5% and all damage you deal is increased by 10%.",
+      "description": "When you are wielding a Greatweapon, your chance to parry is increased by 5% and all damage you deal is increased by 10%.",
       "category": "CareerTactic"
-    },
-    {
-      "id": 2851,
-      "image": "new/2406",
-      "name": "You Wot!?!!!",
-      "type": "Buff",
-      "spec": "Path of Da’ Brawler",
-      "minrank": "29",
-      "cost": "20 Action Points",
-      "range": "30ft range",
-      "incant": "Instant cast",
-      "cooldown": "30s cooldown",
-      "note": "Leads to da' Gud Plan!",
-      "description": "You think you heard someone say something about the size of your weapon. You fly into a rage for 20 seconds, dealing 10% more damage. Your armor and resistances increase by 30%, defences by 15% but when your rage subsides your moping means you will move at only 80% of your normal speed for 10 seconds.",
-      "category": "Ability"
     },
     {
       "id": 1727,
@@ -762,8 +805,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1200 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
-      "category": "Morale"
+      "description": "Deals 1,200 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+      "category": "Morale",
+      "descriptions": [
+        "Deals 1,200 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,235 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,275 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,320 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,355 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,395 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,440 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,475 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,515 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,560 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,595 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,635 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,680 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,715 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,755 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds.",
+        "Deals 1,800 damage over 15 seconds to all targets 40 feet in front of you. Affected targets are snared by 40% for 15 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1714,
@@ -793,7 +855,26 @@
       "cooldown": "No cooldown",
       "note": "Requires Shield",
       "description": "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 175 damage.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 175 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 180 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 186 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 192 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 198 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 204 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 210 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 215 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 221 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 227 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 233 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 239 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 245 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 250 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 256 damage.",
+        "Increase Block Chance by 50%. While you are channeling, you can move at 60% movement speed. After you block, the attacker takes 262 damage."
+      ],
+      "path": "b"
     },
     {
       "id": 1715,
@@ -822,8 +903,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Needs da' Best Plan!!<br>No Plan after dis!",
-      "description": "Deals 202 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
-      "category": "Ability"
+      "description": "Deals 150 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 150 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 155 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 160 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 165 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 170 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 175 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 180 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 185 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 190 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 195 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 200 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 205 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 210 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 215 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 220 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects.",
+        "Deals 225 damage. Increases cooldowns on target by 5 seconds for 10 seconds. Group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stagger, Knockdown, Disarm, or Silence effects."
+      ],
+      "path": "a"
     },
     {
       "id": 1716,
@@ -852,8 +952,28 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Needs da' Gud Plan!<br>Leads to da' Best Plan!!",
-      "description": "Deals 177 damage. Increases the armor of all groupmates within 20 feet by 412 for 20 seconds.",
-      "category": "Ability"
+      "description": "Deals 125 damage. Increases the armor of all groupmates within 20 feet by 412 for 20 seconds.",
+      "category": "Ability",
+      "clientId": 1693,
+      "descriptions": [
+        "Deals 125 damage. Increases the armor of all groupmates within 20 feet by 412 for 20 seconds.",
+        "Deals 129 damage. Increases the armor of all groupmates within 20 feet by 429 for 20 seconds.",
+        "Deals 133 damage. Increases the armor of all groupmates within 20 feet by 445 for 20 seconds.",
+        "Deals 137 damage. Increases the armor of all groupmates within 20 feet by 462 for 20 seconds.",
+        "Deals 141 damage. Increases the armor of all groupmates within 20 feet by 478 for 20 seconds.",
+        "Deals 145 damage. Increases the armor of all groupmates within 20 feet by 495 for 20 seconds.",
+        "Deals 150 damage. Increases the armor of all groupmates within 20 feet by 511 for 20 seconds.",
+        "Deals 154 damage. Increases the armor of all groupmates within 20 feet by 528 for 20 seconds.",
+        "Deals 158 damage. Increases the armor of all groupmates within 20 feet by 544 for 20 seconds.",
+        "Deals 162 damage. Increases the armor of all groupmates within 20 feet by 561 for 20 seconds.",
+        "Deals 166 damage. Increases the armor of all groupmates within 20 feet by 577 for 20 seconds.",
+        "Deals 170 damage. Increases the armor of all groupmates within 20 feet by 594 for 20 seconds.",
+        "Deals 175 damage. Increases the armor of all groupmates within 20 feet by 610 for 20 seconds.",
+        "Deals 179 damage. Increases the armor of all groupmates within 20 feet by 627 for 20 seconds.",
+        "Deals 183 damage. Increases the armor of all groupmates within 20 feet by 643 for 20 seconds.",
+        "Deals 187 damage. Increases the armor of all groupmates within 20 feet by 660 for 20 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1728,
@@ -867,8 +987,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "Requires Shield",
-      "description": "Group members within 100 feet will gain 200 Action Points and will absorb up to 3000 damage over 15 seconds.",
-      "category": "Morale"
+      "description": "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,000 damage over 15 seconds.",
+      "category": "Morale",
+      "descriptions": [
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,000 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,090 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,195 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,300 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,390 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,495 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,600 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,690 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,795 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,900 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 3,990 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 4,095 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 4,200 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 4,290 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 4,395 damage over 15 seconds.",
+        "Group members within 100 feet will gain 200 Action Points and will absorb up to 4,500 damage over 15 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1717,
@@ -883,7 +1022,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "When War Bellows trigger they will now restore 270 health over 10 seconds to your group members within 100 feet of you.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "When War Bellows trigger they will now restore 270 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 275 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 285 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 295 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 305 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 310 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 320 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 330 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 340 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 350 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 355 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 365 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 375 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 385 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 395 health over 10 seconds to your group members within 100 feet of you.",
+        "When War Bellows trigger they will now restore 405 health over 10 seconds to your group members within 100 feet of you."
+      ],
+      "path": "c"
     },
     {
       "id": 1694,
@@ -897,8 +1055,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Leads to da' Gud Plan!",
-      "description": "Deals 127 damage. Activates protective shield that absorbs up to 400 over 5 seconds.",
-      "category": "Ability"
+      "description": "Deals 75 damage. Activates protective shield that absorbs up to 400 over 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 75 damage. Activates protective shield that absorbs up to 400 over 5 seconds.",
+        "Deals 77 damage. Activates protective shield that absorbs up to 412 over 5 seconds.",
+        "Deals 80 damage. Activates protective shield that absorbs up to 425 over 5 seconds.",
+        "Deals 82 damage. Activates protective shield that absorbs up to 440 over 5 seconds.",
+        "Deals 85 damage. Activates protective shield that absorbs up to 452 over 5 seconds.",
+        "Deals 87 damage. Activates protective shield that absorbs up to 465 over 5 seconds.",
+        "Deals 90 damage. Activates protective shield that absorbs up to 480 over 5 seconds.",
+        "Deals 92 damage. Activates protective shield that absorbs up to 492 over 5 seconds.",
+        "Deals 95 damage. Activates protective shield that absorbs up to 505 over 5 seconds.",
+        "Deals 97 damage. Activates protective shield that absorbs up to 520 over 5 seconds.",
+        "Deals 100 damage. Activates protective shield that absorbs up to 532 over 5 seconds.",
+        "Deals 102 damage. Activates protective shield that absorbs up to 545 over 5 seconds.",
+        "Deals 105 damage. Activates protective shield that absorbs up to 560 over 5 seconds.",
+        "Deals 107 damage. Activates protective shield that absorbs up to 572 over 5 seconds.",
+        "Deals 110 damage. Activates protective shield that absorbs up to 585 over 5 seconds.",
+        "Deals 112 damage. Activates protective shield that absorbs up to 600 over 5 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1718,
@@ -927,8 +1104,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Needs da' Best Plan!!<br>No Plan after dis!",
-      "description": "Deals 352 damage and knocks target down for 3 seconds.",
-      "category": "Ability"
+      "description": "Deals 300 damage and knocks target down for 3 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 300 damage and knocks target down for 3 seconds.",
+        "Deals 309 damage and knocks target down for 3 seconds.",
+        "Deals 319 damage and knocks target down for 3 seconds.",
+        "Deals 330 damage and knocks target down for 3 seconds.",
+        "Deals 339 damage and knocks target down for 3 seconds.",
+        "Deals 349 damage and knocks target down for 3 seconds.",
+        "Deals 360 damage and knocks target down for 3 seconds.",
+        "Deals 369 damage and knocks target down for 3 seconds.",
+        "Deals 379 damage and knocks target down for 3 seconds.",
+        "Deals 390 damage and knocks target down for 3 seconds.",
+        "Deals 399 damage and knocks target down for 3 seconds.",
+        "Deals 409 damage and knocks target down for 3 seconds.",
+        "Deals 420 damage and knocks target down for 3 seconds.",
+        "Deals 429 damage and knocks target down for 3 seconds.",
+        "Deals 439 damage and knocks target down for 3 seconds.",
+        "Deals 450 damage and knocks target down for 3 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1719,
@@ -957,8 +1153,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Needs da' Best Plan!!<br>No Plan after dis!",
-      "description": "Deals 173 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 236 for 20 seconds.",
-      "category": "Ability"
+      "description": "Deals 150 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 236 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 150 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 236 for 20 seconds.",
+        "Deals 155 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 245 for 20 seconds.",
+        "Deals 160 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 255 for 20 seconds.",
+        "Deals 165 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 264 for 20 seconds.",
+        "Deals 170 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 274 for 20 seconds.",
+        "Deals 175 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 283 for 20 seconds.",
+        "Deals 180 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 292 for 20 seconds.",
+        "Deals 185 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 302 for 20 seconds.",
+        "Deals 190 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 311 for 20 seconds.",
+        "Deals 195 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 321 for 20 seconds.",
+        "Deals 200 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 330 for 20 seconds.",
+        "Deals 205 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 340 for 20 seconds.",
+        "Deals 210 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 349 for 20 seconds.",
+        "Deals 215 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 359 for 20 seconds.",
+        "Deals 220 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 368 for 20 seconds.",
+        "Deals 225 Corporeal damage to all targets within 30 feet. Also reduces target's Corporeal resistance by 378 for 20 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1729,
@@ -972,8 +1187,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1200 damage over 12 seconds to all targets within 30 feet in of you.  Affected targets lose 30 seconds of Morale over 12 seconds.",
-      "category": "Morale"
+      "description": "Deals 1,200 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+      "category": "Morale",
+      "descriptions": [
+        "Deals 1,200 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,236 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,276 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,320 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,356 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,396 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,440 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,476 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,516 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,560 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,596 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,636 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,680 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,716 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,756 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds.",
+        "Deals 1,800 damage over 12 seconds to all targets within 30 feet in of you. Affected targets lose 30 seconds of Morale over 12 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1666,
@@ -987,8 +1221,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Leads to da' Gud Plan!",
-      "description": "Deals 102 damage. Reduces armor by 618 for 20 seconds.",
-      "category": "Ability"
+      "description": "Deals 50 damage. Reduces armor by 618 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 50 damage. Reduces armor by 618 for 20 seconds.",
+        "Deals 51 damage. Reduces armor by 643 for 20 seconds.",
+        "Deals 53 damage. Reduces armor by 668 for 20 seconds.",
+        "Deals 55 damage. Reduces armor by 693 for 20 seconds.",
+        "Deals 56 damage. Reduces armor by 717 for 20 seconds.",
+        "Deals 58 damage. Reduces armor by 742 for 20 seconds.",
+        "Deals 60 damage. Reduces armor by 767 for 20 seconds.",
+        "Deals 61 damage. Reduces armor by 792 for 20 seconds.",
+        "Deals 63 damage. Reduces armor by 816 for 20 seconds.",
+        "Deals 65 damage. Reduces armor by 841 for 20 seconds.",
+        "Deals 66 damage. Reduces armor by 866 for 20 seconds.",
+        "Deals 68 damage. Reduces armor by 891 for 20 seconds.",
+        "Deals 70 damage. Reduces armor by 915 for 20 seconds.",
+        "Deals 71 damage. Reduces armor by 940 for 20 seconds.",
+        "Deals 73 damage. Reduces armor by 965 for 20 seconds.",
+        "Deals 75 damage. Reduces armor by 990 for 20 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1670,
@@ -1002,8 +1255,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Needs da' Gud Plan!<br>Leads to da' Best Plan!!",
-      "description": "You \"trip\" your opponent by hacking at their legs for 127 damage, reducing their movement speed by 40% for 10 seconds.",
-      "category": "Ability"
+      "description": "You \"trip\" your opponent by hacking at their legs for 75 damage, reducing their movement speed by 40% for 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You \"trip\" your opponent by hacking at their legs for 75 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 77 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 80 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 82 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 85 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 87 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 90 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 92 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 95 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 97 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 100 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 102 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 105 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 107 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 110 damage, reducing their movement speed by 40% for 10 seconds.",
+        "You \"trip\" your opponent by hacking at their legs for 112 damage, reducing their movement speed by 40% for 10 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1676,
@@ -1017,8 +1289,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Needs da' Best Plan!!<br>No Plan after dis!",
-      "description": "A pounding blow to your opponent's skull that deals 177 damage and for the next 10 seconds their head will ring for 75 Corporeal damage whenever they are Critically hit.",
-      "category": "Ability"
+      "description": "A pounding blow to your opponent's skull that deals 125 damage and for the next 10 seconds their head will ring for 75 Corporeal damage whenever they are Critically hit.",
+      "category": "Ability",
+      "descriptions": [
+        "A pounding blow to your opponent's skull that deals 125 damage and for the next 10 seconds their head will ring for 75 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 129 damage and for the next 10 seconds their head will ring for 77 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 133 damage and for the next 10 seconds their head will ring for 80 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 137 damage and for the next 10 seconds their head will ring for 82 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 141 damage and for the next 10 seconds their head will ring for 85 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 145 damage and for the next 10 seconds their head will ring for 87 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 150 damage and for the next 10 seconds their head will ring for 90 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 154 damage and for the next 10 seconds their head will ring for 92 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 158 damage and for the next 10 seconds their head will ring for 95 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 162 damage and for the next 10 seconds their head will ring for 97 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 166 damage and for the next 10 seconds their head will ring for 100 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 170 damage and for the next 10 seconds their head will ring for 102 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 175 damage and for the next 10 seconds their head will ring for 105 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 179 damage and for the next 10 seconds their head will ring for 107 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 183 damage and for the next 10 seconds their head will ring for 110 Corporeal damage whenever they are Critically hit.",
+        "A pounding blow to your opponent's skull that deals 187 damage and for the next 10 seconds their head will ring for 112 Corporeal damage whenever they are Critically hit."
+      ],
+      "path": "a"
     },
     {
       "id": 1668,
@@ -1032,8 +1323,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "War Bellow",
-      "description": "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 75 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<BR><BR>You may only have 1 War Bellow active at a time.",
-      "category": "Ability"
+      "description": "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 75 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 75 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 78 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 81 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 84 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 87 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 90 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 93 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 96 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 99 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 102 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 105 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 108 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 111 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 114 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 117 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time.",
+        "A mighty war cry that weakens your foes and gives you their strengths. All your melee attacks gain a 25% chance to randomly steal 120 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 War Bellow active at a time."
+      ],
+      "path": "a"
     },
     {
       "id": 1678,
@@ -1047,8 +1357,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires Great Weapon<br>Needs da' Best Plan!!<br>No Plan after dis!",
-      "description": "A mighty leaping strike with your axe which deals 176 damage to all targets 25 feet in front of you.",
-      "category": "Ability"
+      "description": "Deals 150 damage to all targets 25 feet in front of you.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 150 damage to all targets 25 feet in front of you.",
+        "Deals 155 damage to all targets 25 feet in front of you.",
+        "Deals 160 damage to all targets 25 feet in front of you.",
+        "Deals 165 damage to all targets 25 feet in front of you.",
+        "Deals 170 damage to all targets 25 feet in front of you.",
+        "Deals 175 damage to all targets 25 feet in front of you.",
+        "Deals 180 damage to all targets 25 feet in front of you.",
+        "Deals 185 damage to all targets 25 feet in front of you.",
+        "Deals 190 damage to all targets 25 feet in front of you.",
+        "Deals 195 damage to all targets 25 feet in front of you.",
+        "Deals 200 damage to all targets 25 feet in front of you.",
+        "Deals 205 damage to all targets 25 feet in front of you.",
+        "Deals 210 damage to all targets 25 feet in front of you.",
+        "Deals 215 damage to all targets 25 feet in front of you.",
+        "Deals 220 damage to all targets 25 feet in front of you.",
+        "Deals 225 damage to all targets 25 feet in front of you."
+      ],
+      "path": "c"
     },
     {
       "id": 1673,
@@ -1062,8 +1391,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "War Bellow",
-      "description": "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your group's wounds by 32 for 10 seconds. Anyone affected will be healed by the amount increased.<BR><BR>You may only have 1 War Bellow active at a time.",
-      "category": "Ability"
+      "description": "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 32 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 32 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 33 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 34 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 35 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 36 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 37 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 39 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 40 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 41 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 42 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 43 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 44 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 45 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 46 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 47 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time.",
+        "A grand war cry to proclaim yourself da toughest! All your attacks gain a 25% chance to increase your wounds by 48 for 10 seconds. You will be healed by the amount increased.<br><br>You may only have 1 War Bellow active at a time."
+      ],
+      "path": "b"
     },
     {
       "id": 1669,
@@ -1077,8 +1425,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires Shield<br>Needs da' Gud Plan!<br>Leads to da' Best Plan!!",
-      "description": "You slam your shield into your enemy, dealing 152 damage. Increases Armor by 618 for 20 seconds.",
-      "category": "Ability"
+      "description": "Deals 100 damage. Increases Armor by 618 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 100 damage. Increases Armor by 618 for 20 seconds.",
+        "Deals 103 damage. Increases Armor by 643 for 20 seconds.",
+        "Deals 106 damage. Increases Armor by 668 for 20 seconds.",
+        "Deals 110 damage. Increases Armor by 693 for 20 seconds.",
+        "Deals 113 damage. Increases Armor by 717 for 20 seconds.",
+        "Deals 116 damage. Increases Armor by 742 for 20 seconds.",
+        "Deals 120 damage. Increases Armor by 767 for 20 seconds.",
+        "Deals 123 damage. Increases Armor by 792 for 20 seconds.",
+        "Deals 126 damage. Increases Armor by 816 for 20 seconds.",
+        "Deals 130 damage. Increases Armor by 841 for 20 seconds.",
+        "Deals 133 damage. Increases Armor by 866 for 20 seconds.",
+        "Deals 136 damage. Increases Armor by 891 for 20 seconds.",
+        "Deals 140 damage. Increases Armor by 915 for 20 seconds.",
+        "Deals 143 damage. Increases Armor by 940 for 20 seconds.",
+        "Deals 146 damage. Increases Armor by 965 for 20 seconds.",
+        "Deals 150 damage. Increases Armor by 990 for 20 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1682,
@@ -1092,8 +1459,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Needs da' Gud Plan!<br>Leads to da' Best Plan!!",
-      "description": "You knee your target in a vital spot, inflicting 177 damage and reducing target's Weapon Skill by 75 for 20 seconds.",
-      "category": "Ability"
+      "description": "Deals 125 damage. Reduces target's Weapon Skill by 75 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 125 damage. Reduces target's Weapon Skill by 75 for 20 seconds.",
+        "Deals 129 damage. Reduces target's Weapon Skill by 78 for 20 seconds.",
+        "Deals 133 damage. Reduces target's Weapon Skill by 81 for 20 seconds.",
+        "Deals 137 damage. Reduces target's Weapon Skill by 84 for 20 seconds.",
+        "Deals 141 damage. Reduces target's Weapon Skill by 87 for 20 seconds.",
+        "Deals 145 damage. Reduces target's Weapon Skill by 90 for 20 seconds.",
+        "Deals 150 damage. Reduces target's Weapon Skill by 93 for 20 seconds.",
+        "Deals 154 damage. Reduces target's Weapon Skill by 96 for 20 seconds.",
+        "Deals 158 damage. Reduces target's Weapon Skill by 99 for 20 seconds.",
+        "Deals 162 damage. Reduces target's Weapon Skill by 102 for 20 seconds.",
+        "Deals 166 damage. Reduces target's Weapon Skill by 105 for 20 seconds.",
+        "Deals 170 damage. Reduces target's Weapon Skill by 108 for 20 seconds.",
+        "Deals 175 damage. Reduces target's Weapon Skill by 111 for 20 seconds.",
+        "Deals 179 damage. Reduces target's Weapon Skill by 114 for 20 seconds.",
+        "Deals 183 damage. Reduces target's Weapon Skill by 117 for 20 seconds.",
+        "Deals 187 damage. Reduces target's Weapon Skill by 120 for 20 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1690,
@@ -1107,8 +1493,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Requires Block<br>Leads to da' Gud Plan!",
-      "description": "Deals 127 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
-      "category": "Ability"
+      "description": "Deals 75 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 75 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 77 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 80 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 82 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 85 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 87 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 90 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 92 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 95 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 97 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 100 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 102 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 105 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 107 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 110 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds.",
+        "Deals 112 undefendable damage. Target's physical damage done is reduced to 80% for 10 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1664,
@@ -1122,8 +1527,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Leads to da' Gud Plan!",
-      "description": "Slashes for 152 damage, and generates extra hate against monsters.",
-      "category": "Ability"
+      "description": "Slashes for 100 damage, and generates extra hate against monsters.",
+      "category": "Ability",
+      "descriptions": [
+        "Slashes for 100 damage, and generates extra hate against monsters.",
+        "Slashes for 103 damage, and generates extra hate against monsters.",
+        "Slashes for 106 damage, and generates extra hate against monsters.",
+        "Slashes for 110 damage, and generates extra hate against monsters.",
+        "Slashes for 113 damage, and generates extra hate against monsters.",
+        "Slashes for 116 damage, and generates extra hate against monsters.",
+        "Slashes for 120 damage, and generates extra hate against monsters.",
+        "Slashes for 123 damage, and generates extra hate against monsters.",
+        "Slashes for 126 damage, and generates extra hate against monsters.",
+        "Slashes for 130 damage, and generates extra hate against monsters.",
+        "Slashes for 133 damage, and generates extra hate against monsters.",
+        "Slashes for 136 damage, and generates extra hate against monsters.",
+        "Slashes for 140 damage, and generates extra hate against monsters.",
+        "Slashes for 143 damage, and generates extra hate against monsters.",
+        "Slashes for 146 damage, and generates extra hate against monsters.",
+        "Slashes for 150 damage, and generates extra hate against monsters."
+      ],
+      "path": "b"
     },
     {
       "id": 1680,
@@ -1137,8 +1561,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Needs da' Gud Plan!<br>Leads to da' Best Plan!!",
-      "description": "Deals 80 damage to targets 25 feet from you, and knocks them back.",
-      "category": "Ability"
+      "description": "Deals 50 damage to targets 25 feet from you, and knocks them back.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 50 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 51 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 53 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 55 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 56 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 58 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 60 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 61 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 63 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 65 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 66 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 68 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 70 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 71 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 73 damage to targets 25 feet from you, and knocks them back.",
+        "Deals 75 damage to targets 25 feet from you, and knocks them back."
+      ],
+      "path": "a"
     },
     {
       "id": 1667,
@@ -1152,8 +1595,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Leads to da' Gud Plan!",
-      "description": "You batter your target to show the runts how it's done. You deal 127 damage and buff Defensive Targets Weapon Skill by 75 for 20 seconds.",
-      "category": "Ability"
+      "description": "Deals 75 damage. Buffs Defensive Targets Weapon Skill by 75 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 75 damage. Buffs Defensive Targets Weapon Skill by 75 for 20 seconds.",
+        "Deals 77 damage. Buffs Defensive Targets Weapon Skill by 78 for 20 seconds.",
+        "Deals 80 damage. Buffs Defensive Targets Weapon Skill by 81 for 20 seconds.",
+        "Deals 82 damage. Buffs Defensive Targets Weapon Skill by 84 for 20 seconds.",
+        "Deals 85 damage. Buffs Defensive Targets Weapon Skill by 87 for 20 seconds.",
+        "Deals 87 damage. Buffs Defensive Targets Weapon Skill by 90 for 20 seconds.",
+        "Deals 90 damage. Buffs Defensive Targets Weapon Skill by 93 for 20 seconds.",
+        "Deals 92 damage. Buffs Defensive Targets Weapon Skill by 96 for 20 seconds.",
+        "Deals 95 damage. Buffs Defensive Targets Weapon Skill by 99 for 20 seconds.",
+        "Deals 97 damage. Buffs Defensive Targets Weapon Skill by 102 for 20 seconds.",
+        "Deals 100 damage. Buffs Defensive Targets Weapon Skill by 105 for 20 seconds.",
+        "Deals 102 damage. Buffs Defensive Targets Weapon Skill by 108 for 20 seconds.",
+        "Deals 105 damage. Buffs Defensive Targets Weapon Skill by 111 for 20 seconds.",
+        "Deals 107 damage. Buffs Defensive Targets Weapon Skill by 114 for 20 seconds.",
+        "Deals 110 damage. Buffs Defensive Targets Weapon Skill by 117 for 20 seconds.",
+        "Deals 112 damage. Buffs Defensive Targets Weapon Skill by 120 for 20 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1677,
@@ -1167,8 +1629,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Needs da' Best Plan!!<br>No Plan after dis!",
-      "description": "Deals 202 damage. Increases your Toughness by 75 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
-      "category": "Ability"
+      "description": "Deals 150 damage. Increases your Toughness by 75 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 150 damage. Increases your Toughness by 75 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 155 damage. Increases your Toughness by 78 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 160 damage. Increases your Toughness by 81 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 165 damage. Increases your Toughness by 84 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 170 damage. Increases your Toughness by 87 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 175 damage. Increases your Toughness by 90 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 180 damage. Increases your Toughness by 93 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 185 damage. Increases your Toughness by 96 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 190 damage. Increases your Toughness by 99 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 195 damage. Increases your Toughness by 102 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 200 damage. Increases your Toughness by 105 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 205 damage. Increases your Toughness by 108 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 210 damage. Increases your Toughness by 111 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 215 damage. Increases your Toughness by 114 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 220 damage. Increases your Toughness by 117 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds.",
+        "Deals 225 damage. Increases your Toughness by 120 for 20 seconds. Group members within 100 feet will take only 80% incoming magic damage for the next 4 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1675,
@@ -1182,8 +1663,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "War Bellow",
-      "description": "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 236 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 618 for 10 seconds for all group members within 100 feet<BR><BR>You may only have 1 War Bellow active at a time.",
-      "category": "Ability"
+      "description": "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 236 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 618 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 236 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 618 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 245 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 643 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 255 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 668 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 264 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 693 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 274 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 717 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 283 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 742 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 292 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 767 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 302 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 792 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 311 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 816 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 321 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 841 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 330 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 866 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 340 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 891 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 349 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 915 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 359 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 940 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 368 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 965 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time.",
+        "A Waaaghy bellow that raises resistances when hit. Incoming attacks have a 25% chance to increase resistance against that type of damage by 378 for 10 seconds on all group members within 100 feet. Physical damage will increase armor by 990 for 10 seconds for all group members within 100 feet.<br><br>You may only have 1 War Bellow active at a time."
+      ],
+      "path": "c"
     },
     {
       "id": 1683,
@@ -1197,8 +1697,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Needs da' Best Plan!!<br>No Plan after dis!",
-      "description": "You ruthlessly smack your target in the face, dealing 302 damage and silencing target for 4 seconds.",
-      "category": "Ability"
+      "description": "Deals 250 damage. Silences target for 4 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 250 damage. Silences target for 4 seconds.",
+        "Deals 258 damage. Silences target for 4 seconds.",
+        "Deals 266 damage. Silences target for 4 seconds.",
+        "Deals 275 damage. Silences target for 4 seconds.",
+        "Deals 283 damage. Silences target for 4 seconds.",
+        "Deals 291 damage. Silences target for 4 seconds.",
+        "Deals 300 damage. Silences target for 4 seconds.",
+        "Deals 308 damage. Silences target for 4 seconds.",
+        "Deals 316 damage. Silences target for 4 seconds.",
+        "Deals 325 damage. Silences target for 4 seconds.",
+        "Deals 333 damage. Silences target for 4 seconds.",
+        "Deals 341 damage. Silences target for 4 seconds.",
+        "Deals 350 damage. Silences target for 4 seconds.",
+        "Deals 358 damage. Silences target for 4 seconds.",
+        "Deals 366 damage. Silences target for 4 seconds.",
+        "Deals 375 damage. Silences target for 4 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1672,
@@ -1212,11 +1731,30 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Needs da' Gud Plan!<br>Leads to da' Best Plan!!",
-      "description": "You furiously swing your weapon in a wide circle, dealing 73 damage to targets within 30 feet and reducing their Strength by 75 for 20 seconds.",
-      "category": "Ability"
-    },    
-	{
-	  "id": 14419,
+      "description": "Deals 50 damage to targets within 30 feet. Debuffs target's Strength by 75 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 50 damage to targets within 30 feet. Debuffs target's Strength by 75 for 20 seconds.",
+        "Deals 51 damage to targets within 30 feet. Debuffs target's Strength by 78 for 20 seconds.",
+        "Deals 53 damage to targets within 30 feet. Debuffs target's Strength by 81 for 20 seconds.",
+        "Deals 55 damage to targets within 30 feet. Debuffs target's Strength by 84 for 20 seconds.",
+        "Deals 56 damage to targets within 30 feet. Debuffs target's Strength by 87 for 20 seconds.",
+        "Deals 58 damage to targets within 30 feet. Debuffs target's Strength by 90 for 20 seconds.",
+        "Deals 60 damage to targets within 30 feet. Debuffs target's Strength by 93 for 20 seconds.",
+        "Deals 61 damage to targets within 30 feet. Debuffs target's Strength by 96 for 20 seconds.",
+        "Deals 63 damage to targets within 30 feet. Debuffs target's Strength by 99 for 20 seconds.",
+        "Deals 65 damage to targets within 30 feet. Debuffs target's Strength by 102 for 20 seconds.",
+        "Deals 66 damage to targets within 30 feet. Debuffs target's Strength by 105 for 20 seconds.",
+        "Deals 68 damage to targets within 30 feet. Debuffs target's Strength by 108 for 20 seconds.",
+        "Deals 70 damage to targets within 30 feet. Debuffs target's Strength by 111 for 20 seconds.",
+        "Deals 71 damage to targets within 30 feet. Debuffs target's Strength by 114 for 20 seconds.",
+        "Deals 73 damage to targets within 30 feet. Debuffs target's Strength by 117 for 20 seconds.",
+        "Deals 75 damage to targets within 30 feet. Debuffs target's Strength by 120 for 20 seconds."
+      ],
+      "path": "c"
+    },
+    {
+      "id": 14419,
       "image": "new/23413",
       "name": "Modify War Engine",
       "type": "Buff",
@@ -1227,11 +1765,11 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "You shield the Ram absorbing 1500 damage over the next 30 seconds.",
+      "description": "You shield the Ram absorbing 1,500 damage over the next 30 seconds.",
       "category": "Ability"
-	},
-	{
-	  "id": 14420,
+    },
+    {
+      "id": 14420,
       "image": "new/23402",
       "name": "Bulwark",
       "type": "Healing",
@@ -1243,10 +1781,10 @@
       "cooldown": "5m cooldown",
       "note": "Only usable on Doors",
       "description": "Repairs a friendly keep door for 5% of it's total health over 15 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14418,
+      "category": "Ability"
+    },
+    {
+      "id": 14418,
       "image": "new/23405",
       "name": "Deflect Oil",
       "type": "Buff",
@@ -1258,10 +1796,10 @@
       "cooldown": "30s cooldown",
       "note": "",
       "description": "10% reduction in damage taken by Oil siege engines. You will also protect two other group mates within 30 feet. Only one effect of this type may be on a player at a time.",
-      "category": "Ability"	  
-	},		
-	{
-	  "id": 15102,
+      "category": "Ability"
+    },
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1272,11 +1810,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1288,10 +1826,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1303,10 +1841,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1318,10 +1856,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1332,11 +1870,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1348,10 +1886,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1363,10 +1901,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1377,11 +1915,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1393,10 +1931,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1407,11 +1945,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1423,10 +1961,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1438,10 +1976,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1453,10 +1991,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1468,10 +2006,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1482,11 +2020,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1498,10 +2036,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1512,11 +2050,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1528,10 +2066,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1543,10 +2081,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1558,10 +2096,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1573,10 +2111,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1587,11 +2125,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1603,10 +2141,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1618,10 +2156,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1633,10 +2171,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1648,10 +2186,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1662,8 +2200,8 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	}
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    }
   ]
 }

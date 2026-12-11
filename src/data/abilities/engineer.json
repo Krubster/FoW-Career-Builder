@@ -7,7 +7,7 @@
     1519,
     14406,
     1518,
-	1512,
+    1512,
     1576,
     549,
     652,
@@ -36,35 +36,35 @@
     714,
     1554,
     1565,
-	649,
-	1549,
-	15102,
-	15100,
-	15101,
-	15115,
-	15117,
-	15116,
-	15124,
-	15126,
-	15125,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    649,
+    1549,
+    15102,
+    15100,
+    15101,
+    15115,
+    15117,
+    15116,
+    15124,
+    15126,
+    15125,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -131,7 +131,7 @@
         1513,
         1529,
         1517
-	  ]
+      ]
     }
   },
   "data": [
@@ -207,7 +207,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You fling coils of barbed wire all around you, rooting all enemies within 30 feet in place for 10 seconds. There is a 50% chance of the root breaking with every hit.",
+      "description": "You fling coils of barbed wire all around you, rooting all enemies within 30 feet in place for 5 seconds. There is a 50% chance of the root breaking with every hit.",
       "category": "Ability"
     },
     {
@@ -237,7 +237,7 @@
       "incant": "2.0s cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "You construct a turret with an auto-firing grenade launcher which will attack enemies at a moderate range.  The turret gains 100% of your Ballistic Skill, 30% of your Weapon Skill, and 70% of your Wounds from item bonuses. While you are within 25 feet of the turret you will scavenge extra parts from the turret to create improvised upgrades for your weapons, increasing your damage by 4% every 2 seconds to a maximum of 20%.",
+      "description": "You construct a turret with an auto-firing grenade launcher which will attack enemies at a moderate range. The turret gains 100% of your Ballistic Skill, 30% of your Weapon Skill, and 70% of your Wounds from item bonuses. While you are within 25 feet of the turret you will scavenge extra parts from the turret to create improvised upgrades for your weapons, increasing your damage by 4% every 2 seconds to a maximum of 20%.",
       "category": "Ability"
     },
     {
@@ -252,7 +252,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A massive cannonball smashes into your target, dealing 2400 damage  and reducing their armor by 1400 for 30 seconds.",
+      "description": "A massive cannonball smashes into your target, dealing 2,400 damage and reducing their armor by 1,400 for 30 seconds.",
       "category": "Morale"
     },
     {
@@ -267,7 +267,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "If an enemy dodges any of your attacks, you will regain 75 Action Points.<BR>This effect will not trigger more than once every 3 seconds.",
+      "description": "If an enemy dodges any of your attacks, you will regain 75 Action Points.<br>This effect will not trigger more than once every 3 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -342,7 +342,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "All of your ranged attacks will explode for the next 10 seconds, dealing 300 damage to all enemies within 20 feet of your target.<BR>This effect will not trigger more than once every second.",
+      "description": "All of your ranged attacks will explode for the next 10 seconds, dealing 300 damage to all enemies within 20 feet of your target.<br>This effect will not trigger more than once every second.",
       "category": "Morale"
     },
     {
@@ -357,7 +357,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your Strength, Ballistic Skill, and Weapon Skill by 138, but reduces your Toughness by 138.",
+      "description": "Increases your Strength, Ballistic Skill, and Weapon Skill by 120, but reduces your Toughness by 120.",
       "category": "CareerTactic"
     },
     {
@@ -372,7 +372,7 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You don an experimental suit of protective gear, increasing your Armor by 644 for up to 1 hours.",
+      "description": "You don an experimental suit of protective gear, increasing your Armor by 560 for up to 1 hours.",
       "category": "Ability"
     },
     {
@@ -387,7 +387,7 @@
       "incant": "2.0s cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "You construct a turret with a self-firing flamethrower which will attack enemies at close range.  The turret gains 100% of your Ballistic Skill, 10% of your Weapon Skill, and 90% of your Wounds from item bonuses. While you are within 25 feet of the turret you will scavenge extra parts from the turret to create improvised upgrades for your weapons, increasing your damage by 4% every 2 seconds to a maximum of 20%.",
+      "description": "You construct a turret with a self-firing flamethrower which will attack enemies at close range. The turret gains 100% of your Ballistic Skill, 10% of your Weapon Skill, and 90% of your Wounds from item bonuses. While you are within 25 feet of the turret you will scavenge extra parts from the turret to create improvised upgrades for your weapons, increasing your damage by 4% every 2 seconds to a maximum of 20%.",
       "category": "Ability"
     },
     {
@@ -402,7 +402,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -492,7 +492,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your Ballistic Skill by 160.",
+      "description": "Increases your Ballistic Skill by 160",
       "category": "CareerTactic"
     },
     {
@@ -522,7 +522,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A mid-range attack that deals 600 damage and knocks the targeted player away. Monsters will be knocked down.",
+      "description": "A mid-range attack that deals 600 damage and knocks targeted player away. Monsters will be knocked down.",
       "category": "Morale"
     },
     {
@@ -547,7 +547,7 @@
       "type": "Buff",
       "spec": "Core Ability",
       "minrank": "3",
-      "cost": "No AP cost",
+      "cost": "60 Action Points",
       "range": "Self",
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
@@ -582,7 +582,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "Requires a Turret",
-      "description": "You activate the self-destruct mechanism built into your turret, destroying the turret and dealing 370 Corporeal damage to all enemies within 30 feet of it, knocking them down for 3 seconds.",
+      "description": "You activate the self-destruct mechanism built into your turret, destroying the turret and dealing 337 Corporeal damage to all enemies within 30 feet of it, knocking them down for 3 seconds.",
       "category": "Ability"
     },
     {
@@ -597,7 +597,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You clobber your enemy with your spanner, dealing 253 damage and reducing their run speed by 40% for 10 seconds.<BR>The attack uses the Ranged statistic.",
+      "description": "You clobber your enemy with your spanner, dealing 187 damage and reducing their run speed by 40% for 10 seconds.<br>The attack uses the Ranged statistic.",
       "category": "Ability"
     },
     {
@@ -687,8 +687,27 @@
       "incant": "2.0s cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "A well-aimed shot which deals 420 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
-      "category": "Ability"
+      "description": "A well-aimed shot which deals 332 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+      "category": "Ability",
+      "descriptions": [
+        "A well-aimed shot which deals 332 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 343 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 353 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 365 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 376 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 387 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 399 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 409 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 420 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 432 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 442 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 453 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 465 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 476 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 486 damage and disarms your target for 3 seconds, making them unable to use their weapons.",
+        "A well-aimed shot which deals 498 damage and disarms your target for 3 seconds, making them unable to use their weapons."
+      ],
+      "path": "a"
     },
     {
       "id": 1560,
@@ -702,8 +721,27 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Snipe and Gun Blast will now deal an additional 370 damage over 5 seconds.",
-      "category": "CareerTactic"
+      "description": "Snipe and Gun Blast will now deal an additional 270 damage over 5 seconds.",
+      "category": "CareerTactic",
+      "descriptions": [
+        "Snipe and Gun Blast will now deal an additional 270 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 275 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 285 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 295 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 305 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 310 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 320 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 330 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 340 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 350 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 355 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 365 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 375 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 385 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 395 damage over 5 seconds.",
+        "Snipe and Gun Blast will now deal an additional 405 damage over 5 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1538,
@@ -717,8 +755,27 @@
       "incant": "3.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A slow but powerful gun shot which deals 538 damage to your enemy and can not be defended against.",
-      "category": "Ability"
+      "description": "A slow but powerful gun shot which deals 450 damage to your enemy and can not be defended against.",
+      "category": "Ability",
+      "descriptions": [
+        "A slow but powerful gun shot which deals 450 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 464 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 480 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 494 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 510 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 524 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 540 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 554 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 570 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 584 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 600 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 614 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 630 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 644 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 660 damage to your enemy and can not be defended against.",
+        "A slow but powerful gun shot which deals 674 damage to your enemy and can not be defended against."
+      ],
+      "path": "a"
     },
     {
       "id": 1559,
@@ -748,7 +805,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "You release a string of several gun blasts in a row for up to 4 seconds, dealing 400 damage each second to all enemies in front of you, up to 40 feet away.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 400 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 412 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 426 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 440 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 452 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 466 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 480 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 492 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 506 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 520 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 532 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 546 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 560 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 572 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 586 damage each second to all enemies in front of you, up to 40 feet away.",
+        "You release a string of several gun blasts in a row for up to 4 seconds, dealing 600 damage each second to all enemies in front of you, up to 40 feet away."
+      ],
+      "path": "a"
     },
     {
       "id": 1563,
@@ -777,8 +853,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A packet of explosives which sticks to your target and slowly burns, dealing 432 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 183 Corporeal damage to the victim and all enemies within 20 feet of them.",
-      "category": "Ability"
+      "description": "A packet of explosives which sticks to your target and slowly burns, dealing 330 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 166 Corporeal damage to the victim and all enemies within 20 feet of them.",
+      "category": "Ability",
+      "descriptions": [
+        "A packet of explosives which sticks to your target and slowly burns, dealing 330 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 166 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 336 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 171 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 348 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 176 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 360 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 182 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 372 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 187 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 384 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 192 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 396 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 199 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 402 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 204 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 414 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 210 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 426 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 215 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 438 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 220 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 450 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 226 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 462 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 232 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 468 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 238 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 480 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 243 Corporeal damage to the victim and all enemies within 20 feet of them.",
+        "A packet of explosives which sticks to your target and slowly burns, dealing 492 Corporeal damage over 15 seconds. If the effect runs for its full course or the target is killed, then a concealed inner package of explosives will suddenly detonate, dealing 248 Corporeal damage to the victim and all enemies within 20 feet of them."
+      ],
+      "path": "b"
     },
     {
       "id": 1564,
@@ -807,8 +902,27 @@
       "incant": "1s cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "You blast your enemy with powerful and unstable phosphorous ammo, dealing 83 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 385 Corporeal damage over 15 seconds as the shells burst into flame.",
-      "category": "Ability"
+      "description": "You blast your enemy with powerful and unstable phosphorous ammo, dealing 50 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 335 Corporeal damage over 15 seconds as the shells burst into flame.",
+      "category": "Ability",
+      "descriptions": [
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 50 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 335 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 51 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 345 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 53 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 355 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 55 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 370 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 56 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 380 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 58 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 390 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 60 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 405 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 61 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 415 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 63 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 425 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 65 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 435 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 66 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 445 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 68 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 460 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 70 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 470 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 71 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 480 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 73 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 490 Corporeal damage over 15 seconds as the shells burst into flame.",
+        "You blast your enemy with powerful and unstable phosphorous ammo, dealing 75 Corporeal damage to them. The victim and all enemies within 20 feet of them will also suffer 505 Corporeal damage over 15 seconds as the shells burst into flame."
+      ],
+      "path": "a"
     },
     {
       "id": 1537,
@@ -822,8 +936,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 79 Corporeal damage during the first 10 seconds, 146 Corporeal damage for the next 10 seconds, and 212 Corporeal damage for the final 10 seconds.<br>  If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
-      "category": "Ability"
+      "description": "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 66 Corporeal damage during the first 10 seconds, 133 Corporeal damage for the next 10 seconds, and 199 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+      "category": "Ability",
+      "descriptions": [
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 66 Corporeal damage during the first 10 seconds, 133 Corporeal damage for the next 10 seconds, and 199 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 67 Corporeal damage during the first 10 seconds, 136 Corporeal damage for the next 10 seconds, and 206 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 70 Corporeal damage during the first 10 seconds, 140 Corporeal damage for the next 10 seconds, and 212 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 73 Corporeal damage during the first 10 seconds, 146 Corporeal damage for the next 10 seconds, and 219 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 74 Corporeal damage during the first 10 seconds, 150 Corporeal damage for the next 10 seconds, and 226 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 77 Corporeal damage during the first 10 seconds, 154 Corporeal damage for the next 10 seconds, and 232 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 79 Corporeal damage during the first 10 seconds, 159 Corporeal damage for the next 10 seconds, and 239 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 81 Corporeal damage during the first 10 seconds, 163 Corporeal damage for the next 10 seconds, and 246 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 83 Corporeal damage during the first 10 seconds, 167 Corporeal damage for the next 10 seconds, and 252 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 86 Corporeal damage during the first 10 seconds, 172 Corporeal damage for the next 10 seconds, and 259 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 87 Corporeal damage during the first 10 seconds, 176 Corporeal damage for the next 10 seconds, and 266 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 90 Corporeal damage during the first 10 seconds, 180 Corporeal damage for the next 10 seconds, and 272 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 93 Corporeal damage during the first 10 seconds, 186 Corporeal damage for the next 10 seconds, and 279 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 94 Corporeal damage during the first 10 seconds, 190 Corporeal damage for the next 10 seconds, and 285 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 97 Corporeal damage during the first 10 seconds, 194 Corporeal damage for the next 10 seconds, and 292 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage.",
+        "You toss a grenade packed full of dangerous napalm gel on to the ground, where it will burst open and burn for 30 seconds, causing damaging every 2 seconds to any enemies who come within 20 feet of that spot. The fires increase in intensity over time, causing 99 Corporeal damage during the first 10 seconds, 199 Corporeal damage for the next 10 seconds, and 299 Corporeal damage for the final 10 seconds. <br> If there are multiple Napalm Grenades in the same area only the highest level one will deal damage."
+      ],
+      "path": "b"
     },
     {
       "id": 1581,
@@ -838,7 +971,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 400 damage per second to all enemies within 30 feet of that spot.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 400 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 412 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 426 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 440 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 452 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 466 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 480 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 492 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 506 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 520 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 532 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 546 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 560 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 572 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 586 damage per second to all enemies within 30 feet of that spot.",
+        "You select a spot on the ground and call in an artillery strike for up to 4 seconds, dealing 600 damage per second to all enemies within 30 feet of that spot."
+      ],
+      "path": "b"
     },
     {
       "id": 1551,
@@ -867,8 +1019,27 @@
       "incant": "1.0s cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 229 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
-      "category": "Ability"
+      "description": "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 199 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+      "category": "Ability",
+      "descriptions": [
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 199 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 206 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 212 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 219 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 226 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 232 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 239 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 246 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 252 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 259 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 266 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 272 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 279 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 285 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 292 Corporeal damage every 3 seconds to all enemies within 30 feet of it.",
+        "You deploy a shock rod at your feet which will remain for up to 9 seconds and periodically blast out with waves of power, dealing 299 Corporeal damage every 3 seconds to all enemies within 30 feet of it."
+      ],
+      "path": "c"
     },
     {
       "id": 1567,
@@ -897,8 +1068,27 @@
       "incant": "2.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 224 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
-      "category": "Ability"
+      "description": "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 199 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+      "category": "Ability",
+      "descriptions": [
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 199 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 206 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 212 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 219 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 226 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 232 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 239 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 246 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 252 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 259 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 266 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 272 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 279 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 285 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 292 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink.",
+        "You carefully unpack a mini-keg of rare and precious Bugman's Finest Stout with reverential awe. For the next 15 seconds, the faint vapors escaping from the keg will rejuvenate any allies within 30 feet of it, restoring 299 health every 3 seconds. You dream of the day that the brew will be aged enough to actually tap and drink."
+      ],
+      "path": "c"
     },
     {
       "id": 1566,
@@ -927,7 +1117,7 @@
       "incant": "1.0s cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You set up a device which unleashes a powerful wave of force, pulling up to six enemy players within 75 feet inwards towards it and knocking down monsters. 1 second later, the device blasts outwards and snares all enemies within 30 feet, reducing their movement speed by 40% for 4 seconds.<BR>The attack uses the Ranged statistic.",
+      "description": "You set up a device which unleashes a powerful wave of force, pulling up to six enemy players within 75 feet inwards towards it and knocking down monsters. 1 second later, the device blasts outwards and snares all enemies within 30 feet, reducing their movement speed by 40% for 4 seconds.<br>The attack uses the Ranged statistic.",
       "category": "Ability"
     },
     {
@@ -943,7 +1133,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "You fling packets of explosives all around you for up to 4 seconds, dealing 400 damage each second to all enemies within 30 feet.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 400 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 412 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 426 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 440 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 452 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 466 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 480 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 492 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 506 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 520 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 532 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 546 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 560 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 572 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 586 damage each second to all enemies within 30 feet.",
+        "You fling packets of explosives all around you for up to 4 seconds, dealing 600 damage each second to all enemies within 30 feet."
+      ],
+      "path": "c"
     },
     {
       "id": 1521,
@@ -957,8 +1166,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "You mark the enemy with a bright signal flare, dealing 1225 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
-      "category": "Ability"
+      "description": "You mark the enemy with a bright signal flare, dealing 959 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+      "category": "Ability",
+      "descriptions": [
+        "You mark the enemy with a bright signal flare, dealing 959 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 987 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,022 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,057 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,085 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,120 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,155 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,183 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,211 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,246 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,281 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,309 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,344 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,372 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,407 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%.",
+        "You mark the enemy with a bright signal flare, dealing 1,442 damage over 21 seconds and reducing their chances to dodge or block attacks by 5%."
+      ],
+      "path": "a"
     },
     {
       "id": 1515,
@@ -972,8 +1200,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You fire bullets that burst into flame when they strike the enemy, dealing 860 Corporeal damage over 15 seconds.",
-      "category": "Ability"
+      "description": "You fire bullets that burst into flame when they strike the enemy, dealing 660 Corporeal damage over 15 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You fire bullets that burst into flame when they strike the enemy, dealing 660 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 680 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 700 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 725 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 745 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 770 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 795 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 815 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 835 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 860 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 880 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 900 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 925 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 945 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 965 Corporeal damage over 15 seconds.",
+        "You fire bullets that burst into flame when they strike the enemy, dealing 990 Corporeal damage over 15 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1520,
@@ -987,8 +1234,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A quick shot from the hip which deals 216 damage.  This attack may be used at close range.",
-      "category": "Ability"
+      "description": "A quick shot from the hip which deals 150 damage. This attack may be used at close range.",
+      "category": "Ability",
+      "descriptions": [
+        "A quick shot from the hip which deals 150 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 155 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 160 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 165 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 170 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 175 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 180 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 185 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 190 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 195 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 200 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 205 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 210 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 215 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 220 damage. This attack may be used at close range.",
+        "A quick shot from the hip which deals 225 damage. This attack may be used at close range."
+      ],
+      "path": "a"
     },
     {
       "id": 1508,
@@ -1002,8 +1268,27 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A gun attack which deals 387 damage to your enemy.",
-      "category": "Ability"
+      "description": "A gun attack which deals 299 damage to your enemy.",
+      "category": "Ability",
+      "descriptions": [
+        "A gun attack which deals 299 damage to your enemy.",
+        "A gun attack which deals 308 damage to your enemy.",
+        "A gun attack which deals 319 damage to your enemy.",
+        "A gun attack which deals 328 damage to your enemy.",
+        "A gun attack which deals 339 damage to your enemy.",
+        "A gun attack which deals 348 damage to your enemy.",
+        "A gun attack which deals 359 damage to your enemy.",
+        "A gun attack which deals 368 damage to your enemy.",
+        "A gun attack which deals 379 damage to your enemy.",
+        "A gun attack which deals 388 damage to your enemy.",
+        "A gun attack which deals 399 damage to your enemy.",
+        "A gun attack which deals 408 damage to your enemy.",
+        "A gun attack which deals 418 damage to your enemy.",
+        "A gun attack which deals 428 damage to your enemy.",
+        "A gun attack which deals 438 damage to your enemy.",
+        "A gun attack which deals 448 damage to your enemy."
+      ],
+      "path": "a"
     },
     {
       "id": 1528,
@@ -1017,8 +1302,27 @@
       "incant": "3.0s cast",
       "cooldown": "8s cooldown",
       "note": "",
-      "description": "You focus all of your shots on your enemy for up to 3 seconds, dealing 219 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
-      "category": "Ability"
+      "description": "You focus all of your shots on your enemy for up to 3 seconds, dealing 175 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+      "category": "Ability",
+      "descriptions": [
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 175 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 180 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 186 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 192 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 198 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 204 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 210 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 215 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 221 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 227 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 233 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 239 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 245 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 250 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 256 damage to them every second. This effect will end if you lose your concentration or run out of action points.",
+        "You focus all of your shots on your enemy for up to 3 seconds, dealing 262 damage to them every second. This effect will end if you lose your concentration or run out of action points."
+      ],
+      "path": "a"
     },
     {
       "id": 1522,
@@ -1032,8 +1336,27 @@
       "incant": "1.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You toss a grenade which explodes with a burst of force, dealing 291 Corporeal damage to the target.  The blinding flash interrupts the victim and all enemies within 20 feet of them.",
-      "category": "Ability"
+      "description": "You toss a grenade which explodes with a burst of force, dealing 225 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+      "category": "Ability",
+      "descriptions": [
+        "You toss a grenade which explodes with a burst of force, dealing 225 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 232 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 240 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 247 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 255 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 262 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 270 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 277 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 285 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 292 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 300 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 307 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 315 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 322 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 330 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them.",
+        "You toss a grenade which explodes with a burst of force, dealing 337 Corporeal damage to the target. The blinding flash interrupts the victim and all enemies within 20 feet of them."
+      ],
+      "path": "b"
     },
     {
       "id": 1523,
@@ -1047,8 +1370,27 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You toss a grenade filled with flaming pitch which deals 266 Corporeal damage to your target.",
-      "category": "Ability"
+      "description": "You toss a grenade filled with flaming pitch which deals 200 Corporeal damage to your target.",
+      "category": "Ability",
+      "descriptions": [
+        "You toss a grenade filled with flaming pitch which deals 200 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 206 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 213 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 220 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 226 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 233 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 240 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 246 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 253 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 260 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 266 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 273 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 280 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 286 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 293 Corporeal damage to your target.",
+        "You toss a grenade filled with flaming pitch which deals 300 Corporeal damage to your target."
+      ],
+      "path": "b"
     },
     {
       "id": 1531,
@@ -1062,8 +1404,27 @@
       "incant": "1.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You lob a grenade that releases a powerful shockwave on impact, dealing 291 Corporeal damage to your target and knocking them back a short distance.  Monsters will be knocked down instead.",
-      "category": "Ability"
+      "description": "You lob a grenade that releases a powerful shockwave on impact, dealing 225 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+      "category": "Ability",
+      "descriptions": [
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 225 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 232 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 240 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 247 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 255 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 262 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 270 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 277 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 285 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 292 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 300 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 307 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 315 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 322 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 330 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead.",
+        "You lob a grenade that releases a powerful shockwave on impact, dealing 337 Corporeal damage to your target and knocking them back a short distance. Monsters will be knocked down instead."
+      ],
+      "path": "b"
     },
     {
       "id": 1514,
@@ -1077,8 +1438,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 236 and suffer 427 Corporeal damage over 21 seconds.",
-      "category": "Ability"
+      "description": "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 236 and suffer 294 Corporeal damage over 21 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 236 and suffer 294 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 245 and suffer 308 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 255 and suffer 315 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 264 and suffer 322 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 274 and suffer 336 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 283 and suffer 343 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 292 and suffer 357 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 302 and suffer 364 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 311 and suffer 378 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 321 and suffer 385 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 330 and suffer 399 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 340 and suffer 406 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 349 and suffer 413 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 359 and suffer 427 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 368 and suffer 434 Corporeal damage over 21 seconds.",
+        "You toss a grenade which splatters a corrosive acid everywhere. Your target and all other enemies within 20 feet of them have Corporeal resistance reduced by 378 and suffer 448 Corporeal damage over 21 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 2887,
@@ -1092,8 +1472,28 @@
       "incant": "1.0s cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "You lob a grenade which shatters when it hits your enemy, dealing 725 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
-      "category": "Ability"
+      "description": "You lob a grenade which shatters when it hits your enemy, dealing 625 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+      "category": "Ability",
+      "clientId": 1510,
+      "descriptions": [
+        "You lob a grenade which shatters when it hits your enemy, dealing 625 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 645 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 665 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 685 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 705 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 725 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 750 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 770 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 790 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 810 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 830 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 850 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 875 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 895 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 915 damage over 15 seconds to the target and all other enemies within 20 feet of them.",
+        "You lob a grenade which shatters when it hits your enemy, dealing 935 damage over 15 seconds to the target and all other enemies within 20 feet of them."
+      ],
+      "path": "b"
     },
     {
       "id": 1530,
@@ -1107,8 +1507,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 158 Corporeal damage to all enemies within 30 feet.",
-      "category": "Ability"
+      "description": "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 125 Corporeal damage to all enemies within 30 feet.",
+      "category": "Ability",
+      "descriptions": [
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 125 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 129 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 133 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 137 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 141 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 145 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 150 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 154 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 158 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 162 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 166 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 170 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 175 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 179 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 183 Corporeal damage to all enemies within 30 feet.",
+        "You quickly trigger one of your many gadgets and release a sudden shockwave, dealing 187 Corporeal damage to all enemies within 30 feet."
+      ],
+      "path": "c"
     },
     {
       "id": 1524,
@@ -1122,8 +1541,27 @@
       "incant": "Instant cast",
       "cooldown": "15s cooldown",
       "note": "",
-      "description": "You fling out a land mine which arms itself immediately and persists for up to 1 minutes.  The mine will detonate when an enemy gets too close, dealing 243 damage to all enemies within 30 feet and staggering them for up to 9 seconds, preventing all actions unless they are damaged.",
-      "category": "Ability"
+      "description": "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 199 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+      "category": "Ability",
+      "descriptions": [
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 199 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 206 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 212 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 219 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 226 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 232 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 239 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 246 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 252 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 259 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 266 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 272 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 279 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 285 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 292 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged.",
+        "You fling out a land mine which arms itself immediately and persists for up to 1 minutes. The mine will detonate when an enemy gets too close, dealing 299 damage to all enemies within 30 feet and staggering them for up to 3 seconds, preventing all actions unless they are damaged."
+      ],
+      "path": "c"
     },
     {
       "id": 1513,
@@ -1137,8 +1575,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 501 Corporeal damage over 9 seconds.<BR>The attack uses the Ranged statistic.",
-      "category": "Ability"
+      "description": "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 396 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+      "category": "Ability",
+      "descriptions": [
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 396 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 408 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 420 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 435 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 447 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 462 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 477 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 489 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 501 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 516 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 528 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 540 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 555 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 567 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 579 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic.",
+        "A powerful swipe with your spanner which smacks all enemies in front of you up to 40 feet away, dealing 594 Corporeal damage over 9 seconds.<br>The attack uses the Ranged statistic."
+      ],
+      "path": "c"
     },
     {
       "id": 1529,
@@ -1153,7 +1610,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 157 for 60 minutes.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 157 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 163 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 170 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 176 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 182 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 189 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 195 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 201 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 207 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 214 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 220 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 226 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 233 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 239 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 245 for 60 minutes.",
+        "You distribute burn salve to groupmember's within 100 feet, increasing everyone's Elemental resistance by 252 for 60 minutes."
+      ],
+      "path": "c"
     },
     {
       "id": 1517,
@@ -1167,8 +1643,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You fire a blast of short-range pellets which deal 153 damage to all enemies in front of you, up to 40 feet away.",
-      "category": "Ability"
+      "description": "You fire a blast of short-range pellets which deal 100 damage to all enemies in front of you, up to 40 feet away.",
+      "category": "Ability",
+      "descriptions": [
+        "You fire a blast of short-range pellets which deal 100 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 103 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 106 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 110 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 113 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 116 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 120 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 123 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 126 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 130 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 133 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 136 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 140 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 143 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 146 damage to all enemies in front of you, up to 40 feet away.",
+        "You fire a blast of short-range pellets which deal 150 damage to all enemies in front of you, up to 40 feet away."
+      ],
+      "path": "c"
     },
     {
       "id": 1540,
@@ -1182,11 +1677,30 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You call for air support, signaling for a strafing run which deals 403 damage to all enemies in a line in front of you, up to 65 feet away.  Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
-      "category": "Ability"
+      "description": "You call for air support, signaling for a strafing run which deals 350 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+      "category": "Ability",
+      "descriptions": [
+        "You call for air support, signaling for a strafing run which deals 350 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 361 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 372 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 385 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 396 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 407 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 420 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 431 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 442 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 455 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 466 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 477 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 490 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 501 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 512 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down.",
+        "You call for air support, signaling for a strafing run which deals 525 damage to all enemies in a line in front of you, up to 65 feet away. Any enemy players hit by the powerful shells will be sent flying away from you, while monsters will be knocked down."
+      ],
+      "path": "b"
     },
-	{
-	  "id": 15102,
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1197,11 +1711,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1213,10 +1727,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1228,10 +1742,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1243,10 +1757,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1257,11 +1771,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1273,10 +1787,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1288,10 +1802,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1302,11 +1816,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1318,10 +1832,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1332,11 +1846,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1348,10 +1862,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1363,10 +1877,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1378,10 +1892,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1393,10 +1907,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1407,11 +1921,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1423,10 +1937,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1437,11 +1951,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1453,10 +1967,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1468,10 +1982,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1483,10 +1997,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1498,10 +2012,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1512,11 +2026,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1528,10 +2042,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1543,10 +2057,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1558,10 +2072,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1573,10 +2087,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1587,11 +2101,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 1549,
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 1549,
       "image": "new/22708",
       "name": "Concussive Mine",
       "type": "Buff",
@@ -1603,8 +2117,8 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "When your Land Mine detonates, any enemy hit by the blast will become disoriented for 10 seconds, increasing the build times of their abilities by 50%.",
-      "category": "CareerTactic"	  
-	},
+      "category": "CareerTactic"
+    },
     {
       "id": 1512,
       "image": "new/4650",
@@ -1635,8 +2149,8 @@
       "description": "A cold unyielding focus causes all your attacks to deal 100% more damage for 7 seconds.",
       "category": "Morale"
     },
-	{
-	  "id": 1562,
+    {
+      "id": 1562,
       "image": "new/22706",
       "name": "Bandolier",
       "type": "Buff",
@@ -1648,7 +2162,7 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "All of your Path of the Grenadier abilities cost 35% fewer action points.",
-      "category": "CareerTactic"	  
-	}
+      "category": "CareerTactic"
+    }
   ]
 }

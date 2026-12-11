@@ -33,35 +33,35 @@
     9394,
     9460,
     9432,
-	14424,
-	14426,
-	15102,
-	15100,
-	15101,
-	15115,
-	15117,
-	15116,
-	15124,
-	15126,
-	15125,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    14424,
+    14426,
+    15102,
+    15100,
+    15101,
+    15115,
+    15117,
+    15116,
+    15124,
+    15126,
+    15125,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -144,7 +144,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "You cannot perform this action while rooted",
-      "description": "You leap backwards from your target, causing your target to be Staggered for up to 3 seconds, preventing all actions unless they're damaged.",
+      "description": "You leap backwards from your target, causing your target to be Staggered for up to 6 seconds, preventing all actions unless they're damaged.",
       "category": "Ability"
     },
     {
@@ -309,7 +309,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "Your unearthly Elven beauty Detaunts all enemies within 30 feet, making them hate you less and causing them to deal only 50% damage to you for 15 seconds.  If you attack anyone that you have Detaunted, the effect will immediately end.",
+      "description": "Your unearthly Elven beauty Detaunts all enemies within 30 feet, making them hate you less and causing them to deal only 50% damage to you for 15 seconds. If you attack anyone that you have Detaunted, the effect will immediately end.",
       "category": "Ability"
     },
     {
@@ -369,7 +369,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -384,7 +384,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Your swift footwork and quick thinking removes all roots and snares from you.  For the next 10 seconds, roots and snares will have no effect on you.",
+      "description": "Your swift footwork and quick thinking removes all roots and snares from you. For the next 10 seconds, roots and snares will have no effect on you.",
       "category": "Ability"
     },
     {
@@ -399,7 +399,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Your Frenzies will now have a 10% chance per point spent to knock the enemy down for 3 seconds.",
+      "description": "Your Frenzies will now have a 10% chance per point spent to knock the enemy down for 4 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -430,7 +430,8 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chance to critically hit by 3% for each Blood Lust point you have.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "clientId": 9434
     },
     {
       "id": 630,
@@ -504,7 +505,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Each time you parry an enemy's attack, you will strike them back for 239 damage which they can not prevent.",
+      "description": "Each time you parry an enemy's attack, you will strike them back for 187 damage which they can not prevent.",
       "category": "CareerTactic"
     },
     {
@@ -519,7 +520,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Any time you are critically hit by a direct damage ability, you will become protected by a barrier which will absorb up to 600 damage.<BR>This effect will not trigger more than once every 3 seconds.",
+      "description": "Any time you are critically hit by a direct damage ability, you will become protected by a barrier which will absorb up to 600 damage.<br>This effect will not trigger more than once every 3 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -534,7 +535,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Target must have a Blessing",
-      "description": "You sever one Blessing from your enemy and inflict 127 damage.",
+      "description": "You sever one Blessing from your enemy and do 75 damage",
       "category": "Ability"
     },
     {
@@ -549,7 +550,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A directed strike that inflicts 1200 damage to your target.",
+      "description": "A directed strike that inflicts 1,200 damage to your target.",
       "category": "Morale"
     },
     {
@@ -564,7 +565,7 @@
       "incant": "2.0s cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You prowl through the shadows, making it less likely that hostile monsters will notice you but slowly draining away your action points.  This effect will end if you use any abilities or run out of action points.",
+      "description": "You prowl through the shadows for the next 30 seconds, making it less likely that hostile monsters will notice you but slowly draining away your action points. This effect will end if you use any abilities or run out of action points.",
       "category": "Ability"
     },
     {
@@ -609,7 +610,7 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A quick dagger throw which deals 97 damage.<br>Your attack will snare the enemy if used behind your target, reducing their run speed by 40% for 5 seconds.",
+      "description": "A quick dagger throw which deals 75 damage.<br>Your attack will snare the enemy if used behind your target, reducing their run speed by 40% for 5 seconds.",
       "category": "Ability"
     },
     {
@@ -624,7 +625,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1200 damage to all enemies in front of you, up to 65 feet away.",
+      "description": "Deals 1,200 damage to all enemies in front of you, up to 65 feet away.",
       "category": "Morale"
     },
     {
@@ -655,7 +656,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Anytime an attack you make is blocked or parried, you will automatically do 150 damage to your target.<br>Cannot occur more than once every 2 seconds.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "Anytime an attack you make is blocked or parried, you will automatically do 150 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 155 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 160 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 165 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 170 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 175 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 180 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 185 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 190 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 195 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 200 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 205 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 210 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 215 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 220 damage to your target.<br>Cannot occur more than once every 2 seconds.",
+        "Anytime an attack you make is blocked or parried, you will automatically do 225 damage to your target.<br>Cannot occur more than once every 2 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9420,
@@ -669,7 +689,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A vile brew which drives you into a rage for the next 7 seconds.  All of your attacks will ignore 50% of the victim's armor.<BR>You may only use a single Elixir at a time.",
+      "description": "A vile brew which drives you into a rage for the next 7 seconds. All of your attacks will ignore 50% of the victim's armor.<br>You may only use a single Elixir at a time.",
       "category": "Ability"
     },
     {
@@ -684,7 +704,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chance to parry attacks by 10%.  Each time you parry an attack, you will regain 20 Action Points.<BR>This effect will not trigger more than once every 3 seconds.",
+      "description": "Increases your chance to parry attacks by 10%. Each time you parry an attack, you will regain 20 Action Points.<br>This effect will not trigger more than once every 3 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -699,8 +719,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Builds 1 Blood Lust",
-      "description": "A powerful stab that slices through the target's defenses, dealing 227 damage to your target and ignoring all of their armor.  If the target suffers from an Ailment, then your Weapon Skill will be increased by 75 for 20 seconds.",
-      "category": "Ability"
+      "description": "A powerful stab that slices through the target's defenses, dealing 175 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 75 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A powerful stab that slices through the target's defenses, dealing 175 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 75 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 180 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 78 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 186 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 81 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 192 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 84 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 198 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 87 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 204 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 90 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 210 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 93 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 215 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 96 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 221 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 99 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 227 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 102 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 233 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 105 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 239 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 108 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 245 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 111 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 250 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 114 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 256 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 117 for 20 seconds.",
+        "A powerful stab that slices through the target's defenses, dealing 262 damage to your target and ignoring all of their armor. If the target suffers from an Ailment, then your Weapon Skill will be increased by 120 for 20 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9422,
@@ -714,8 +753,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Frenzy - Requires Blood Lust<br>Costs 20% fewer action points per Blood Lust spent",
-      "description": "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 2 seconds, and does damage to your target an all enemies around them.<br>   1 Blood Lust:  92 damage per hit, 30 feet radius.<br>   2 Blood Lust:  117 damage per hit, 35 feet radius.<br>   3 Blood Lust:  143 damage per hit, 40 feet radius.<br> 4 Blood Lust:  167 damage per hit, 43.3 feet radius.<br>   5 Blood Lust:  192 damage per hit, 48.3 feet radius.",
-      "category": "Ability"
+      "description": "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 75 damage per hit, 30 feet radius.<br> 2 Blood Lust: 100 damage per hit, 35 feet radius.<br> 3 Blood Lust: 126 damage per hit, 40 feet radius.<br> 4 Blood Lust: 150 damage per hit, 43 feet radius.<br> 5 Blood Lust: 175 damage per hit, 48 feet radius.",
+      "category": "Ability",
+      "descriptions": [
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 75 damage per hit, 30 feet radius.<br> 2 Blood Lust: 100 damage per hit, 35 feet radius.<br> 3 Blood Lust: 126 damage per hit, 40 feet radius.<br> 4 Blood Lust: 150 damage per hit, 43 feet radius.<br> 5 Blood Lust: 175 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 77 damage per hit, 30 feet radius.<br> 2 Blood Lust: 103 damage per hit, 35 feet radius.<br> 3 Blood Lust: 130 damage per hit, 40 feet radius.<br> 4 Blood Lust: 155 damage per hit, 43 feet radius.<br> 5 Blood Lust: 181 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 80 damage per hit, 30 feet radius.<br> 2 Blood Lust: 107 damage per hit, 35 feet radius.<br> 3 Blood Lust: 134 damage per hit, 40 feet radius.<br> 4 Blood Lust: 160 damage per hit, 43 feet radius.<br> 5 Blood Lust: 187 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 82 damage per hit, 30 feet radius.<br> 2 Blood Lust: 110 damage per hit, 35 feet radius.<br> 3 Blood Lust: 138 damage per hit, 40 feet radius.<br> 4 Blood Lust: 165 damage per hit, 43 feet radius.<br> 5 Blood Lust: 193 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 85 damage per hit, 30 feet radius.<br> 2 Blood Lust: 113 damage per hit, 35 feet radius.<br> 3 Blood Lust: 142 damage per hit, 40 feet radius.<br> 4 Blood Lust: 170 damage per hit, 43 feet radius.<br> 5 Blood Lust: 198 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 87 damage per hit, 30 feet radius.<br> 2 Blood Lust: 117 damage per hit, 35 feet radius.<br> 3 Blood Lust: 147 damage per hit, 40 feet radius.<br> 4 Blood Lust: 175 damage per hit, 43 feet radius.<br> 5 Blood Lust: 204 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 90 damage per hit, 30 feet radius.<br> 2 Blood Lust: 120 damage per hit, 35 feet radius.<br> 3 Blood Lust: 151 damage per hit, 40 feet radius.<br> 4 Blood Lust: 180 damage per hit, 43 feet radius.<br> 5 Blood Lust: 210 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 92 damage per hit, 30 feet radius.<br> 2 Blood Lust: 123 damage per hit, 35 feet radius.<br> 3 Blood Lust: 155 damage per hit, 40 feet radius.<br> 4 Blood Lust: 185 damage per hit, 43 feet radius.<br> 5 Blood Lust: 216 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 95 damage per hit, 30 feet radius.<br> 2 Blood Lust: 127 damage per hit, 35 feet radius.<br> 3 Blood Lust: 159 damage per hit, 40 feet radius.<br> 4 Blood Lust: 190 damage per hit, 43 feet radius.<br> 5 Blood Lust: 222 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 97 damage per hit, 30 feet radius.<br> 2 Blood Lust: 130 damage per hit, 35 feet radius.<br> 3 Blood Lust: 163 damage per hit, 40 feet radius.<br> 4 Blood Lust: 195 damage per hit, 43 feet radius.<br> 5 Blood Lust: 228 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 100 damage per hit, 30 feet radius.<br> 2 Blood Lust: 134 damage per hit, 35 feet radius.<br> 3 Blood Lust: 168 damage per hit, 40 feet radius.<br> 4 Blood Lust: 200 damage per hit, 43 feet radius.<br> 5 Blood Lust: 234 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 102 damage per hit, 30 feet radius.<br> 2 Blood Lust: 137 damage per hit, 35 feet radius.<br> 3 Blood Lust: 172 damage per hit, 40 feet radius.<br> 4 Blood Lust: 205 damage per hit, 43 feet radius.<br> 5 Blood Lust: 239 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 105 damage per hit, 30 feet radius.<br> 2 Blood Lust: 140 damage per hit, 35 feet radius.<br> 3 Blood Lust: 176 damage per hit, 40 feet radius.<br> 4 Blood Lust: 210 damage per hit, 43 feet radius.<br> 5 Blood Lust: 245 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 107 damage per hit, 30 feet radius.<br> 2 Blood Lust: 144 damage per hit, 35 feet radius.<br> 3 Blood Lust: 180 damage per hit, 40 feet radius.<br> 4 Blood Lust: 215 damage per hit, 43 feet radius.<br> 5 Blood Lust: 251 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 110 damage per hit, 30 feet radius.<br> 2 Blood Lust: 147 damage per hit, 35 feet radius.<br> 3 Blood Lust: 184 damage per hit, 40 feet radius.<br> 4 Blood Lust: 220 damage per hit, 43 feet radius.<br> 5 Blood Lust: 257 damage per hit, 48 feet radius.",
+        "You spin around and strike your target with a pair of quick, punishing attacks that knocks them down for 3 seconds, and does damage to your target an all enemies around them.<br> 1 Blood Lust: 112 damage per hit, 30 feet radius.<br> 2 Blood Lust: 150 damage per hit, 35 feet radius.<br> 3 Blood Lust: 189 damage per hit, 40 feet radius.<br> 4 Blood Lust: 225 damage per hit, 43 feet radius.<br> 5 Blood Lust: 263 damage per hit, 48 feet radius."
+      ],
+      "path": "a"
     },
     {
       "id": 9464,
@@ -729,8 +787,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1600 damage over 5 seconds to all enemies within 30 feet.",
-      "category": "Morale"
+      "description": "Deals 1,600 damage over 5 seconds to all enemies within 30 feet.",
+      "category": "Morale",
+      "descriptions": [
+        "Deals 1,600 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 1,645 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 1,700 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 1,760 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 1,805 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 1,860 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 1,920 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 1,965 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 2,020 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 2,080 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 2,125 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 2,180 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 2,240 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 2,285 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 2,340 damage over 5 seconds to all enemies within 30 feet.",
+        "Deals 2,400 damage over 5 seconds to all enemies within 30 feet."
+      ],
+      "path": "a"
     },
     {
       "id": 9447,
@@ -774,8 +851,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Builds 1 Blood Lust",
-      "description": "A deadly strike which deals 202 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
-      "category": "Ability"
+      "description": "A deadly strike which deals 150 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+      "category": "Ability",
+      "descriptions": [
+        "A deadly strike which deals 150 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 155 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 160 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 165 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 170 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 175 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 180 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 185 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 190 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 195 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 200 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 205 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 210 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 215 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 220 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective.",
+        "A deadly strike which deals 225 damage to your target and infects them with Black Lotus toxin, causing all healing that they receive for the next 10 seconds to become 50% less effective."
+      ],
+      "path": "b"
     },
     {
       "id": 9448,
@@ -790,7 +886,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 475 damage",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 475 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 490 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 505 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 522 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 537 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 552 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 570 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 585 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 600 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 617 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 632 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 647 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 665 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 680 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 695 damage",
+        "When leaving Shadow Prowler, you will become protected by a barrier that will absorb up to 712 damage"
+      ],
+      "path": "b"
     },
     {
       "id": 9425,
@@ -804,8 +919,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Frenzy - Requires Blood Lust<br>Costs 20% fewer action points per Blood Lust spent",
-      "description": "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 300 Corporeal damage to your target.<br>   1 Blood Lust:  Lasts for 2 attacks.<br>   2 Blood Lust: Lasts for 3 attacks.<br>   3 Blood Lust:  Lasts for 4 attacks.<br>   4 Blood Lust:  Lasts for 5 attacks.<br>   5 Blood Lust: Lasts for 6 attacks.",
-      "category": "Ability"
+      "description": "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 300 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+      "category": "Ability",
+      "descriptions": [
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 300 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 309 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 319 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 330 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 339 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 349 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 360 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 369 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 379 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 390 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 399 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 409 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 420 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 429 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 439 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks.",
+        "You consume a noxious liquid distilled from blood which fills you with power, causing your next several attacks to each deal an additional 450 Corporeal damage to your target.<br> 1 Blood Lust: Lasts for 2 attacks.<br> 2 Blood Lust: Lasts for 3 attacks.<br> 3 Blood Lust: Lasts for 4 attacks.<br> 4 Blood Lust: Lasts for 5 attacks.<br> 5 Blood Lust: Lasts for 6 attacks."
+      ],
+      "path": "b"
     },
     {
       "id": 9465,
@@ -819,8 +953,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1600 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
-      "category": "Morale"
+      "description": "Deals 1,600 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+      "category": "Morale",
+      "descriptions": [
+        "Deals 1,600 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,645 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,700 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,760 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,805 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,860 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,920 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,965 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,020 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,080 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,125 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,180 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,240 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,285 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,340 damage over 5 seconds to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,400 damage over 5 seconds to all enemies in front of you, up to 65 feet away."
+      ],
+      "path": "b"
     },
     {
       "id": 9449,
@@ -849,7 +1002,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A potion filled from the legendary Cauldron Of Blood which fills you with power, increasing your chance to disrupt enemy magic by 100% and resisting all spell damage for 7 seconds.<BR>You may only use a single Elixir at a time.",
+      "description": "A potion filled from the legendary Cauldron Of Blood which fills you with power, increasing your chance to disrupt enemy magic by 100% for 7 seconds.<br>You may only use a single Elixir at a time.",
       "category": "Ability"
     },
     {
@@ -879,8 +1032,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Target must be facing away from you<br>Builds 1 Blood Lust",
-      "description": "A shocking strike which deals 277 damage and knocksdown your target for 2 seconds.",
-      "category": "Ability"
+      "description": "A shocking strike which deals 225 damage and knocksdown your target for 3 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A shocking strike which deals 225 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 232 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 240 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 247 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 255 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 262 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 270 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 277 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 285 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 292 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 300 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 307 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 315 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 322 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 330 damage and knocksdown your target for 3 seconds.",
+        "A shocking strike which deals 337 damage and knocksdown your target for 3 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9451,
@@ -909,8 +1081,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Target must be facing away from you<br>Frenzy - Requires Blood Lust<br>Costs 20% fewer action points per Blood Lust spent",
-      "description": "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br>  1 Blood Lust:  88 damage per hit.<br>   2 Blood Lust:  109 damage per hit.<br>   3 Blood Lust:  131 damage per hit.<br>   4 Blood Lust:  151 damage per hit.<br>   5 Blood Lust:  172 damage per hit.",
-      "category": "Ability"
+      "description": "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 62 damage per hit.<br> 2 Blood Lust: 83 damage per hit.<br> 3 Blood Lust: 105 damage per hit.<br> 4 Blood Lust: 125 damage per hit.<br> 5 Blood Lust: 146 damage per hit.",
+      "category": "Ability",
+      "descriptions": [
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 62 damage per hit.<br> 2 Blood Lust: 83 damage per hit.<br> 3 Blood Lust: 105 damage per hit.<br> 4 Blood Lust: 125 damage per hit.<br> 5 Blood Lust: 146 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 64 damage per hit.<br> 2 Blood Lust: 86 damage per hit.<br> 3 Blood Lust: 108 damage per hit.<br> 4 Blood Lust: 129 damage per hit.<br> 5 Blood Lust: 150 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 66 damage per hit.<br> 2 Blood Lust: 89 damage per hit.<br> 3 Blood Lust: 111 damage per hit.<br> 4 Blood Lust: 133 damage per hit.<br> 5 Blood Lust: 155 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 68 damage per hit.<br> 2 Blood Lust: 91 damage per hit.<br> 3 Blood Lust: 115 damage per hit.<br> 4 Blood Lust: 137 damage per hit.<br> 5 Blood Lust: 160 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 70 damage per hit.<br> 2 Blood Lust: 94 damage per hit.<br> 3 Blood Lust: 118 damage per hit.<br> 4 Blood Lust: 141 damage per hit.<br> 5 Blood Lust: 164 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 72 damage per hit.<br> 2 Blood Lust: 97 damage per hit.<br> 3 Blood Lust: 121 damage per hit.<br> 4 Blood Lust: 145 damage per hit.<br> 5 Blood Lust: 169 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 75 damage per hit.<br> 2 Blood Lust: 100 damage per hit.<br> 3 Blood Lust: 126 damage per hit.<br> 4 Blood Lust: 150 damage per hit.<br> 5 Blood Lust: 175 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 77 damage per hit.<br> 2 Blood Lust: 103 damage per hit.<br> 3 Blood Lust: 129 damage per hit.<br> 4 Blood Lust: 154 damage per hit.<br> 5 Blood Lust: 180 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 79 damage per hit.<br> 2 Blood Lust: 105 damage per hit.<br> 3 Blood Lust: 132 damage per hit.<br> 4 Blood Lust: 158 damage per hit.<br> 5 Blood Lust: 184 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 81 damage per hit.<br> 2 Blood Lust: 108 damage per hit.<br> 3 Blood Lust: 136 damage per hit.<br> 4 Blood Lust: 162 damage per hit.<br> 5 Blood Lust: 189 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 83 damage per hit.<br> 2 Blood Lust: 111 damage per hit.<br> 3 Blood Lust: 139 damage per hit.<br> 4 Blood Lust: 166 damage per hit.<br> 5 Blood Lust: 194 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 85 damage per hit.<br> 2 Blood Lust: 113 damage per hit.<br> 3 Blood Lust: 142 damage per hit.<br> 4 Blood Lust: 170 damage per hit.<br> 5 Blood Lust: 198 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 87 damage per hit.<br> 2 Blood Lust: 117 damage per hit.<br> 3 Blood Lust: 147 damage per hit.<br> 4 Blood Lust: 175 damage per hit.<br> 5 Blood Lust: 204 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 89 damage per hit.<br> 2 Blood Lust: 119 damage per hit.<br> 3 Blood Lust: 150 damage per hit.<br> 4 Blood Lust: 179 damage per hit.<br> 5 Blood Lust: 209 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 91 damage per hit.<br> 2 Blood Lust: 122 damage per hit.<br> 3 Blood Lust: 153 damage per hit.<br> 4 Blood Lust: 183 damage per hit.<br> 5 Blood Lust: 214 damage per hit.",
+        "You offer up your target as a sacrifice, stabbing them twice and healing yourself for all damage that you dealt.<br> 1 Blood Lust: 93 damage per hit.<br> 2 Blood Lust: 125 damage per hit.<br> 3 Blood Lust: 157 damage per hit.<br> 4 Blood Lust: 187 damage per hit.<br> 5 Blood Lust: 218 damage per hit."
+      ],
+      "path": "c"
     },
     {
       "id": 9466,
@@ -940,7 +1131,26 @@
       "cooldown": "No cooldown",
       "note": "Requires Prowling",
       "description": "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 125 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 125 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 129 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 133 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 137 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 141 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 145 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 150 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 154 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 158 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 162 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 166 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 170 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 175 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 179 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 183 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You leap out of the shadows in an insane rage. Each time your target uses a melee ability, your target will take 187 Corporeal damage for each melee ability used over the next 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust."
+      ],
+      "path": "a"
     },
     {
       "id": 9398,
@@ -954,8 +1164,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Builds 1 Blood Lust",
-      "description": "A deep stab which deals 227 damage to your target.",
-      "category": "Ability"
+      "description": "A deep stab which deals 175 damage to your target.",
+      "category": "Ability",
+      "descriptions": [
+        "A deep stab which deals 175 damage to your target.",
+        "A deep stab which deals 180 damage to your target.",
+        "A deep stab which deals 186 damage to your target.",
+        "A deep stab which deals 192 damage to your target.",
+        "A deep stab which deals 198 damage to your target.",
+        "A deep stab which deals 204 damage to your target.",
+        "A deep stab which deals 210 damage to your target.",
+        "A deep stab which deals 215 damage to your target.",
+        "A deep stab which deals 221 damage to your target.",
+        "A deep stab which deals 227 damage to your target.",
+        "A deep stab which deals 233 damage to your target.",
+        "A deep stab which deals 239 damage to your target.",
+        "A deep stab which deals 245 damage to your target.",
+        "A deep stab which deals 250 damage to your target.",
+        "A deep stab which deals 256 damage to your target.",
+        "A deep stab which deals 262 damage to your target."
+      ],
+      "path": "a"
     },
     {
       "id": 9400,
@@ -969,8 +1198,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Parry",
-      "description": "A precise Crippling attack that deals 227 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
-      "category": "Ability"
+      "description": "A precise Crippling attack that deals 175 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+      "category": "Ability",
+      "descriptions": [
+        "A precise Crippling attack that deals 175 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 180 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 186 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 192 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 198 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 204 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 210 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 215 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 221 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 227 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 233 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 239 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 245 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 250 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 256 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A precise Crippling attack that deals 262 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons."
+      ],
+      "path": "a"
     },
     {
       "id": 9399,
@@ -984,8 +1232,27 @@
       "incant": "3.0s cast",
       "cooldown": "8s cooldown",
       "note": "Frenzy - Requires Blood Lust<br>Costs 20% fewer action points per Blood Lust spent",
-      "description": "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br>   1 Blood Lust: 402 damage.<br>   2 Blood Lust:   504 damage.<br>   3 Blood Lust:   606 damage.<br>   4 Blood Lust:   702 damage.<br>   5 Blood Lust:   804 damage.",
-      "category": "Ability"
+      "description": "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 300 damage.<br> 2 Blood Lust: 402 damage.<br> 3 Blood Lust: 504 damage.<br> 4 Blood Lust: 600 damage.<br> 5 Blood Lust: 702 damage.",
+      "category": "Ability",
+      "descriptions": [
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 300 damage.<br> 2 Blood Lust: 402 damage.<br> 3 Blood Lust: 504 damage.<br> 4 Blood Lust: 600 damage.<br> 5 Blood Lust: 702 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 306 damage.<br> 2 Blood Lust: 414 damage.<br> 3 Blood Lust: 516 damage.<br> 4 Blood Lust: 618 damage.<br> 5 Blood Lust: 720 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 318 damage.<br> 2 Blood Lust: 426 damage.<br> 3 Blood Lust: 534 damage.<br> 4 Blood Lust: 636 damage.<br> 5 Blood Lust: 744 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 330 damage.<br> 2 Blood Lust: 438 damage.<br> 3 Blood Lust: 552 damage.<br> 4 Blood Lust: 660 damage.<br> 5 Blood Lust: 768 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 336 damage.<br> 2 Blood Lust: 450 damage.<br> 3 Blood Lust: 564 damage.<br> 4 Blood Lust: 678 damage.<br> 5 Blood Lust: 792 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 348 damage.<br> 2 Blood Lust: 462 damage.<br> 3 Blood Lust: 582 damage.<br> 4 Blood Lust: 696 damage.<br> 5 Blood Lust: 810 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 360 damage.<br> 2 Blood Lust: 480 damage.<br> 3 Blood Lust: 600 damage.<br> 4 Blood Lust: 720 damage.<br> 5 Blood Lust: 840 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 366 damage.<br> 2 Blood Lust: 492 damage.<br> 3 Blood Lust: 618 damage.<br> 4 Blood Lust: 738 damage.<br> 5 Blood Lust: 858 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 378 damage.<br> 2 Blood Lust: 504 damage.<br> 3 Blood Lust: 630 damage.<br> 4 Blood Lust: 756 damage.<br> 5 Blood Lust: 882 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 390 damage.<br> 2 Blood Lust: 522 damage.<br> 3 Blood Lust: 654 damage.<br> 4 Blood Lust: 780 damage.<br> 5 Blood Lust: 912 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 396 damage.<br> 2 Blood Lust: 534 damage.<br> 3 Blood Lust: 666 damage.<br> 4 Blood Lust: 798 damage.<br> 5 Blood Lust: 930 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 408 damage.<br> 2 Blood Lust: 546 damage.<br> 3 Blood Lust: 684 damage.<br> 4 Blood Lust: 816 damage.<br> 5 Blood Lust: 954 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 420 damage.<br> 2 Blood Lust: 558 damage.<br> 3 Blood Lust: 702 damage.<br> 4 Blood Lust: 840 damage.<br> 5 Blood Lust: 978 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 426 damage.<br> 2 Blood Lust: 570 damage.<br> 3 Blood Lust: 720 damage.<br> 4 Blood Lust: 858 damage.<br> 5 Blood Lust: 1,002 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 438 damage.<br> 2 Blood Lust: 582 damage.<br> 3 Blood Lust: 732 damage.<br> 4 Blood Lust: 876 damage.<br> 5 Blood Lust: 1,020 damage.",
+        "A relentless string of attacks which repeatedly strikes your target up to 6 times over 3 seconds.<br> 1 Blood Lust: 450 damage.<br> 2 Blood Lust: 600 damage.<br> 3 Blood Lust: 756 damage.<br> 4 Blood Lust: 900 damage.<br> 5 Blood Lust: 1,050 damage."
+      ],
+      "path": "a"
     },
     {
       "id": 9402,
@@ -999,8 +1266,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 100 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 50 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.<BR><BR>You may apply Kisses while Shadow Prowling without dismissing the effect",
-      "category": "Ability"
+      "description": "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 100 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 50 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 100 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 50 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 103 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 52 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 106 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 54 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 110 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 56 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 113 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 58 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 116 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 60 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 120 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 62 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 123 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 64 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 126 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 66 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 130 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 68 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 133 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 70 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 136 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 72 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 140 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 74 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 143 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 76 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 146 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 78 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 150 Corporeal damage. The concoction seeps into your enemy, causing them to have their Initiative reduced by 80 for the next 10 seconds. You capitalize on their momentary weakness, causing your Initiative to be increased for the same amount during this time.<br>You may only have one Kiss active at a time."
+      ],
+      "path": "a"
     },
     {
       "id": 9405,
@@ -1014,8 +1300,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Builds 1 Blood Lust",
-      "description": "A brutal attack that deals 728 Spirit damage to your target over 21 seconds.  If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 75 for 21 seconds.",
-      "category": "Ability"
+      "description": "A brutal attack that deals 574 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 75 for 21 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A brutal attack that deals 574 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 75 for 21 seconds.",
+        "A brutal attack that deals 595 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 78 for 21 seconds.",
+        "A brutal attack that deals 609 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 81 for 21 seconds.",
+        "A brutal attack that deals 630 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 84 for 21 seconds.",
+        "A brutal attack that deals 651 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 87 for 21 seconds.",
+        "A brutal attack that deals 672 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 90 for 21 seconds.",
+        "A brutal attack that deals 693 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 93 for 21 seconds.",
+        "A brutal attack that deals 707 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 96 for 21 seconds.",
+        "A brutal attack that deals 728 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 99 for 21 seconds.",
+        "A brutal attack that deals 749 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 102 for 21 seconds.",
+        "A brutal attack that deals 763 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 105 for 21 seconds.",
+        "A brutal attack that deals 784 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 108 for 21 seconds.",
+        "A brutal attack that deals 805 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 111 for 21 seconds.",
+        "A brutal attack that deals 826 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 114 for 21 seconds.",
+        "A brutal attack that deals 840 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 117 for 21 seconds.",
+        "A brutal attack that deals 861 Spirit damage to your target over 21 seconds. If the target is Ailing, then their Toughness and Weapon Skill will also be reduced by 120 for 21 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 9407,
@@ -1029,8 +1334,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 100 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.<BR><BR>You may apply Kisses while Shadow Prowling without dismissing the effect",
-      "category": "Ability"
+      "description": "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 100 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 100 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 103 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 106 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 110 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 113 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 116 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 120 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 123 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 126 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 130 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 133 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 136 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 140 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 143 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 146 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 150 Corporeal damage. The concoction seeps into your enemy, causing all healing done by them to be reduced to 50% for the next 5 seconds.<br>You may only have one Kiss active at a time."
+      ],
+      "path": "b"
     },
     {
       "id": 9404,
@@ -1044,8 +1368,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Frenzy - Requires Blood Lust<br>Costs 20% fewer action points per Blood Lust spent",
-      "description": "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br>   1 Blood Lust:  88 damage per hit; Wounds reduced by 25. <br>  2 Blood Lust:  109 damage per hit; Wounds reduced by 33.<br>   3 Blood Lust:  131 damage per hit; Wounds reduced by 41.<br>   4 Blood Lust:  151 damage per hit; Wounds reduced by 50.<br>   5 Blood Lust:  172 damage per hit; Wounds reduced by 58.",
-      "category": "Ability"
+      "description": "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 62 damage per hit; Wounds reduced by 25.<br> 2 Blood Lust: 83 damage per hit; Wounds reduced by 33.<br> 3 Blood Lust: 105 damage per hit; Wounds reduced by 41.<br> 4 Blood Lust: 125 damage per hit; Wounds reduced by 50.<br> 5 Blood Lust: 146 damage per hit; Wounds reduced by 58.",
+      "category": "Ability",
+      "descriptions": [
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 62 damage per hit; Wounds reduced by 25.<br> 2 Blood Lust: 83 damage per hit; Wounds reduced by 33.<br> 3 Blood Lust: 105 damage per hit; Wounds reduced by 41.<br> 4 Blood Lust: 125 damage per hit; Wounds reduced by 50.<br> 5 Blood Lust: 146 damage per hit; Wounds reduced by 58.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 64 damage per hit; Wounds reduced by 26.<br> 2 Blood Lust: 86 damage per hit; Wounds reduced by 34.<br> 3 Blood Lust: 108 damage per hit; Wounds reduced by 43.<br> 4 Blood Lust: 129 damage per hit; Wounds reduced by 52.<br> 5 Blood Lust: 150 damage per hit; Wounds reduced by 60.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 66 damage per hit; Wounds reduced by 27.<br> 2 Blood Lust: 89 damage per hit; Wounds reduced by 35.<br> 3 Blood Lust: 111 damage per hit; Wounds reduced by 45.<br> 4 Blood Lust: 133 damage per hit; Wounds reduced by 54.<br> 5 Blood Lust: 155 damage per hit; Wounds reduced by 62.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 68 damage per hit; Wounds reduced by 28.<br> 2 Blood Lust: 91 damage per hit; Wounds reduced by 37.<br> 3 Blood Lust: 115 damage per hit; Wounds reduced by 46.<br> 4 Blood Lust: 137 damage per hit; Wounds reduced by 56.<br> 5 Blood Lust: 160 damage per hit; Wounds reduced by 65.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 70 damage per hit; Wounds reduced by 29.<br> 2 Blood Lust: 94 damage per hit; Wounds reduced by 38.<br> 3 Blood Lust: 118 damage per hit; Wounds reduced by 48.<br> 4 Blood Lust: 141 damage per hit; Wounds reduced by 58.<br> 5 Blood Lust: 164 damage per hit; Wounds reduced by 67.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 72 damage per hit; Wounds reduced by 30.<br> 2 Blood Lust: 97 damage per hit; Wounds reduced by 39.<br> 3 Blood Lust: 121 damage per hit; Wounds reduced by 50.<br> 4 Blood Lust: 145 damage per hit; Wounds reduced by 60.<br> 5 Blood Lust: 169 damage per hit; Wounds reduced by 69.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 75 damage per hit; Wounds reduced by 31.<br> 2 Blood Lust: 100 damage per hit; Wounds reduced by 41.<br> 3 Blood Lust: 126 damage per hit; Wounds reduced by 51.<br> 4 Blood Lust: 150 damage per hit; Wounds reduced by 62.<br> 5 Blood Lust: 175 damage per hit; Wounds reduced by 72.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 77 damage per hit; Wounds reduced by 32.<br> 2 Blood Lust: 103 damage per hit; Wounds reduced by 42.<br> 3 Blood Lust: 129 damage per hit; Wounds reduced by 53.<br> 4 Blood Lust: 154 damage per hit; Wounds reduced by 64.<br> 5 Blood Lust: 180 damage per hit; Wounds reduced by 74.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 79 damage per hit; Wounds reduced by 33.<br> 2 Blood Lust: 105 damage per hit; Wounds reduced by 43.<br> 3 Blood Lust: 132 damage per hit; Wounds reduced by 55.<br> 4 Blood Lust: 158 damage per hit; Wounds reduced by 66.<br> 5 Blood Lust: 184 damage per hit; Wounds reduced by 76.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 81 damage per hit; Wounds reduced by 34.<br> 2 Blood Lust: 108 damage per hit; Wounds reduced by 45.<br> 3 Blood Lust: 136 damage per hit; Wounds reduced by 56.<br> 4 Blood Lust: 162 damage per hit; Wounds reduced by 68.<br> 5 Blood Lust: 189 damage per hit; Wounds reduced by 79.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 83 damage per hit; Wounds reduced by 35.<br> 2 Blood Lust: 111 damage per hit; Wounds reduced by 46.<br> 3 Blood Lust: 139 damage per hit; Wounds reduced by 58.<br> 4 Blood Lust: 166 damage per hit; Wounds reduced by 70.<br> 5 Blood Lust: 194 damage per hit; Wounds reduced by 81.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 85 damage per hit; Wounds reduced by 36.<br> 2 Blood Lust: 113 damage per hit; Wounds reduced by 47.<br> 3 Blood Lust: 142 damage per hit; Wounds reduced by 60.<br> 4 Blood Lust: 170 damage per hit; Wounds reduced by 72.<br> 5 Blood Lust: 198 damage per hit; Wounds reduced by 83.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 87 damage per hit; Wounds reduced by 37.<br> 2 Blood Lust: 117 damage per hit; Wounds reduced by 49.<br> 3 Blood Lust: 147 damage per hit; Wounds reduced by 61.<br> 4 Blood Lust: 175 damage per hit; Wounds reduced by 74.<br> 5 Blood Lust: 204 damage per hit; Wounds reduced by 86.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 89 damage per hit; Wounds reduced by 38.<br> 2 Blood Lust: 119 damage per hit; Wounds reduced by 50.<br> 3 Blood Lust: 150 damage per hit; Wounds reduced by 63.<br> 4 Blood Lust: 179 damage per hit; Wounds reduced by 76.<br> 5 Blood Lust: 209 damage per hit; Wounds reduced by 88.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 91 damage per hit; Wounds reduced by 39.<br> 2 Blood Lust: 122 damage per hit; Wounds reduced by 51.<br> 3 Blood Lust: 153 damage per hit; Wounds reduced by 65.<br> 4 Blood Lust: 183 damage per hit; Wounds reduced by 78.<br> 5 Blood Lust: 214 damage per hit; Wounds reduced by 90.",
+        "You quickly strike your target two times, dealing damage and inflicting an Ailment on them for 10 seconds which reduces their Wounds.<br> 1 Blood Lust: 93 damage per hit; Wounds reduced by 40.<br> 2 Blood Lust: 125 damage per hit; Wounds reduced by 53.<br> 3 Blood Lust: 157 damage per hit; Wounds reduced by 66.<br> 4 Blood Lust: 187 damage per hit; Wounds reduced by 80.<br> 5 Blood Lust: 218 damage per hit; Wounds reduced by 93."
+      ],
+      "path": "b"
     },
     {
       "id": 9403,
@@ -1059,8 +1402,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Builds 1 Blood Lust",
-      "description": "You stab your enemy with a poisoned blade, dealing 76 damage.  The victim becomes wracked with pains, suffering an additional 216 damage over 9 seconds.  This effect will stack with itself up to three times.",
-      "category": "Ability"
+      "description": "You stab your enemy with a poisoned blade, dealing 50 damage. The victim becomes wracked with pains, suffering an additional 165 damage over 9 seconds. This effect will stack with itself up to three times.",
+      "category": "Ability",
+      "descriptions": [
+        "You stab your enemy with a poisoned blade, dealing 50 damage. The victim becomes wracked with pains, suffering an additional 165 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 51 damage. The victim becomes wracked with pains, suffering an additional 168 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 53 damage. The victim becomes wracked with pains, suffering an additional 174 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 55 damage. The victim becomes wracked with pains, suffering an additional 180 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 56 damage. The victim becomes wracked with pains, suffering an additional 186 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 58 damage. The victim becomes wracked with pains, suffering an additional 189 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 60 damage. The victim becomes wracked with pains, suffering an additional 198 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 61 damage. The victim becomes wracked with pains, suffering an additional 201 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 63 damage. The victim becomes wracked with pains, suffering an additional 207 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 65 damage. The victim becomes wracked with pains, suffering an additional 213 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 66 damage. The victim becomes wracked with pains, suffering an additional 219 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 68 damage. The victim becomes wracked with pains, suffering an additional 222 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 70 damage. The victim becomes wracked with pains, suffering an additional 231 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 71 damage. The victim becomes wracked with pains, suffering an additional 234 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 73 damage. The victim becomes wracked with pains, suffering an additional 240 damage over 9 seconds. This effect will stack with itself up to three times.",
+        "You stab your enemy with a poisoned blade, dealing 75 damage. The victim becomes wracked with pains, suffering an additional 246 damage over 9 seconds. This effect will stack with itself up to three times."
+      ],
+      "path": "b"
     },
     {
       "id": 9401,
@@ -1075,7 +1437,26 @@
       "cooldown": "No cooldown",
       "note": "Requires Prowling",
       "description": "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 75 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 75 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 77 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 80 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 82 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 85 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 87 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 90 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 92 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 95 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 97 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 100 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 102 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 105 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 107 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 110 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust.",
+        "You ambush your target from the shadows and strike with a Crippling attack. Your target will take 112 Corporeal damage every time they move for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds. Builds 2 Blood Lust."
+      ],
+      "path": "b"
     },
     {
       "id": 9411,
@@ -1090,7 +1471,26 @@
       "cooldown": "No cooldown",
       "note": "Requires Prowling",
       "description": "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 175 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 175 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 180 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 186 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 192 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 198 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 204 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 210 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 215 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 221 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 227 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 233 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 239 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 245 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 250 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 256 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds.",
+        "You leap out at your target in a maddened battle craze, immediately gaining 2 Blood Lust. Your target will take 262 Corporeal damage every time they use a magical ability for 15 seconds. Your abilities will cost 50% fewer Action Points for 10 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9409,
@@ -1104,8 +1504,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Builds 1 Blood Lust",
-      "description": "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 202 damage to your target if you attack them from behind.",
-      "category": "Ability"
+      "description": "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 150 damage to your target if you attack them from behind.",
+      "category": "Ability",
+      "descriptions": [
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 150 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 155 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 160 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 165 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 170 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 175 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 180 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 185 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 190 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 195 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 200 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 205 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 210 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 215 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 220 damage to your target if you attack them from behind.",
+        "A swift slice that silences your target, making them unable to use magic for 3 seconds. You will also deal 225 damage to your target if you attack them from behind."
+      ],
+      "path": "c"
     },
     {
       "id": 9410,
@@ -1119,8 +1538,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Frenzy - Requires Blood Lust<br>Costs 20% fewer action points per Blood Lust spent",
-      "description": "You quickly stab your target twice, dealing damage based on your Blood Lust.<br>   1 Blood Lust:  113 damage per hit<br>  2 Blood Lust:  143 damage per hit<br>   3 Blood Lust:  173 damage per hit<br>   4 Blood Lust:  201 damage per hit<br>   5 Blood Lust:  230 damage per hit",
-      "category": "Ability"
+      "description": "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 87 damage per hit<br> 2 Blood Lust: 117 damage per hit<br> 3 Blood Lust: 147 damage per hit<br> 4 Blood Lust: 175 damage per hit<br> 5 Blood Lust: 204 damage per hit",
+      "category": "Ability",
+      "descriptions": [
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 87 damage per hit<br> 2 Blood Lust: 117 damage per hit<br> 3 Blood Lust: 147 damage per hit<br> 4 Blood Lust: 175 damage per hit<br> 5 Blood Lust: 204 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 90 damage per hit<br> 2 Blood Lust: 120 damage per hit<br> 3 Blood Lust: 151 damage per hit<br> 4 Blood Lust: 180 damage per hit<br> 5 Blood Lust: 210 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 93 damage per hit<br> 2 Blood Lust: 124 damage per hit<br> 3 Blood Lust: 156 damage per hit<br> 4 Blood Lust: 186 damage per hit<br> 5 Blood Lust: 217 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 96 damage per hit<br> 2 Blood Lust: 128 damage per hit<br> 3 Blood Lust: 161 damage per hit<br> 4 Blood Lust: 192 damage per hit<br> 5 Blood Lust: 224 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 99 damage per hit<br> 2 Blood Lust: 132 damage per hit<br> 3 Blood Lust: 166 damage per hit<br> 4 Blood Lust: 198 damage per hit<br> 5 Blood Lust: 231 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 102 damage per hit<br> 2 Blood Lust: 136 damage per hit<br> 3 Blood Lust: 171 damage per hit<br> 4 Blood Lust: 204 damage per hit<br> 5 Blood Lust: 238 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 105 damage per hit<br> 2 Blood Lust: 140 damage per hit<br> 3 Blood Lust: 176 damage per hit<br> 4 Blood Lust: 210 damage per hit<br> 5 Blood Lust: 245 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 107 damage per hit<br> 2 Blood Lust: 144 damage per hit<br> 3 Blood Lust: 180 damage per hit<br> 4 Blood Lust: 215 damage per hit<br> 5 Blood Lust: 251 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 110 damage per hit<br> 2 Blood Lust: 148 damage per hit<br> 3 Blood Lust: 185 damage per hit<br> 4 Blood Lust: 221 damage per hit<br> 5 Blood Lust: 258 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 113 damage per hit<br> 2 Blood Lust: 152 damage per hit<br> 3 Blood Lust: 190 damage per hit<br> 4 Blood Lust: 227 damage per hit<br> 5 Blood Lust: 265 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 116 damage per hit<br> 2 Blood Lust: 156 damage per hit<br> 3 Blood Lust: 195 damage per hit<br> 4 Blood Lust: 233 damage per hit<br> 5 Blood Lust: 272 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 119 damage per hit<br> 2 Blood Lust: 160 damage per hit<br> 3 Blood Lust: 200 damage per hit<br> 4 Blood Lust: 239 damage per hit<br> 5 Blood Lust: 279 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 122 damage per hit<br> 2 Blood Lust: 164 damage per hit<br> 3 Blood Lust: 205 damage per hit<br> 4 Blood Lust: 245 damage per hit<br> 5 Blood Lust: 286 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 125 damage per hit<br> 2 Blood Lust: 167 damage per hit<br> 3 Blood Lust: 210 damage per hit<br> 4 Blood Lust: 250 damage per hit<br> 5 Blood Lust: 292 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 128 damage per hit<br> 2 Blood Lust: 171 damage per hit<br> 3 Blood Lust: 215 damage per hit<br> 4 Blood Lust: 256 damage per hit<br> 5 Blood Lust: 299 damage per hit",
+        "You quickly stab your target twice, dealing damage based on your Blood Lust.<br> 1 Blood Lust: 131 damage per hit<br> 2 Blood Lust: 175 damage per hit<br> 3 Blood Lust: 220 damage per hit<br> 4 Blood Lust: 262 damage per hit<br> 5 Blood Lust: 306 damage per hit"
+      ],
+      "path": "c"
     },
     {
       "id": 9412,
@@ -1134,8 +1572,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 100 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.<BR><BR>You may apply Kisses while Shadow Prowling without dismissing the effect",
-      "category": "Ability"
+      "description": "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 100 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 100 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 103 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 106 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 110 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 113 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 116 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 120 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 123 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 126 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 130 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 133 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 136 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 140 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 143 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 146 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time.",
+        "You cover your blades with a toxic concoction. For the next 30 minutes, anytime you damage an enemy there is a 25% chance that your target will take an extra 150 Corporeal damage. The concoction seeps into your enemy, causing them to lose 20 Action Points. Seeing your enemy suffer causes you to gain as many Action Points as they have lost.<br>You may only have one Kiss active at a time."
+      ],
+      "path": "c"
     },
     {
       "id": 9408,
@@ -1149,11 +1606,30 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Builds 1 Blood Lust",
-      "description": "A cruel attack to your target, which deals 177 damage. If you are behind your target, you ignore your target's armor.",
-      "category": "Ability"
+      "description": "A cruel attack to your target, which deals 125 damage. If you are behind your target, you ignore your target's armor.",
+      "category": "Ability",
+      "descriptions": [
+        "A cruel attack to your target, which deals 125 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 129 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 133 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 137 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 141 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 145 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 150 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 154 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 158 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 162 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 166 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 170 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 175 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 179 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 183 damage. If you are behind your target, you ignore your target's armor.",
+        "A cruel attack to your target, which deals 187 damage. If you are behind your target, you ignore your target's armor."
+      ],
+      "path": "c"
     },
-	{
-	  "id": 15102,
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1164,11 +1640,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1180,10 +1656,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1195,10 +1671,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1210,10 +1686,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1224,11 +1700,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1240,10 +1716,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1255,10 +1731,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1269,11 +1745,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1285,10 +1761,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1299,11 +1775,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1315,10 +1791,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1330,10 +1806,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1345,10 +1821,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1360,10 +1836,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1374,11 +1850,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1390,10 +1866,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1404,11 +1880,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1420,10 +1896,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1435,10 +1911,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1450,10 +1926,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1465,10 +1941,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1479,11 +1955,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1495,10 +1971,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1510,10 +1986,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1525,10 +2001,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1540,10 +2016,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1554,9 +2030,9 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
     {
       "id": 14426,
       "image": "new/23401",
@@ -1593,14 +2069,33 @@
       "name": "Elixir of Blades",
       "type": "Damaging",
       "spec": "Path of Suffering",
-      "minrank": "1",
+      "minrank": "21",
       "cost": "25 Action Points",
       "range": "Self",
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A powerful witch's brew which hastens your reactions for the next 7 seconds.  Any time an enemy strikes you, you will deal 100 damage back to them.<br>You may only use a single Elixir at a time.",
-      "category": "Ability"
+      "description": "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 100 damage back to them.<br>You may only use a single Elixir at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 100 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 103 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 106 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 110 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 113 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 116 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 120 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 123 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 126 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 130 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 133 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 136 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 140 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 143 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 146 damage back to them.<br>You may only use a single Elixir at a time.",
+        "A powerful witch's brew which hastens your reactions for the next 7 seconds. Any time an enemy strikes you, you will deal 150 damage back to them.<br>You may only use a single Elixir at a time."
+      ],
+      "path": "b"
     }
   ]
 }

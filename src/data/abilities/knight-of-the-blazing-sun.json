@@ -31,37 +31,37 @@
     777,
     8046,
     8043,
-	8049,
-	14418,
-	14419,
-	14420,
-	15102,
-	15100,
-	15101,
-	15115,
-	15117,
-	15116,
-	15124,
-	15126,
-	15125,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    8049,
+    14418,
+    14419,
+    14420,
+    15102,
+    15100,
+    15101,
+    15115,
+    15117,
+    15116,
+    15124,
+    15126,
+    15125,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -192,7 +192,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You challenge all opponents in front of you, making monsters hate you more. While challenged, your opponents will deal only 70% damage to everyone other than you. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
+      "description": "You challenge all opponents in front of you, forcing monsters to attack you. While challenged, your opponents will deal only 70% damage to everyone other than you. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
       "category": "Ability"
     },
     {
@@ -207,7 +207,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Both you and your target are held tightly in place for 10 seconds, and neither one of you can move.<BR>This effect cannot be dispelled or broken.",
+      "description": "Both you and your target are held tightly in place for 10 seconds, and neither one of you can move.<br>This effect can not be dispelled or broken.",
       "category": "Morale"
     },
     {
@@ -222,7 +222,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A powerful melee attack that reduces armor by 1056 and deals 900 damage over 15 seconds",
+      "description": "A powerful melee attack that reduces armor by 1,056 and deals 900 damage over 15 seconds",
       "category": "Morale"
     },
     {
@@ -267,7 +267,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Any time you are attacked, there is a 25% chance that you will become protected by a magical barrier for up to 10 seconds, which will absorb up to 375 damage.<BR>This effect will not trigger more than once every 3 seconds.",
+      "description": "Any time you are attacked, there is a 25% chance that you will become protected by a magical barrier for up to 10 seconds, which will absorb up to 375 damage.<br>This effect will not trigger more than once every 3 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -282,7 +282,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -327,7 +327,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Only usable on other players",
-      "description": "You defend one of your groupmates and try to take attacks meant for them.  As long as you are within 30 feet of them, any damage that they suffer will be split evenly between the two of you, and 35% of all hate that they cause will be redirected to you.",
+      "description": "You defend one of your groupmates and try to take attacks meant for them. As long as you are within 30 feet of them, any damage that they suffer will be split evenly between the two of you, and 35% of all hate that they cause will be redirected to you.",
       "category": "Ability"
     },
     {
@@ -342,7 +342,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You become surrounded by a protective barrier for up to 30 seconds which will absorb up to 3600 damage.",
+      "description": "You become surrounded by a protective barrier for up to 30 seconds which will absorb up to 3,600 damage.",
       "category": "Morale"
     },
     {
@@ -357,8 +357,9 @@
       "incant": "12s cast",
       "cooldown": "No cooldown",
       "note": "Requires Shield",
-      "description": "You focus your defenses against enemy fire, increasing your chances to dodge and disrupt by 45% for 12 seconds. You will also defend all allies behind you, up to 50 feet away, increasing their chances to dodge and disrupt by 15% as long as they remain at your back.  Allies may have this effect stacked on them up to 3 times.<br>This effect will end if you break your concentration, or run out of action points.",
-      "category": "Ability"
+      "description": "You focus your defenses against enemy fire, increasing your chances to dodge and disrupt by 45% for 12 seconds. You will also defend all allies behind you, up to 50 feet away, increasing their chances to dodge and disrupt by 15% as long as they remain at your back. Allies may have this effect stacked on them up to 3 times.<br>This effect will end if you break your concentration, or run out of action points.",
+      "category": "Ability",
+      "clientId": 8014
     },
     {
       "id": 613,
@@ -417,7 +418,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1200 damage to all enemies within 30 feet and roots them, making them unable to move for 5 seconds.",
+      "description": "Deals 1,200 damage to all enemies within 30 feet and roots them, making them unable to move for 10 seconds.",
       "category": "Morale"
     },
     {
@@ -432,7 +433,7 @@
       "incant": "3.0s cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Repeatedly attack all enemies in a line in front of you, inflicting 300 damage every second  for 3 seconds, up to 65 feet away.",
+      "description": "Repeatedly attack all enemies in a line in front of you, inflicting 300 damage every second for 3 seconds, up to 65 feet away.",
       "category": "Morale"
     },
     {
@@ -462,7 +463,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Your cowardly enemies are forced to face your wrath.  Up to 4 enemies within 30 feet are rooted in place, making them unable to move for 10 seconds.  Rooted targets have a 50% chance to break free when they suffer damage.",
+      "description": "Your cowardly enemies are forced to face your wrath. Up to 4 enemies within 30 feet are rooted in place, making them unable to move for 5 seconds. Rooted targets have a 50% chance to break free when they suffer damage.",
       "category": "Ability"
     },
     {
@@ -522,7 +523,7 @@
       "incant": "Instant cast",
       "cooldown": "15s cooldown",
       "note": "",
-      "description": "You enrage your opponent, interrupting any currently building abilities and making monsters hate you more.While taunted your opponent will take 30% more damage from your attacks. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
+      "description": "You enrage your opponent, interrupting any currently building abilities and forcing monsters to attack you. While taunted your opponent will take 30% more damage from your attacks. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
       "category": "Ability"
     },
     {
@@ -537,7 +538,7 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A basic throwing attack that inflicts 103 damage. Has a chance to deal 702 damage to a severely wounded target if you are behind them.",
+      "description": "A basic throwing attack that inflicts 75 damage. Has a chance to deal 674 damage to a severely wounded target if you are behind them.",
       "category": "Ability"
     },
     {
@@ -627,8 +628,27 @@
       "incant": "3.0s cast",
       "cooldown": "8s cooldown",
       "note": "",
-      "description": "You slam into your target without remorse, dealing up to 558 damage over 3 seconds.  This effect will end if you break your concentration or run out of action points.",
-      "category": "Ability"
+      "description": "You slam into your target without remorse, dealing up to 450 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+      "category": "Ability",
+      "descriptions": [
+        "You slam into your target without remorse, dealing up to 450 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 462 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 480 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 492 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 510 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 522 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 540 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 552 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 570 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 582 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 600 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 612 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 630 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 642 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 660 damage over 3 seconds. This effect will end if you break your concentration or run out of action points.",
+        "You slam into your target without remorse, dealing up to 672 damage over 3 seconds. This effect will end if you break your concentration or run out of action points."
+      ],
+      "path": "a"
     },
     {
       "id": 8053,
@@ -657,8 +677,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet.  All of the victims will suffer 215 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
-      "category": "Ability"
+      "description": "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 165 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+      "category": "Ability",
+      "descriptions": [
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 165 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 170 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 175 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 180 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 190 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 195 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 200 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 205 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 210 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 215 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 220 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 225 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 235 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 240 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 245 damage over 10 seconds and have their chance to defend attacks reduced by 10%.",
+        "Myrmidia's power bursts forth from you, slamming into all enemies within 30 feet. All of the victims will suffer 250 damage over 10 seconds and have their chance to defend attacks reduced by 10%."
+      ],
+      "path": "a"
     },
     {
       "id": 8074,
@@ -673,7 +712,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "Deals 800 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 804 damage over 9 seconds.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "Deals 800 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 804 damage over 9 seconds.",
+        "Deals 824 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 828 damage over 9 seconds.",
+        "Deals 852 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 855 damage over 9 seconds.",
+        "Deals 880 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 882 damage over 9 seconds.",
+        "Deals 904 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 906 damage over 9 seconds.",
+        "Deals 932 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 936 damage over 9 seconds.",
+        "Deals 960 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 963 damage over 9 seconds.",
+        "Deals 984 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 987 damage over 9 seconds.",
+        "Deals 1,012 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 1,017 damage over 9 seconds.",
+        "Deals 1,040 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 1,044 damage over 9 seconds.",
+        "Deals 1,064 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 1,068 damage over 9 seconds.",
+        "Deals 1,092 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 1,095 damage over 9 seconds.",
+        "Deals 1,120 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 1,125 damage over 9 seconds.",
+        "Deals 1,144 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 1,149 damage over 9 seconds.",
+        "Deals 1,172 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 1,176 damage over 9 seconds.",
+        "Deals 1,200 damage to all enemies in a line in front of you, up to 65 feet away, and an additional 1,206 damage over 9 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 8056,
@@ -702,7 +760,7 @@
       "incant": "Instant cast",
       "cooldown": "4.5s cooldown",
       "note": "",
-      "description": "You order your group to steady themselves, making it 25% less likely that your groupmates within 100 feet will become set back if they're hit while using an ability.  All enemies within 30 feet will be frightened, making it 25% more likely that they'll be set back when hit.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+      "description": "You order your group to steady themselves, making it 25% less likely that your groupmates within 100 feet will become set back if they're hit while using an ability. All enemies within 30 feet will be frightened, making it 25% more likely that they'll be set back when hit.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
       "category": "Ability"
     },
     {
@@ -732,8 +790,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "An overwhelming counterattack which deals 153 damage and knocks the victim down for 3 seconds.",
-      "category": "Ability"
+      "description": "An overwhelming counterattack which deals 100 damage and knocks the victim down for 3 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "An overwhelming counterattack which deals 100 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 103 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 106 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 110 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 113 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 116 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 120 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 123 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 126 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 130 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 133 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 136 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 140 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 143 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 146 damage and knocks the victim down for 3 seconds.",
+        "An overwhelming counterattack which deals 150 damage and knocks the victim down for 3 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 8058,
@@ -793,7 +870,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Shield Of The Sun will now deal 150 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "Shield Of The Sun will now deal 150 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 155 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 160 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 165 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 170 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 175 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 180 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 185 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 190 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 195 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 200 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 205 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 210 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 215 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 220 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second.",
+        "Shield Of The Sun will now deal 225 damage back against enemies, and Vicious Slash's cooldown is reduced by 1 second."
+      ],
+      "path": "c"
     },
     {
       "id": 8036,
@@ -837,8 +933,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 77 damage to all enemies in front of you up to 40 feet away.  Everyone hit by this attack will be staggered, and unable to move for 9 seconds, preventing all actions unless they are damaged.",
-      "category": "Ability"
+      "description": "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 50 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+      "category": "Ability",
+      "descriptions": [
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 50 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 51 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 53 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 55 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 56 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 58 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 60 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 61 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 63 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 65 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 66 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 68 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 70 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 71 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 73 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged.",
+        "A blazing aura of light surrounds your blade as you bring it around in a broad sweep, dealing 75 damage to all enemies in front of you up to 40 feet away. Everyone hit by this attack will be staggered, and unable to move for 3 seconds, preventing all actions unless they are damaged."
+      ],
+      "path": "c"
     },
     {
       "id": 8043,
@@ -867,8 +982,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A powerful strike which knocks your enemy off-balance, dealing 153 damage and causing the victim to lose 40 Action Points.",
-      "category": "Ability"
+      "description": "A powerful strike which knocks your enemy off-balance, dealing 100 damage and causing the victim to lose 40 Action Points.",
+      "category": "Ability",
+      "descriptions": [
+        "A powerful strike which knocks your enemy off-balance, dealing 100 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 103 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 106 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 110 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 113 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 116 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 120 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 123 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 126 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 130 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 133 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 136 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 140 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 143 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 146 damage and causing the victim to lose 40 Action Points.",
+        "A powerful strike which knocks your enemy off-balance, dealing 150 damage and causing the victim to lose 40 Action Points."
+      ],
+      "path": "c"
     },
     {
       "id": 8076,
@@ -882,8 +1016,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 800 damage to all enemies within 30 feet.  Enemy players hit by this effect will lose all of their Morale.",
-      "category": "Morale"
+      "description": "Deals 800 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+      "category": "Morale",
+      "descriptions": [
+        "Deals 800 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 824 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 852 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 880 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 904 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 932 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 960 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 984 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 1,012 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 1,040 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 1,064 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 1,092 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 1,120 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 1,144 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 1,172 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale.",
+        "Deals 1,200 damage to all enemies within 30 feet. Enemy players hit by this effect will lose all of their Morale."
+      ],
+      "path": "c"
     },
     {
       "id": 8035,
@@ -897,8 +1050,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "Your Shining Blade slices into your opponent for 153 damage.  For the next 5 seconds, Shining Blade will cause an additional 100 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
-      "category": "Ability"
+      "description": "Your Shining Blade slices into your opponent for 100 damage. For the next 5 seconds, Shining Blade will cause an additional 100 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+      "category": "Ability",
+      "descriptions": [
+        "Your Shining Blade slices into your opponent for 100 damage. For the next 5 seconds, Shining Blade will cause an additional 100 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 103 damage. For the next 5 seconds, Shining Blade will cause an additional 103 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 106 damage. For the next 5 seconds, Shining Blade will cause an additional 106 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 110 damage. For the next 5 seconds, Shining Blade will cause an additional 110 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 113 damage. For the next 5 seconds, Shining Blade will cause an additional 113 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 116 damage. For the next 5 seconds, Shining Blade will cause an additional 116 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 120 damage. For the next 5 seconds, Shining Blade will cause an additional 120 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 123 damage. For the next 5 seconds, Shining Blade will cause an additional 123 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 126 damage. For the next 5 seconds, Shining Blade will cause an additional 126 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 130 damage. For the next 5 seconds, Shining Blade will cause an additional 130 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 133 damage. For the next 5 seconds, Shining Blade will cause an additional 133 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 136 damage. For the next 5 seconds, Shining Blade will cause an additional 136 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 140 damage. For the next 5 seconds, Shining Blade will cause an additional 140 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 143 damage. For the next 5 seconds, Shining Blade will cause an additional 143 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 146 damage. For the next 5 seconds, Shining Blade will cause an additional 146 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you.",
+        "Your Shining Blade slices into your opponent for 150 damage. For the next 5 seconds, Shining Blade will cause an additional 150 Elemental damage on the next damaging attack made by everyone in your group within 100 feet of you."
+      ],
+      "path": "a"
     },
     {
       "id": 8004,
@@ -912,8 +1084,27 @@
       "incant": "Instant cast",
       "cooldown": "4.5s cooldown",
       "note": "",
-      "description": "You order your group to strike fiercely, increasing Strength by 75 for all groupmates within 100 feet.  All enemies within 30 feet will be frightened, reducing their Strength by 75.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
-      "category": "Ability"
+      "description": "You order your group to strike fiercely, increasing Strength by 75 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 75.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+      "category": "Ability",
+      "descriptions": [
+        "You order your group to strike fiercely, increasing Strength by 75 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 75.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 78 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 78.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 81 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 81.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 84 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 84.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 87 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 87.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 90 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 90.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 93 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 93.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 96 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 96.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 99 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 99.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 102 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 102.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 105 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 105.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 108 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 108.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 111 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 111.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 114 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 114.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 117 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 117.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to strike fiercely, increasing Strength by 120 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Strength by 120.<br>The effect will linger for 12 seconds after you stop using this Battle Command."
+      ],
+      "path": "a"
     },
     {
       "id": 8005,
@@ -927,8 +1118,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A careful strike that deals 153 damage, and ignores 25% of the victim's armor.",
-      "category": "Ability"
+      "description": "A careful strike that deals 100 damage, and ignores 25% of the victim's armor.",
+      "category": "Ability",
+      "descriptions": [
+        "A careful strike that deals 100 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 103 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 106 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 110 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 113 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 116 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 120 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 123 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 126 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 130 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 133 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 136 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 140 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 143 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 146 damage, and ignores 25% of the victim's armor.",
+        "A careful strike that deals 150 damage, and ignores 25% of the victim's armor."
+      ],
+      "path": "a"
     },
     {
       "id": 8012,
@@ -942,8 +1152,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "A cruel slash at your victim's legs which deals 128 damage and snares them, reducing their run speed by 40% for 10 seconds.",
-      "category": "Ability"
+      "description": "A cruel slash at your victim's legs which deals 75 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A cruel slash at your victim's legs which deals 75 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 77 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 80 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 82 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 85 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 87 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 90 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 92 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 95 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 97 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 100 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 102 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 105 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 107 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 110 damage and snares them, reducing their run speed by 40% for 10 seconds.",
+        "A cruel slash at your victim's legs which deals 112 damage and snares them, reducing their run speed by 40% for 10 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 8026,
@@ -957,8 +1186,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Great Weapon",
-      "description": "You sweep your blade out in a wide arc, dealing 80 damage and reducing their Wounds by 75 to all enemies in front of you up to 25 feet away.",
-      "category": "Ability"
+      "description": "You sweep your blade out in a wide arc, dealing 50 damage and reducing their Wounds by 75 to all enemies in front of you up to 25 feet away.",
+      "category": "Ability",
+      "descriptions": [
+        "You sweep your blade out in a wide arc, dealing 50 damage and reducing their Wounds by 75 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 51 damage and reducing their Wounds by 78 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 53 damage and reducing their Wounds by 81 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 55 damage and reducing their Wounds by 84 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 56 damage and reducing their Wounds by 87 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 58 damage and reducing their Wounds by 90 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 60 damage and reducing their Wounds by 93 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 61 damage and reducing their Wounds by 96 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 63 damage and reducing their Wounds by 99 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 65 damage and reducing their Wounds by 102 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 66 damage and reducing their Wounds by 105 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 68 damage and reducing their Wounds by 108 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 70 damage and reducing their Wounds by 111 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 71 damage and reducing their Wounds by 114 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 73 damage and reducing their Wounds by 117 to all enemies in front of you up to 25 feet away.",
+        "You sweep your blade out in a wide arc, dealing 75 damage and reducing their Wounds by 120 to all enemies in front of you up to 25 feet away."
+      ],
+      "path": "a"
     },
     {
       "id": 8022,
@@ -973,7 +1221,26 @@
       "cooldown": "4.5s cooldown",
       "note": "",
       "description": "You become filled with the endless power of Myrmidia, dealing 99 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You become filled with the endless power of Myrmidia, dealing 99 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 102 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 106 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 109 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 113 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 115 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 119 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 122 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 126 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 129 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 133 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 135 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 139 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 142 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 146 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You become filled with the endless power of Myrmidia, dealing 148 damage every 3 seconds to all enemies within 30 feet.<br>The effect will linger for 12 seconds after you stop using this Battle Command."
+      ],
+      "path": "a"
     },
     {
       "id": 8002,
@@ -987,8 +1254,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A smashing attack which deals 128 damage.  This attack causes monsters to hate you twice as much as normal.",
-      "category": "Ability"
+      "description": "A smashing attack which deals 75 damage. This attack causes monsters to hate you twice as much as normal.",
+      "category": "Ability",
+      "descriptions": [
+        "A smashing attack which deals 75 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 77 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 80 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 82 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 85 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 87 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 90 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 92 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 95 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 97 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 100 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 102 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 105 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 107 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 110 damage. This attack causes monsters to hate you twice as much as normal.",
+        "A smashing attack which deals 112 damage. This attack causes monsters to hate you twice as much as normal."
+      ],
+      "path": "b"
     },
     {
       "id": 8006,
@@ -1002,8 +1288,27 @@
       "incant": "Instant cast",
       "cooldown": "4.5s cooldown",
       "note": "",
-      "description": "You order your group to hold their positions, increasing Toughness by 75 for all groupmates within 100 feet.  All enemies within 30 feet will be frightened, reducing their Toughness by 75.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
-      "category": "Ability"
+      "description": "You order your group to hold their positions, increasing Toughness by 75 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 75.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+      "category": "Ability",
+      "descriptions": [
+        "You order your group to hold their positions, increasing Toughness by 75 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 75.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 78 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 78.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 81 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 81.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 84 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 84.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 87 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 87.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 90 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 90.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 93 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 93.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 96 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 96.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 99 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 99.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 102 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 102.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 105 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 105.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 108 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 108.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 111 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 111.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 114 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 114.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 117 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 117.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to hold their positions, increasing Toughness by 120 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their Toughness by 120.<br>The effect will linger for 12 seconds after you stop using this Battle Command."
+      ],
+      "path": "b"
     },
     {
       "id": 8011,
@@ -1017,8 +1322,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Shield",
-      "description": "A powerful forward slam with your shield which deals 178 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
-      "category": "Ability"
+      "description": "A powerful forward slam with your shield which deals 125 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A powerful forward slam with your shield which deals 125 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 129 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 133 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 137 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 141 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 145 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 150 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 154 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 158 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 162 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 166 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 170 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 175 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 179 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 183 damage to your enemy, and increases your chance to block by 10% for 10 seconds.",
+        "A powerful forward slam with your shield which deals 187 damage to your enemy, and increases your chance to block by 10% for 10 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 8017,
@@ -1032,8 +1356,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "The power of the sun blasts your enemy away, dealing 153 damage and knocking them away from you.",
-      "category": "Ability"
+      "description": "The power of the sun blasts your enemy away, dealing 100 damage and knocking them away from you.",
+      "category": "Ability",
+      "descriptions": [
+        "The power of the sun blasts your enemy away, dealing 100 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 103 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 106 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 110 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 113 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 116 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 120 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 123 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 126 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 130 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 133 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 136 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 140 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 143 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 146 damage and knocking them away from you.",
+        "The power of the sun blasts your enemy away, dealing 150 damage and knocking them away from you."
+      ],
+      "path": "b"
     },
     {
       "id": 8016,
@@ -1047,8 +1390,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "The blessings of Myrmidia fill you, increasing your Armor by 618 for 10 seconds.  Whenever you're attacked during this time, you will regain 10 Action Points.",
-      "category": "Ability"
+      "description": "The blessings of Myrmidia fill you, increasing your Armor by 618 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+      "category": "Ability",
+      "descriptions": [
+        "The blessings of Myrmidia fill you, increasing your Armor by 618 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 643 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 668 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 693 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 717 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 742 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 767 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 792 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 816 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 841 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 866 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 891 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 915 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 940 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 965 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points.",
+        "The blessings of Myrmidia fill you, increasing your Armor by 990 for 10 seconds. Whenever you're attacked during this time, you will regain 10 Action Points."
+      ],
+      "path": "b"
     },
     {
       "id": 8015,
@@ -1062,8 +1424,27 @@
       "incant": "Instant cast",
       "cooldown": "4.5s cooldown",
       "note": "",
-      "description": "You order your group to ready their defenses, causing 150 damageback against any attacker who strikes a groupmate within 100 feet with a melee attack.<br> Targets can only be damaged once every two seconds.",
-      "category": "Ability"
+      "description": "You order your group to ready their defenses, causing 150 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+      "category": "Ability",
+      "descriptions": [
+        "You order your group to ready their defenses, causing 150 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 155 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 160 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 165 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 170 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 175 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 180 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 185 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 190 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 195 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 200 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 205 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 210 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 215 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 220 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to ready their defenses, causing 225 damage back against any attacker who strikes a groupmate within 100 feet with a melee attack. Targets can only be damaged once every two seconds.<br>The effect will linger for 12 seconds after you stop using this Battle Command."
+      ],
+      "path": "b"
     },
     {
       "id": 8009,
@@ -1077,8 +1458,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "You slice deeply into your enemy, dealing 102 damage to the enemy and interrupting any abilities that they are building up.  The victim will also suffer an additional 225 damage over 5 seconds.",
-      "category": "Ability"
+      "description": "You slice deeply into your enemy, dealing 75 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 135 damage over 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You slice deeply into your enemy, dealing 75 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 135 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 77 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 135 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 80 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 140 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 82 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 145 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 85 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 150 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 87 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 155 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 90 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 160 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 92 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 165 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 95 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 170 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 97 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 175 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 100 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 175 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 102 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 180 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 105 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 185 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 107 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 190 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 110 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 195 damage over 5 seconds.",
+        "You slice deeply into your enemy, dealing 112 damage to the enemy and interrupting any abilities that they are building up. The victim will also suffer an additional 200 damage over 5 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 8020,
@@ -1092,8 +1492,27 @@
       "incant": "Instant cast",
       "cooldown": "4.5s cooldown",
       "note": "",
-      "description": "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 18 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
-      "category": "Ability"
+      "description": "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 90 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+      "category": "Ability",
+      "descriptions": [
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 90 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 90 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 96 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 96 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 102 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 102 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 108 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 108 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 114 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 114 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 120 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 120 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 126 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 126 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 132 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to prepare for combat, causing all of your groupmates within 100 feet to regain 24 Action Points and 132 health over 3 seconds any time they defend themselves against an attack.<br>The effect will linger for 12 seconds after you stop using this Battle Command."
+      ],
+      "path": "c"
     },
     {
       "id": 8025,
@@ -1108,7 +1527,26 @@
       "cooldown": "30s cooldown",
       "note": "",
       "description": "The heat of the very sun itself surrounds you for 10 seconds, dealing 100 Elemental damage back to anyone that attacks you.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 100 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 103 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 106 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 110 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 113 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 116 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 120 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 123 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 126 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 130 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 133 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 136 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 140 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 143 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 146 Elemental damage back to anyone that attacks you.",
+        "The heat of the very sun itself surrounds you for 10 seconds, dealing 150 Elemental damage back to anyone that attacks you."
+      ],
+      "path": "c"
     },
     {
       "id": 8023,
@@ -1118,12 +1556,31 @@
       "spec": "Path of Glory",
       "minrank": "25",
       "cost": "25 Action Points",
-      "range": "65ft range",
+      "range": "5ft range",
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "You crush your enemy's will, removing 1 Enchantment from them.  If an Enchantment is successfully removed, then the victim will also suffer 178 damage.",
-      "category": "Ability"
+      "description": "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 125 damage.",
+      "category": "Ability",
+      "descriptions": [
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 125 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 129 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 133 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 137 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 141 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 145 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 150 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 154 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 158 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 162 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 166 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 170 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 175 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 179 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 183 damage.",
+        "You crush your enemy's will, removing 1 Enchantment from them. If an Enchantment is successfully removed, then the victim will also suffer 187 damage."
+      ],
+      "path": "c"
     },
     {
       "id": 8008,
@@ -1137,8 +1594,27 @@
       "incant": "Instant cast",
       "cooldown": "4.5s cooldown",
       "note": "",
-      "description": "You order your group to steady their thoughts, increasing all resistances by 236 for all groupmates within 100 feet.  All enemies within 30 feet will be frightened, reducing their resistances by 118.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
-      "category": "Ability"
+      "description": "You order your group to steady their thoughts, increasing all resistances by 236 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 118.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+      "category": "Ability",
+      "descriptions": [
+        "You order your group to steady their thoughts, increasing all resistances by 236 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 118.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 245 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 122.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 255 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 127.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 264 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 132.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 274 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 136.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 283 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 141.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 292 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 146.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 302 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 151.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 311 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 155.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 321 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 160.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 330 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 165.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 340 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 169.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 349 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 174.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 359 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 179.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 368 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 184.<br>The effect will linger for 12 seconds after you stop using this Battle Command.",
+        "You order your group to steady their thoughts, increasing all resistances by 378 for all groupmates within 100 feet. All enemies within 30 feet will be frightened, reducing their resistances by 188.<br>The effect will linger for 12 seconds after you stop using this Battle Command."
+      ],
+      "path": "c"
     },
     {
       "id": 8007,
@@ -1152,11 +1628,30 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "The force of the sun fills your blade, dealing 102 damage to the enemy and the victim will also suffer 186 over the next 9 seconds. This effect is stackable up to three times.",
-      "category": "Ability"
-    },    
-	{
-	  "id": 14419,
+      "description": "The force of the sun fills your blade, dealing 75 damage to the enemy and the victim will also suffer 132 over the next 9 seconds. This effect is stackable up to three times.",
+      "category": "Ability",
+      "descriptions": [
+        "The force of the sun fills your blade, dealing 75 damage to the enemy and the victim will also suffer 132 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 77 damage to the enemy and the victim will also suffer 135 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 80 damage to the enemy and the victim will also suffer 138 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 82 damage to the enemy and the victim will also suffer 144 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 85 damage to the enemy and the victim will also suffer 147 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 87 damage to the enemy and the victim will also suffer 153 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 90 damage to the enemy and the victim will also suffer 156 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 92 damage to the enemy and the victim will also suffer 162 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 95 damage to the enemy and the victim will also suffer 165 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 97 damage to the enemy and the victim will also suffer 171 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 100 damage to the enemy and the victim will also suffer 174 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 102 damage to the enemy and the victim will also suffer 177 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 105 damage to the enemy and the victim will also suffer 183 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 107 damage to the enemy and the victim will also suffer 186 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 110 damage to the enemy and the victim will also suffer 192 over the next 9 seconds. This effect is stackable up to three times.",
+        "The force of the sun fills your blade, dealing 112 damage to the enemy and the victim will also suffer 198 over the next 9 seconds. This effect is stackable up to three times."
+      ],
+      "path": "c"
+    },
+    {
+      "id": 14419,
       "image": "new/23413",
       "name": "Modify War Engine",
       "type": "Buff",
@@ -1167,11 +1662,11 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "You shield the Ram absorbing 1500 damage over the next 30 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14420,
+      "description": "You shield the Ram absorbing 1,500 damage over the next 30 seconds.",
+      "category": "Ability"
+    },
+    {
+      "id": 14420,
       "image": "new/23402",
       "name": "Bulwark",
       "type": "Healing",
@@ -1183,10 +1678,10 @@
       "cooldown": "5m cooldown",
       "note": "Only usable on Doors",
       "description": "Repairs a friendly keep door for 5% of it's total health over 15 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14418,
+      "category": "Ability"
+    },
+    {
+      "id": 14418,
       "image": "new/23405",
       "name": "Deflect Oil",
       "type": "Buff",
@@ -1198,10 +1693,10 @@
       "cooldown": "30s cooldown",
       "note": "",
       "description": "10% reduction in damage taken by Oil siege engines. You will also protect two other group mates within 30 feet. Only one effect of this type may be on a player at a time.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 15102,
+      "category": "Ability"
+    },
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1212,11 +1707,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1228,10 +1723,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1243,10 +1738,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1258,10 +1753,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1272,11 +1767,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1288,10 +1783,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1303,10 +1798,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1317,11 +1812,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1333,10 +1828,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1347,11 +1842,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1363,10 +1858,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1378,10 +1873,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1393,10 +1888,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1408,10 +1903,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1422,11 +1917,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1438,10 +1933,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1452,11 +1947,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1468,10 +1963,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1483,10 +1978,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1498,10 +1993,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1513,10 +2008,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1527,11 +2022,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1543,10 +2038,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1558,10 +2053,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1573,10 +2068,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1588,10 +2083,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1602,11 +2097,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 8049,
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 8049,
       "image": "new/22698",
       "name": "Destroy Confidence",
       "type": "Buff",
@@ -1618,10 +2113,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Shatter Confidence will now remove up to 3 Enchantments from the victim, dealing damage for each one that was removed.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 8054,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 8054,
       "image": "new/22701",
       "name": "Encouraged Aim",
       "type": "Buff",
@@ -1633,10 +2128,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Press The Attack! will now make it 10% more likely that enemies in the area will be critically hit.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 8061,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 8061,
       "image": "new/22715",
       "name": "Mighty Soul",
       "type": "Defensive",
@@ -1648,7 +2143,7 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "All of your attacks within the Path of Glory will now deal Elemental damage instead of physical damage.",
-      "category": "CareerTactic"	  
-	}
+      "category": "CareerTactic"
+    }
   ]
 }

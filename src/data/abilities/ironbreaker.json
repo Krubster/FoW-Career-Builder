@@ -35,36 +35,36 @@
     1394,
     1360,
     505,
-	14418,
-	14419,
-	14420,
-	15102,
-	15100,
-	15101,
-	15115,
-	15117,
-	15116,
-	15124,
-	15126,
-	15125,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    14418,
+    14419,
+    14420,
+    15102,
+    15100,
+    15101,
+    15115,
+    15117,
+    15116,
+    15124,
+    15126,
+    15125,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -162,7 +162,7 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A basic throwing attack that inflicts 104 damage. Has a chance to deal 703 damage to a severely wounded target if you are behind them.",
+      "description": "A basic throwing attack that inflicts 75 damage. Has a chance to deal 674 damage to a severely wounded target if you are behind them.",
       "category": "Ability"
     },
     {
@@ -177,7 +177,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You challenge all opponents in front of you, making monsters hate you more.While challenged, your opponents will deal only 70% damage to everyone other than you. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
+      "description": "You challenge all opponents in front of you, forcing monsters to attack you. While challenged, your opponents will deal only 70% damage to everyone other than you. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
       "category": "Ability"
     },
     {
@@ -192,7 +192,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Both you and your target are held tightly in place for 10 seconds, and neither one of you can move.<BR>This effect cannot be dispelled or broken.",
+      "description": "Both you and your target are held tightly in place for 10 seconds, and neither one of you can move.<br>This effect can not be dispelled or broken.",
       "category": "Morale"
     },
     {
@@ -207,7 +207,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A powerful melee attack that reduces your target's armor by 1056 and deals 900 damage over 15 seconds.",
+      "description": "A powerful melee attack that reduces armor by 1,056 and deals 900 damage over 15 seconds",
       "category": "Morale"
     },
     {
@@ -252,7 +252,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -282,7 +282,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You shatter the ground for 30 feet around you, rooting up to four enemies in place for 10 seconds. There is a 50% chance of the root breaking with every hit.",
+      "description": "You shatter the ground for 30 feet around you, rooting up to four enemies in place for 5 seconds. There is a 50% chance of the root breaking with every hit.",
       "category": "Ability"
     },
     {
@@ -297,7 +297,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You become protected by a barrier which will absorb up to 7200 damage for 20 seconds.",
+      "description": "You become protected by a barrier which will absorb up to 7,200 damage for 20 seconds.",
       "category": "Morale"
     },
     {
@@ -327,7 +327,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Only usable on other players",
-      "description": "You defend one of your groupmates and try to take attacks meant for them.  As long as you are within 30 feet of them, any damage that they suffer will be split evenly between the two of you, and 35% of all hate that they cause will be redirected to you.",
+      "description": "You defend one of your groupmates and try to take attacks meant for them. As long as you are within 30 feet of them, any damage that they suffer will be split evenly between the two of you, and 35% of all hate that they cause will be redirected to you.",
       "category": "Ability"
     },
     {
@@ -342,7 +342,7 @@
       "incant": "12s cast",
       "cooldown": "No cooldown",
       "note": "Requires Shield",
-      "description": "You focus your defenses against enemy fire, increasing your chances to dodge and disrupt by 45% for 12 seconds. You will also defend all allies behind you, up to 50 feet away, increasing their chances to dodge and disrupt by 15% as long as they remain at your back. Allies may have this effect stacked on them up to 3 times.<BR>This effect will end if you break your concentration, or run out of action points.",
+      "description": "You focus your defenses against enemy fire, increasing your chances to dodge and disrupt by 45% for 12 seconds. You will also defend all allies behind you, up to 50 feet away, increasing their chances to dodge and disrupt by 15% as long as they remain at your back. Allies may have this effect stacked on them up to 3 times.<br>This effect will end if you break your concentration, or run out of action points.",
       "category": "Ability"
     },
     {
@@ -402,7 +402,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "All of your damaging attacks will cause additional hate based on Grudge.<BR> At 25 Grudges: Adds an additional 15 threat.<BR> At 50 Grudges: Adds an additional 20 threat.<BR> At 75 Grudges: Adds an additional 25 threat.<BR> At 100 Grudges:  Adds an additional 30 threat.<BR>",
+      "description": "All of your damaging attacks will cause additional hate based on Grudge.<br> At 25 Grudges: Adds an additional 15 threat.<br> At 50 Grudges: Adds an additional 20 threat.<br> At 75 Grudges: Adds an additional 25 threat.<br> At 100 Grudges: Adds an additional 30 threat.<br>",
       "category": "CareerTactic"
     },
     {
@@ -432,7 +432,7 @@
       "incant": "Instant cast",
       "cooldown": "1.5s cooldown",
       "note": "",
-      "description": "You select a single ally to be your sworn Oath Friend. Each time they are attacked, you will gain Grudges based on your current Grudge level, and some of your abilities will affect them as well.<BR>You are at 0-29 Grudge: You will gain 10 Grudges.<BR>You are at 30-59 Grudge: You will gain 5 Grudges.<BR>You are at 60-100 Grudge: You will gain 3 Grudge.",
+      "description": "You select a single ally to be your sworn Oath Friend. Each time they are attacked, you will gain Grudges based on your current Grudge level, and some of your abilities will affect them as well.<br>You are at 0-29 Grudge: You will gain 10 Grudges.<br>You are at 30-59 Grudge: You will gain 5 Grudges.<br>You are at 60-100 Grudge: You will gain 3 Grudge.",
       "category": "Ability"
     },
     {
@@ -447,7 +447,7 @@
       "incant": "3.0s cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You repeatedly attack all enemies in a line in front of you, inflicting 300 damage every second for 3 seconds, up to 65 feet away, for as long as you maintain your concentration.",
+      "description": "Repeatedly attack all enemies in a line in front of you, inflicting 300 damage every second for 3 seconds, up to 65 feet away.",
       "category": "Morale"
     },
     {
@@ -492,7 +492,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 600 damage to your target and roots them in place for 7 seconds.",
+      "description": "Deals 600 damage to your target and roots them in place for 10 seconds.",
       "category": "Morale"
     },
     {
@@ -552,7 +552,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Target must have a Blessing",
-      "description": "You sever one Blessing from your enemy and deal 119 damage.",
+      "description": "You sever one Blessing from your enemy and do 75 damage.",
       "category": "Ability"
     },
     {
@@ -642,7 +642,7 @@
       "incant": "Instant cast",
       "cooldown": "15s cooldown",
       "note": "",
-      "description": "You enrage your opponent, interrupting any currently building abilities and making monsters hate you more. While taunted your opponent will take 30% more damage from your attacks. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
+      "description": "You enrage your opponent, interrupting any currently building abilities and forcing monsters to attack you. While taunted your opponent will take 30% more damage from your attacks. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
       "category": "Ability"
     },
     {
@@ -672,8 +672,27 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Whenever your Oath Friend is attacked, there is a 25% chance that you toss the assailant a glare so fierce they take 150 damage.",
-      "category": "CareerTactic"
+      "description": "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 150 damage.",
+      "category": "CareerTactic",
+      "descriptions": [
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 150 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 155 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 160 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 165 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 170 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 175 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 180 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 185 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 190 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 195 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 200 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 205 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 210 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 215 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 220 damage.",
+        "Whenever your Oath Friend is attacked there is a 25% chance that you toss the assailant a glare so fierce they take 225 damage."
+      ],
+      "path": "a"
     },
     {
       "id": 1383,
@@ -688,7 +707,26 @@
       "cooldown": "No cooldown",
       "note": "Costs 15 Grudge",
       "description": "The memory of your ancestors bolsters your resolve, increasing Strength by 75 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 75 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 78 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 81 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 84 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 87 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 90 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 93 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 96 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 99 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 102 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 105 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 108 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 111 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 114 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 117 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "The memory of your ancestors bolsters your resolve, increasing Strength by 120 and chance to critically hit by 10% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you."
+      ],
+      "path": "a"
     },
     {
       "id": 1407,
@@ -717,8 +755,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Improves with Grudge<br>Requires Great Weapon",
-      "description": "You smash into your enemy, knocking them down for 4 seconds.<br> At 25 Grudges: Deals 170 damage over 5 seconds.<br> At 50 Grudges: Deals 295 damage over 5 seconds.<br> At 75 Grudges: Deals 420 damage over 5 seconds.<br> At 100 Grudges: Deals 545 damage over 5 seconds.",
-      "category": "Ability"
+      "description": "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 125 damage over 5 seconds.<br> At 50 Grudges: Deals 250 damage over 5 seconds.<br> At 75 Grudges: Deals 375 damage over 5 seconds.<br> At 100 Grudges: Deals 500 damage over 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 125 damage over 5 seconds.<br> At 50 Grudges: Deals 250 damage over 5 seconds.<br> At 75 Grudges: Deals 375 damage over 5 seconds.<br> At 100 Grudges: Deals 500 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 125 damage over 5 seconds.<br> At 50 Grudges: Deals 255 damage over 5 seconds.<br> At 75 Grudges: Deals 385 damage over 5 seconds.<br> At 100 Grudges: Deals 515 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 130 damage over 5 seconds.<br> At 50 Grudges: Deals 265 damage over 5 seconds.<br> At 75 Grudges: Deals 395 damage over 5 seconds.<br> At 100 Grudges: Deals 530 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 135 damage over 5 seconds.<br> At 50 Grudges: Deals 270 damage over 5 seconds.<br> At 75 Grudges: Deals 410 damage over 5 seconds.<br> At 100 Grudges: Deals 545 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 140 damage over 5 seconds.<br> At 50 Grudges: Deals 280 damage over 5 seconds.<br> At 75 Grudges: Deals 420 damage over 5 seconds.<br> At 100 Grudges: Deals 560 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 145 damage over 5 seconds.<br> At 50 Grudges: Deals 290 damage over 5 seconds.<br> At 75 Grudges: Deals 435 damage over 5 seconds.<br> At 100 Grudges: Deals 580 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 150 damage over 5 seconds.<br> At 50 Grudges: Deals 300 damage over 5 seconds.<br> At 75 Grudges: Deals 450 damage over 5 seconds.<br> At 100 Grudges: Deals 600 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 150 damage over 5 seconds.<br> At 50 Grudges: Deals 305 damage over 5 seconds.<br> At 75 Grudges: Deals 460 damage over 5 seconds.<br> At 100 Grudges: Deals 615 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 155 damage over 5 seconds.<br> At 50 Grudges: Deals 315 damage over 5 seconds.<br> At 75 Grudges: Deals 470 damage over 5 seconds.<br> At 100 Grudges: Deals 630 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 160 damage over 5 seconds.<br> At 50 Grudges: Deals 320 damage over 5 seconds.<br> At 75 Grudges: Deals 485 damage over 5 seconds.<br> At 100 Grudges: Deals 645 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 165 damage over 5 seconds.<br> At 50 Grudges: Deals 330 damage over 5 seconds.<br> At 75 Grudges: Deals 495 damage over 5 seconds.<br> At 100 Grudges: Deals 660 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 170 damage over 5 seconds.<br> At 50 Grudges: Deals 340 damage over 5 seconds.<br> At 75 Grudges: Deals 510 damage over 5 seconds.<br> At 100 Grudges: Deals 680 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 175 damage over 5 seconds.<br> At 50 Grudges: Deals 350 damage over 5 seconds.<br> At 75 Grudges: Deals 525 damage over 5 seconds.<br> At 100 Grudges: Deals 700 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 175 damage over 5 seconds.<br> At 50 Grudges: Deals 355 damage over 5 seconds.<br> At 75 Grudges: Deals 535 damage over 5 seconds.<br> At 100 Grudges: Deals 715 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 180 damage over 5 seconds.<br> At 50 Grudges: Deals 365 damage over 5 seconds.<br> At 75 Grudges: Deals 545 damage over 5 seconds.<br> At 100 Grudges: Deals 730 damage over 5 seconds.",
+        "You smash into your enemy, knocking them down for 3 seconds.<br><br> At 25 Grudges: Deals 185 damage over 5 seconds.<br> At 50 Grudges: Deals 370 damage over 5 seconds.<br> At 75 Grudges: Deals 560 damage over 5 seconds.<br> At 100 Grudges: Deals 745 damage over 5 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1408,
@@ -732,7 +789,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "When you are wielding a great weapon, your chance to parry is increased by 5% and all damage you deal is increased by 10%.",
+      "description": "When you are wielding a Greatweapon, your chance to parry is increased by 5% and all damage you deal is increased by 10%.",
       "category": "CareerTactic"
     },
     {
@@ -747,8 +804,27 @@
       "incant": "3.0s cast",
       "cooldown": "8s cooldown",
       "note": "Improves with Grudge<br>Requires Great Weapon",
-      "description": "You constantly pummel your target with brutal attacks, dealing up to 520 damage over 3 seconds. Your attacks will end if you lose your concentration.<BR><BR> At 25 Grudge: Chance to Critically hit is increased by 5%.<BR> At 50 Grudge: Chance to Critically hit is increased by 10%.<BR> At 75 Grudge: Chance to Critically hit is increased by 15%.<BR> At 100 Grudge: Chance to Critically hit is increased by 20%.",
-      "category": "Ability"
+      "description": "You constantly pummel your target with brutal attacks, dealing up to 375 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+      "category": "Ability",
+      "descriptions": [
+        "You constantly pummel your target with brutal attacks, dealing up to 375 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 385 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 395 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 410 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 420 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 435 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 450 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 460 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 470 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 485 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 495 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 510 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 525 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 535 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 545 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%.",
+        "You constantly pummel your target with brutal attacks, dealing up to 560 damage over 3 seconds. Your attacks will end if you lose your concentration.<br><br> At 25 Grudge: Chance to Critically hit is increased by 5%.<br> At 50 Grudge: Chance to Critically hit is increased by 10%.<br> At 75 Grudge: Chance to Critically hit is increased by 15%.<br> At 100 Grudge: Chance to Critically hit is increased by 20%."
+      ],
+      "path": "a"
     },
     {
       "id": 1425,
@@ -762,8 +838,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1600 damage to all enemies in front of you, up to 65 feet away.",
-      "category": "Morale"
+      "description": "Deals 1,600 damage to all enemies in front of you, up to 65 feet away.",
+      "category": "Morale",
+      "descriptions": [
+        "Deals 1,600 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,648 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,704 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,760 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,808 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,864 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,920 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 1,968 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,024 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,080 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,128 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,184 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,240 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,288 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,344 damage to all enemies in front of you, up to 65 feet away.",
+        "Deals 2,400 damage to all enemies in front of you, up to 65 feet away."
+      ],
+      "path": "a"
     },
     {
       "id": 1403,
@@ -793,7 +888,26 @@
       "cooldown": "No cooldown",
       "note": "Costs 15 Grudge",
       "description": "Strengthens the ties between you and your Oath Friend, increasing Initiative by 50 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 50 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 52 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 54 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 56 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 58 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 60 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 62 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 64 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 66 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 68 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 70 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 72 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 74 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 76 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 78 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you.",
+        "Strengthens the ties between you and your Oath Friend, increasing Initiative by 80 and chance to parry by 25% for 10 seconds. Your Oath Friend is affected as well if they're within 50 feet of you."
+      ],
+      "path": "b"
     },
     {
       "id": 1404,
@@ -822,8 +936,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Costs 20 Grudge",
-      "description": "A decisive final strike that deals 194 damage to your enemy.  If the target dies immediately after being hit by this attack, then you will regain 285 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
-      "category": "Ability"
+      "description": "A decisive final strike that deals 150 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 285 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+      "category": "Ability",
+      "descriptions": [
+        "A decisive final strike that deals 150 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 285 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 155 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 294 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 160 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 303 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 165 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 313 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 170 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 322 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 175 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 331 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 180 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 342 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 185 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 351 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 190 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 360 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 195 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 370 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 200 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 379 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 205 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 388 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 210 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 399 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 215 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 408 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 220 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 417 health, and your Oath Friend will be affected as well if they're within 50 feet of you.",
+        "A decisive final strike that deals 225 damage to your enemy. If the target dies immediately after being hit by this attack, then you will regain 427 health, and your Oath Friend will be affected as well if they're within 50 feet of you."
+      ],
+      "path": "b"
     },
     {
       "id": 1405,
@@ -852,8 +985,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Improves with Grudge<br>Requires Shield",
-      "description": "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 100 damage back to the attacker each time you block.<br> With 25 Grudges: Deals 200 damage back to the attacker.<br> With 50 Grudges: Deals 300 damage back to the attacker.<br> With 75 Grudges: Deals 400 damage back to the attacker.<br> With 100 Grudges: Deals 500 damage back to the attacker.",
-      "category": "Ability"
+      "description": "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 100 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 200 damage back to the attacker.<br> With 50 Grudges: Deals 300 damage back to the attacker.<br> With 75 Grudges: Deals 400 damage back to the attacker.<br> With 100 Grudges: Deals 500 damage back to the attacker.",
+      "category": "Ability",
+      "descriptions": [
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 100 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 200 damage back to the attacker.<br> With 50 Grudges: Deals 300 damage back to the attacker.<br> With 75 Grudges: Deals 400 damage back to the attacker.<br> With 100 Grudges: Deals 500 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 103 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 206 damage back to the attacker.<br> With 50 Grudges: Deals 309 damage back to the attacker.<br> With 75 Grudges: Deals 412 damage back to the attacker.<br> With 100 Grudges: Deals 515 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 106 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 212 damage back to the attacker.<br> With 50 Grudges: Deals 318 damage back to the attacker.<br> With 75 Grudges: Deals 424 damage back to the attacker.<br> With 100 Grudges: Deals 530 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 110 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 220 damage back to the attacker.<br> With 50 Grudges: Deals 330 damage back to the attacker.<br> With 75 Grudges: Deals 440 damage back to the attacker.<br> With 100 Grudges: Deals 550 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 113 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 226 damage back to the attacker.<br> With 50 Grudges: Deals 339 damage back to the attacker.<br> With 75 Grudges: Deals 452 damage back to the attacker.<br> With 100 Grudges: Deals 565 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 116 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 232 damage back to the attacker.<br> With 50 Grudges: Deals 348 damage back to the attacker.<br> With 75 Grudges: Deals 464 damage back to the attacker.<br> With 100 Grudges: Deals 580 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 120 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 240 damage back to the attacker.<br> With 50 Grudges: Deals 360 damage back to the attacker.<br> With 75 Grudges: Deals 480 damage back to the attacker.<br> With 100 Grudges: Deals 600 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 123 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 246 damage back to the attacker.<br> With 50 Grudges: Deals 369 damage back to the attacker.<br> With 75 Grudges: Deals 492 damage back to the attacker.<br> With 100 Grudges: Deals 615 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 126 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 252 damage back to the attacker.<br> With 50 Grudges: Deals 378 damage back to the attacker.<br> With 75 Grudges: Deals 504 damage back to the attacker.<br> With 100 Grudges: Deals 630 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 130 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 260 damage back to the attacker.<br> With 50 Grudges: Deals 390 damage back to the attacker.<br> With 75 Grudges: Deals 520 damage back to the attacker.<br> With 100 Grudges: Deals 650 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 133 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 266 damage back to the attacker.<br> With 50 Grudges: Deals 399 damage back to the attacker.<br> With 75 Grudges: Deals 532 damage back to the attacker.<br> With 100 Grudges: Deals 665 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 136 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 272 damage back to the attacker.<br> With 50 Grudges: Deals 408 damage back to the attacker.<br> With 75 Grudges: Deals 544 damage back to the attacker.<br> With 100 Grudges: Deals 680 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 140 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 280 damage back to the attacker.<br> With 50 Grudges: Deals 420 damage back to the attacker.<br> With 75 Grudges: Deals 560 damage back to the attacker.<br> With 100 Grudges: Deals 700 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 143 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 286 damage back to the attacker.<br> With 50 Grudges: Deals 429 damage back to the attacker.<br> With 75 Grudges: Deals 572 damage back to the attacker.<br> With 100 Grudges: Deals 715 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 146 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 292 damage back to the attacker.<br> With 50 Grudges: Deals 438 damage back to the attacker.<br> With 75 Grudges: Deals 584 damage back to the attacker.<br> With 100 Grudges: Deals 730 damage back to the attacker.",
+        "You declare that this is where you're making your stand, and nothing will make you change your mind. You are almost guaranteed to block up to the next 4 attacks made against you within 10 seconds, and you will deal 150 damage back to the attacker each time you block.<br><br> With 25 Grudges: Deals 300 damage back to the attacker.<br> With 50 Grudges: Deals 450 damage back to the attacker.<br> With 75 Grudges: Deals 600 damage back to the attacker.<br> With 100 Grudges: Deals 750 damage back to the attacker."
+      ],
+      "path": "b"
     },
     {
       "id": 1424,
@@ -883,7 +1035,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 90 health.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 90 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 93 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 96 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 99 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 102 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 105 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 108 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 111 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 114 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 117 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 120 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 123 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 126 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 129 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 132 health.",
+        "When you disrupt an enemy's spell, your run speed will be increased by 30% for 5 seconds and you will recover 135 health."
+      ],
+      "path": "c"
     },
     {
       "id": 1386,
@@ -898,7 +1069,26 @@
       "cooldown": "10s cooldown",
       "note": "Costs 30 Grudge",
       "description": "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 625 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 625 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 645 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 665 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 687 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 707 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 727 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 750 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 770 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 790 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 812 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 832 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 852 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 875 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 895 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 915 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell.",
+        "You invoke a powerful rune that you've learned, and become surrounded by a protective barrier for 10 seconds which will absorb up to 937 magical damage. Your Oath Friend will be affected as well if they're within 50 feet of you. During this time, you will gain 15 Grudges each time you're hit by an enemy spell."
+      ],
+      "path": "c"
     },
     {
       "id": 1410,
@@ -912,7 +1102,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Inspiring Attack will also curse your target, reducing the value of their outgoing healing by 50% for 20 seconds.",
+      "description": "Inspiring Attack will also curse your target and outgoing heals will be reduced to 50% effectiveness for 20 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -927,8 +1117,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Improves with Grudge",
-      "description": "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br> At 25 Grudge: Deals 145 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 245 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 345 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 445 damage to each enemy hit by the effect.",
-      "category": "Ability"
+      "description": "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 125 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 225 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 325 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 425 damage to each enemy hit by the effect.",
+      "category": "Ability",
+      "descriptions": [
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 125 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 225 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 325 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 425 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 129 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 232 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 335 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 438 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 133 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 240 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 345 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 452 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 137 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 247 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 357 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 467 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 141 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 255 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 367 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 481 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 145 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 262 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 378 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 494 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 150 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 270 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 390 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 510 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 154 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 277 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 400 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 523 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 158 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 285 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 410 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 537 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 162 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 292 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 422 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 552 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 166 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 300 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 432 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 566 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 170 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 307 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 443 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 579 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 175 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 315 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 455 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 595 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 179 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 322 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 465 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 608 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 183 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 330 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 475 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 622 damage to each enemy hit by the effect.",
+        "The ground around you cracks and shatters and snares all enemies within 30 feet, reducing their run speed by 40% for 10 seconds.<br><br> At 25 Grudge: Deals 187 damage to each enemy hit by the effect.<br> At 50 Grudge: Deals 337 damage to each enemy hit by the effect.<br> At 75 Grudge: Deals 487 damage to each enemy hit by the effect.<br> At 100 Grudge: Deals 637 damage to each enemy hit by the effect."
+      ],
+      "path": "c"
     },
     {
       "id": 1411,
@@ -957,8 +1166,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 302 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
-      "category": "Ability"
+      "description": "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 250 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+      "category": "Ability",
+      "descriptions": [
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 250 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 258 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 266 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 275 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 283 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 291 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 300 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 308 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 316 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 325 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 333 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 341 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 350 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 358 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 366 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges.",
+        "You begin to constantly complain about everything that's wrong today, telling everyone how much better things were back in the old days. You feel much better for the chance to grumble, and regain 375 health every 3 seconds for up to 30 seconds. You lose 10 Grudge each time this happens, and the effect will end if you run out of Grudges."
+      ],
+      "path": "c"
     },
     {
       "id": 1426,
@@ -973,7 +1201,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "Group members within 100 feet regain 798 health and 240 Action Points over 9 seconds.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "Group members within 100 feet regain 798 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 819 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 849 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 876 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 900 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 927 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 957 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 981 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 1,008 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 1,035 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 1,059 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 1,089 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 1,116 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 1,140 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 1,167 health and 240 Action Points over 9 seconds.",
+        "Group members within 100 feet regain 1,197 health and 240 Action Points over 9 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1371,
@@ -987,8 +1234,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Improves with Grudge",
-      "description": "A powerful attack that smashes through your enemy's protections, dealing 144 damage and reducing their armor based on Grudges for 20 seconds.<br> At 25 Grudges: Reduces armor by 200.<br>  At 50 Grudges: Reduces armor by 400.<br> At 75 Grudges: Reduces armor by 600.<br> At 100 Grudges: Reduces armor by 800.",
-      "category": "Ability"
+      "description": "A powerful attack that smashes through your enemy's protections, dealing 100 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 200.<br> At 50 Grudges: Reduces armor by 400.<br> At 75 Grudges: Reduces armor by 600.<br> At 100 Grudges: Reduces armor by 800.",
+      "category": "Ability",
+      "descriptions": [
+        "A powerful attack that smashes through your enemy's protections, dealing 100 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 200.<br> At 50 Grudges: Reduces armor by 400.<br> At 75 Grudges: Reduces armor by 600.<br> At 100 Grudges: Reduces armor by 800.",
+        "A powerful attack that smashes through your enemy's protections, dealing 103 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 208.<br> At 50 Grudges: Reduces armor by 416.<br> At 75 Grudges: Reduces armor by 624.<br> At 100 Grudges: Reduces armor by 832.",
+        "A powerful attack that smashes through your enemy's protections, dealing 106 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 216.<br> At 50 Grudges: Reduces armor by 432.<br> At 75 Grudges: Reduces armor by 648.<br> At 100 Grudges: Reduces armor by 864.",
+        "A powerful attack that smashes through your enemy's protections, dealing 110 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 224.<br> At 50 Grudges: Reduces armor by 448.<br> At 75 Grudges: Reduces armor by 672.<br> At 100 Grudges: Reduces armor by 896.",
+        "A powerful attack that smashes through your enemy's protections, dealing 113 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 232.<br> At 50 Grudges: Reduces armor by 464.<br> At 75 Grudges: Reduces armor by 696.<br> At 100 Grudges: Reduces armor by 928.",
+        "A powerful attack that smashes through your enemy's protections, dealing 116 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 240.<br> At 50 Grudges: Reduces armor by 480.<br> At 75 Grudges: Reduces armor by 720.<br> At 100 Grudges: Reduces armor by 960.",
+        "A powerful attack that smashes through your enemy's protections, dealing 120 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 248.<br> At 50 Grudges: Reduces armor by 496.<br> At 75 Grudges: Reduces armor by 744.<br> At 100 Grudges: Reduces armor by 992.",
+        "A powerful attack that smashes through your enemy's protections, dealing 123 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 256.<br> At 50 Grudges: Reduces armor by 512.<br> At 75 Grudges: Reduces armor by 768.<br> At 100 Grudges: Reduces armor by 1,024.",
+        "A powerful attack that smashes through your enemy's protections, dealing 126 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 264.<br> At 50 Grudges: Reduces armor by 528.<br> At 75 Grudges: Reduces armor by 792.<br> At 100 Grudges: Reduces armor by 1,056.",
+        "A powerful attack that smashes through your enemy's protections, dealing 130 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 272.<br> At 50 Grudges: Reduces armor by 544.<br> At 75 Grudges: Reduces armor by 816.<br> At 100 Grudges: Reduces armor by 1,088.",
+        "A powerful attack that smashes through your enemy's protections, dealing 133 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 280.<br> At 50 Grudges: Reduces armor by 560.<br> At 75 Grudges: Reduces armor by 840.<br> At 100 Grudges: Reduces armor by 1,120.",
+        "A powerful attack that smashes through your enemy's protections, dealing 136 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 288.<br> At 50 Grudges: Reduces armor by 576.<br> At 75 Grudges: Reduces armor by 864.<br> At 100 Grudges: Reduces armor by 1,152.",
+        "A powerful attack that smashes through your enemy's protections, dealing 140 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 296.<br> At 50 Grudges: Reduces armor by 592.<br> At 75 Grudges: Reduces armor by 888.<br> At 100 Grudges: Reduces armor by 1,184.",
+        "A powerful attack that smashes through your enemy's protections, dealing 143 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 304.<br> At 50 Grudges: Reduces armor by 608.<br> At 75 Grudges: Reduces armor by 912.<br> At 100 Grudges: Reduces armor by 1,216.",
+        "A powerful attack that smashes through your enemy's protections, dealing 146 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 312.<br> At 50 Grudges: Reduces armor by 624.<br> At 75 Grudges: Reduces armor by 936.<br> At 100 Grudges: Reduces armor by 1,248.",
+        "A powerful attack that smashes through your enemy's protections, dealing 150 damage and reducing their armor based on Grudges for 20 seconds.<br><br> At 25 Grudges: Reduces armor by 320.<br> At 50 Grudges: Reduces armor by 640.<br> At 75 Grudges: Reduces armor by 960.<br> At 100 Grudges: Reduces armor by 1,280."
+      ],
+      "path": "a"
     },
     {
       "id": 1366,
@@ -1002,8 +1268,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Improves with Grudge",
-      "description": "You whirl your axe around, dealing 100 damage to enemies 25 feet in front of you.<BR><BR> At 25 Grudges: Ignores 25% of the victim's armor.<BR> At 50 Grudges: Ignores 50% of the victim's armor.<BR> At 75 Grudges: Ignores 75% of the victim's armor.<BR> At 100 Grudges: Ignores 100% of the victim's armor.",
-      "category": "Ability"
+      "description": "You whirl your axe around, dealing 75 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+      "category": "Ability",
+      "descriptions": [
+        "You whirl your axe around, dealing 75 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 77 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 80 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 82 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 85 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 87 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 90 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 92 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 95 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 97 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 100 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 102 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 105 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 107 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 110 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor.",
+        "You whirl your axe around, dealing 112 damage to enemies 25 feet in front of you.<br><br> At 25 Grudges: Ignores 25% of the victim's armor.<br> At 50 Grudges: Ignores 50% of the victim's armor.<br> At 75 Grudges: Ignores 75% of the victim's armor.<br> At 100 Grudges: Ignores 100% of the victim's armor."
+      ],
+      "path": "a"
     },
     {
       "id": 1362,
@@ -1017,8 +1302,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Improves with Grudge",
-      "description": "A painful strike to the enemy's leg that deals 119 damage.<BR><BR>   At 25 Grudges:  Also reduces the target's chance to critically hit by 5%.<BR>   At 50 Grudges:  Also reduces the target's chance to critically hit by 10%.<BR>   At 75 Grudges:  Also reduces the target's chance to critically hit by 15%.<BR>   At 100 Grudges:  Also reduces the target's chance to critically hit by 20%.<BR>",
-      "category": "Ability"
+      "description": "A painful strike to the enemy's leg that deals 75 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+      "category": "Ability",
+      "descriptions": [
+        "A painful strike to the enemy's leg that deals 75 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 77 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 80 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 82 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 85 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 87 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 90 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 92 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 95 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 97 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 100 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 102 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 105 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 107 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 110 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>",
+        "A painful strike to the enemy's leg that deals 112 damage.<br><br> At 25 Grudges: Also reduces the target's chance to critically hit by 5%.<br> At 50 Grudges: Also reduces the target's chance to critically hit by 10%.<br> At 75 Grudges: Also reduces the target's chance to critically hit by 15%.<br> At 100 Grudges: Also reduces the target's chance to critically hit by 20%.<br>"
+      ],
+      "path": "a"
     },
     {
       "id": 1354,
@@ -1032,8 +1336,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You strike a crushing blow for 144 damage.<br> With 25 Grudges: Deals 198 damage over 3 seconds.<br> With 50 Grudges: Deals 231 damage over 3 seconds.<br> With 75 Grudges: Deals 264 damage over 3 seconds.<br> With 100 Grudges: Deals 297 damage over 3 seconds.",
-      "category": "Ability"
+      "description": "You strike a crushing blow for 100 damage.<br><br> With 25 Grudges: Deals 66 damage over 3 seconds.<br> With 50 Grudges: Deals 99 damage over 3 seconds.<br> With 75 Grudges: Deals 132 damage over 3 seconds.<br> With 100 Grudges: Deals 165 damage over 3 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You strike a crushing blow for 100 damage.<br><br> With 25 Grudges: Deals 66 damage over 3 seconds.<br> With 50 Grudges: Deals 99 damage over 3 seconds.<br> With 75 Grudges: Deals 132 damage over 3 seconds.<br> With 100 Grudges: Deals 165 damage over 3 seconds.",
+        "You strike a crushing blow for 103 damage.<br><br> With 25 Grudges: Deals 66 damage over 3 seconds.<br> With 50 Grudges: Deals 99 damage over 3 seconds.<br> With 75 Grudges: Deals 135 damage over 3 seconds.<br> With 100 Grudges: Deals 168 damage over 3 seconds.",
+        "You strike a crushing blow for 106 damage.<br><br> With 25 Grudges: Deals 69 damage over 3 seconds.<br> With 50 Grudges: Deals 105 damage over 3 seconds.<br> With 75 Grudges: Deals 138 damage over 3 seconds.<br> With 100 Grudges: Deals 174 damage over 3 seconds.",
+        "You strike a crushing blow for 110 damage.<br><br> With 25 Grudges: Deals 72 damage over 3 seconds.<br> With 50 Grudges: Deals 108 damage over 3 seconds.<br> With 75 Grudges: Deals 144 damage over 3 seconds.<br> With 100 Grudges: Deals 180 damage over 3 seconds.",
+        "You strike a crushing blow for 113 damage.<br><br> With 25 Grudges: Deals 72 damage over 3 seconds.<br> With 50 Grudges: Deals 111 damage over 3 seconds.<br> With 75 Grudges: Deals 147 damage over 3 seconds.<br> With 100 Grudges: Deals 186 damage over 3 seconds.",
+        "You strike a crushing blow for 116 damage.<br><br> With 25 Grudges: Deals 75 damage over 3 seconds.<br> With 50 Grudges: Deals 114 damage over 3 seconds.<br> With 75 Grudges: Deals 153 damage over 3 seconds.<br> With 100 Grudges: Deals 189 damage over 3 seconds.",
+        "You strike a crushing blow for 120 damage.<br><br> With 25 Grudges: Deals 78 damage over 3 seconds.<br> With 50 Grudges: Deals 117 damage over 3 seconds.<br> With 75 Grudges: Deals 156 damage over 3 seconds.<br> With 100 Grudges: Deals 198 damage over 3 seconds.",
+        "You strike a crushing blow for 123 damage.<br><br> With 25 Grudges: Deals 78 damage over 3 seconds.<br> With 50 Grudges: Deals 120 damage over 3 seconds.<br> With 75 Grudges: Deals 162 damage over 3 seconds.<br> With 100 Grudges: Deals 201 damage over 3 seconds.",
+        "You strike a crushing blow for 126 damage.<br><br> With 25 Grudges: Deals 81 damage over 3 seconds.<br> With 50 Grudges: Deals 123 damage over 3 seconds.<br> With 75 Grudges: Deals 165 damage over 3 seconds.<br> With 100 Grudges: Deals 207 damage over 3 seconds.",
+        "You strike a crushing blow for 130 damage.<br><br> With 25 Grudges: Deals 84 damage over 3 seconds.<br> With 50 Grudges: Deals 126 damage over 3 seconds.<br> With 75 Grudges: Deals 171 damage over 3 seconds.<br> With 100 Grudges: Deals 213 damage over 3 seconds.",
+        "You strike a crushing blow for 133 damage.<br><br> With 25 Grudges: Deals 87 damage over 3 seconds.<br> With 50 Grudges: Deals 132 damage over 3 seconds.<br> With 75 Grudges: Deals 174 damage over 3 seconds.<br> With 100 Grudges: Deals 219 damage over 3 seconds.",
+        "You strike a crushing blow for 136 damage.<br><br> With 25 Grudges: Deals 87 damage over 3 seconds.<br> With 50 Grudges: Deals 132 damage over 3 seconds.<br> With 75 Grudges: Deals 177 damage over 3 seconds.<br> With 100 Grudges: Deals 222 damage over 3 seconds.",
+        "You strike a crushing blow for 140 damage.<br><br> With 25 Grudges: Deals 90 damage over 3 seconds.<br> With 50 Grudges: Deals 138 damage over 3 seconds.<br> With 75 Grudges: Deals 183 damage over 3 seconds.<br> With 100 Grudges: Deals 231 damage over 3 seconds.",
+        "You strike a crushing blow for 143 damage.<br><br> With 25 Grudges: Deals 93 damage over 3 seconds.<br> With 50 Grudges: Deals 141 damage over 3 seconds.<br> With 75 Grudges: Deals 186 damage over 3 seconds.<br> With 100 Grudges: Deals 234 damage over 3 seconds.",
+        "You strike a crushing blow for 146 damage.<br><br> With 25 Grudges: Deals 96 damage over 3 seconds.<br> With 50 Grudges: Deals 144 damage over 3 seconds.<br> With 75 Grudges: Deals 192 damage over 3 seconds.<br> With 100 Grudges: Deals 240 damage over 3 seconds.",
+        "You strike a crushing blow for 150 damage.<br><br> With 25 Grudges: Deals 99 damage over 3 seconds.<br> With 50 Grudges: Deals 147 damage over 3 seconds.<br> With 75 Grudges: Deals 198 damage over 3 seconds.<br> With 100 Grudges: Deals 246 damage over 3 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1358,
@@ -1047,8 +1370,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Improves with Grudge",
-      "description": "You chop at your enemy's legs, causing them to take 255 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br> With 25 Grudges: Damages for 360 damage over 10 seconds.<br> With 50 Grudges: Damages for 450 damage over 10 seconds.<br> With 75 Grudges: Damages for 550 damage over 10 seconds.<br> With 100 Grudges: Damages for 650 damage over 10 seconds.",
-      "category": "Ability"
+      "description": "You chop at your enemy's legs, causing them to take 165 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 270 damage over 10 seconds.<br> With 50 Grudges: Damages for 360 damage over 10 seconds.<br> With 75 Grudges: Damages for 460 damage over 10 seconds.<br> With 100 Grudges: Damages for 560 damage over 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You chop at your enemy's legs, causing them to take 165 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 270 damage over 10 seconds.<br> With 50 Grudges: Damages for 360 damage over 10 seconds.<br> With 75 Grudges: Damages for 460 damage over 10 seconds.<br> With 100 Grudges: Damages for 560 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 170 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 275 damage over 10 seconds.<br> With 50 Grudges: Damages for 370 damage over 10 seconds.<br> With 75 Grudges: Damages for 475 damage over 10 seconds.<br> With 100 Grudges: Damages for 580 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 175 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 285 damage over 10 seconds.<br> With 50 Grudges: Damages for 385 damage over 10 seconds.<br> With 75 Grudges: Damages for 490 damage over 10 seconds.<br> With 100 Grudges: Damages for 595 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 180 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 295 damage over 10 seconds.<br> With 50 Grudges: Damages for 395 damage over 10 seconds.<br> With 75 Grudges: Damages for 505 damage over 10 seconds.<br> With 100 Grudges: Damages for 615 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 190 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 305 damage over 10 seconds.<br> With 50 Grudges: Damages for 410 damage over 10 seconds.<br> With 75 Grudges: Damages for 520 damage over 10 seconds.<br> With 100 Grudges: Damages for 635 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 195 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 310 damage over 10 seconds.<br> With 50 Grudges: Damages for 420 damage over 10 seconds.<br> With 75 Grudges: Damages for 535 damage over 10 seconds.<br> With 100 Grudges: Damages for 650 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 200 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 320 damage over 10 seconds.<br> With 50 Grudges: Damages for 435 damage over 10 seconds.<br> With 75 Grudges: Damages for 555 damage over 10 seconds.<br> With 100 Grudges: Damages for 675 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 205 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 330 damage over 10 seconds.<br> With 50 Grudges: Damages for 445 damage over 10 seconds.<br> With 75 Grudges: Damages for 565 damage over 10 seconds.<br> With 100 Grudges: Damages for 690 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 210 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 340 damage over 10 seconds.<br> With 50 Grudges: Damages for 455 damage over 10 seconds.<br> With 75 Grudges: Damages for 580 damage over 10 seconds.<br> With 100 Grudges: Damages for 710 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 215 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 350 damage over 10 seconds.<br> With 50 Grudges: Damages for 470 damage over 10 seconds.<br> With 75 Grudges: Damages for 600 damage over 10 seconds.<br> With 100 Grudges: Damages for 730 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 220 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 355 damage over 10 seconds.<br> With 50 Grudges: Damages for 480 damage over 10 seconds.<br> With 75 Grudges: Damages for 615 damage over 10 seconds.<br> With 100 Grudges: Damages for 745 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 225 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 365 damage over 10 seconds.<br> With 50 Grudges: Damages for 490 damage over 10 seconds.<br> With 75 Grudges: Damages for 630 damage over 10 seconds.<br> With 100 Grudges: Damages for 765 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 235 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 375 damage over 10 seconds.<br> With 50 Grudges: Damages for 505 damage over 10 seconds.<br> With 75 Grudges: Damages for 645 damage over 10 seconds.<br> With 100 Grudges: Damages for 785 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 240 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 385 damage over 10 seconds.<br> With 50 Grudges: Damages for 515 damage over 10 seconds.<br> With 75 Grudges: Damages for 660 damage over 10 seconds.<br> With 100 Grudges: Damages for 805 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 245 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 395 damage over 10 seconds.<br> With 50 Grudges: Damages for 530 damage over 10 seconds.<br> With 75 Grudges: Damages for 675 damage over 10 seconds.<br> With 100 Grudges: Damages for 820 damage over 10 seconds.",
+        "You chop at your enemy's legs, causing them to take 250 damage over 10 seconds and snaring them, reducing their run speed by 40%.<br><br> With 25 Grudges: Damages for 405 damage over 10 seconds.<br> With 50 Grudges: Damages for 540 damage over 10 seconds.<br> With 75 Grudges: Damages for 690 damage over 10 seconds.<br> With 100 Grudges: Damages for 840 damage over 10 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1357,
@@ -1062,8 +1404,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Costs 10 Grudge",
-      "description": "You strike your enemy for 119 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 75 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
-      "category": "Ability"
+      "description": "You strike your enemy for 75 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 75 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+      "category": "Ability",
+      "descriptions": [
+        "You strike your enemy for 75 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 75 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 77 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 78 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 80 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 81 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 82 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 84 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 85 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 87 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 87 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 90 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 90 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 93 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 92 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 96 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 95 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 99 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 97 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 102 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 100 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 105 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 102 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 108 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 105 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 111 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 107 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 114 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 110 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 117 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet.",
+        "You strike your enemy for 112 damage and stubbornly push yourself to keep fighting, increasing your Toughness by 120 for 20 seconds.<br>Your Oath Friend's Toughness will also be increased if they are within 50 feet."
+      ],
+      "path": "b"
     },
     {
       "id": 1361,
@@ -1077,8 +1438,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Costs 25 Grudge<br>Requires Shield",
-      "description": "You bring your shield around in a smashing hit, dealing 135 damage to up to five enemies within 25 feet of them.<BR>When hitting targets you regain 10 Grudges for each target that you hit.",
-      "category": "Ability"
+      "description": "You bring your shield around in a smashing hit, dealing 100 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+      "category": "Ability",
+      "descriptions": [
+        "You bring your shield around in a smashing hit, dealing 100 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 103 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 106 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 110 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 113 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 116 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 120 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 123 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 126 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 130 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 133 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 136 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 140 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 143 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 146 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit.",
+        "You bring your shield around in a smashing hit, dealing 150 damage to up to three enemies within 25 feet of them.<br>When hitting targets you regain 10 Grudges for each target that you hit."
+      ],
+      "path": "b"
     },
     {
       "id": 1369,
@@ -1092,8 +1472,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Shield<br>Requires Block or Parry",
-      "description": "A furious counterattack that deals 194 damage and will knock your target down for 3 seconds.",
-      "category": "Ability"
+      "description": "A furious counterattack that deals 150 damage and will knock your target down for 3 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A furious counterattack that deals 150 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 155 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 160 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 165 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 170 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 175 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 180 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 185 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 190 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 195 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 200 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 205 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 210 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 215 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 220 damage and will knock your target down for 3 seconds.",
+        "A furious counterattack that deals 225 damage and will knock your target down for 3 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1355,
@@ -1107,8 +1506,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A vicious attack that deals 119 damage, and causes monsters to hate you much more than normal.",
-      "category": "Ability"
+      "description": "A vicious attack that deals 75 damage, and causes monsters to hate you much more than normal.",
+      "category": "Ability",
+      "descriptions": [
+        "A vicious attack that deals 75 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 77 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 80 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 82 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 85 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 87 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 90 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 92 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 95 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 97 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 100 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 102 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 105 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 107 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 110 damage, and causes monsters to hate you much more than normal.",
+        "A vicious attack that deals 112 damage, and causes monsters to hate you much more than normal."
+      ],
+      "path": "b"
     },
     {
       "id": 1365,
@@ -1122,8 +1540,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Costs 25 Grudge",
-      "description": "A dismissive strike that deals 244 damage and knocks the enemy away.",
-      "category": "Ability"
+      "description": "A dismissive strike that deals 200 damage and knocks the enemy away.",
+      "category": "Ability",
+      "descriptions": [
+        "A dismissive strike that deals 200 damage and knocks the enemy away.",
+        "A dismissive strike that deals 206 damage and knocks the enemy away.",
+        "A dismissive strike that deals 213 damage and knocks the enemy away.",
+        "A dismissive strike that deals 220 damage and knocks the enemy away.",
+        "A dismissive strike that deals 226 damage and knocks the enemy away.",
+        "A dismissive strike that deals 233 damage and knocks the enemy away.",
+        "A dismissive strike that deals 240 damage and knocks the enemy away.",
+        "A dismissive strike that deals 246 damage and knocks the enemy away.",
+        "A dismissive strike that deals 253 damage and knocks the enemy away.",
+        "A dismissive strike that deals 260 damage and knocks the enemy away.",
+        "A dismissive strike that deals 266 damage and knocks the enemy away.",
+        "A dismissive strike that deals 273 damage and knocks the enemy away.",
+        "A dismissive strike that deals 280 damage and knocks the enemy away.",
+        "A dismissive strike that deals 286 damage and knocks the enemy away.",
+        "A dismissive strike that deals 293 damage and knocks the enemy away.",
+        "A dismissive strike that deals 300 damage and knocks the enemy away."
+      ],
+      "path": "b"
     },
     {
       "id": 1372,
@@ -1138,7 +1575,26 @@
       "cooldown": "20s cooldown",
       "note": "Costs 15 Grudge",
       "description": "Increases your Weapon Skill by 75 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Increases your Weapon Skill by 75 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 78 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 81 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 84 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 87 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 90 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 93 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 96 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 99 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 102 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 105 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 108 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 111 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 114 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 117 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you.",
+        "Increases your Weapon Skill by 120 for 10 seconds. Each time you hit an enemy, your Oath Friend will gain 25 Action Points as long as they're within 50 feet of you."
+      ],
+      "path": "c"
     },
     {
       "id": 1367,
@@ -1152,8 +1608,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Costs 5 Grudge",
-      "description": "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 236 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<BR>Also increases your Oath Friend's resistance if they are within 50 feet.",
-      "category": "Ability"
+      "description": "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 236 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+      "category": "Ability",
+      "descriptions": [
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 236 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 245 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 255 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 264 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 274 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 283 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 292 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 302 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 311 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 321 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 330 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 340 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 349 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 359 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 368 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet.",
+        "You set your mind to the task at hand and focus on what must be done, increasing your Corporeal resistance by 378 for 20 seconds. Each time you're hit by magical damage while this effect is active, your autoattack speed will be increased by 50% for 20 seconds.<br>Also increases your Oath Friend's resistance if they are within 50 feet."
+      ],
+      "path": "c"
     },
     {
       "id": 1359,
@@ -1167,8 +1642,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "You maim your target's legs, dealing 94 damage causing them to suffer 75 damage for every half second they are moving.",
-      "category": "Ability"
+      "description": "You maim your target's legs, dealing 50 damage causing them to suffer 75 damage for every half second they are moving.",
+      "category": "Ability",
+      "descriptions": [
+        "You maim your target's legs, dealing 50 damage causing them to suffer 75 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 51 damage causing them to suffer 77 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 53 damage causing them to suffer 80 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 55 damage causing them to suffer 82 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 56 damage causing them to suffer 85 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 58 damage causing them to suffer 87 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 60 damage causing them to suffer 90 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 61 damage causing them to suffer 92 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 63 damage causing them to suffer 95 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 65 damage causing them to suffer 97 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 66 damage causing them to suffer 100 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 68 damage causing them to suffer 102 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 70 damage causing them to suffer 105 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 71 damage causing them to suffer 107 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 73 damage causing them to suffer 110 damage for every half second they are moving.",
+        "You maim your target's legs, dealing 75 damage causing them to suffer 112 damage for every half second they are moving."
+      ],
+      "path": "c"
     },
     {
       "id": 1364,
@@ -1182,8 +1676,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Improves with Grudge",
-      "description": "A brutal attack that deals 144 damage to your target and inspires you to push the attack, increasing your Strength by 75 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet.<br>    At 25 Grudges:  Also increases Willpower by 75.<br>   At 50 Grudges: Also increases Willpower by 150.<br>   At 75 Grudges: Also increases Willpower by 225.<br>   At 100 Grudges:  Also increases Willpower by 300.",
-      "category": "Ability"
+      "description": "A brutal attack that deals 100 damage to your target and inspires you to push the attack, increasing your Strength by 75 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 75.<br> At 50 Grudges: Also increases Willpower by 150.<br> At 75 Grudges: Also increases Willpower by 225.<br> At 100 Grudges: Also increases Willpower by 300.<br>",
+      "category": "Ability",
+      "descriptions": [
+        "A brutal attack that deals 100 damage to your target and inspires you to push the attack, increasing your Strength by 75 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 75.<br> At 50 Grudges: Also increases Willpower by 150.<br> At 75 Grudges: Also increases Willpower by 225.<br> At 100 Grudges: Also increases Willpower by 300.<br>",
+        "A brutal attack that deals 103 damage to your target and inspires you to push the attack, increasing your Strength by 78 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 78.<br> At 50 Grudges: Also increases Willpower by 156.<br> At 75 Grudges: Also increases Willpower by 234.<br> At 100 Grudges: Also increases Willpower by 312.<br>",
+        "A brutal attack that deals 106 damage to your target and inspires you to push the attack, increasing your Strength by 81 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 81.<br> At 50 Grudges: Also increases Willpower by 162.<br> At 75 Grudges: Also increases Willpower by 243.<br> At 100 Grudges: Also increases Willpower by 324.<br>",
+        "A brutal attack that deals 110 damage to your target and inspires you to push the attack, increasing your Strength by 84 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 84.<br> At 50 Grudges: Also increases Willpower by 168.<br> At 75 Grudges: Also increases Willpower by 252.<br> At 100 Grudges: Also increases Willpower by 336.<br>",
+        "A brutal attack that deals 113 damage to your target and inspires you to push the attack, increasing your Strength by 87 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 87.<br> At 50 Grudges: Also increases Willpower by 174.<br> At 75 Grudges: Also increases Willpower by 261.<br> At 100 Grudges: Also increases Willpower by 348.<br>",
+        "A brutal attack that deals 116 damage to your target and inspires you to push the attack, increasing your Strength by 90 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 90.<br> At 50 Grudges: Also increases Willpower by 180.<br> At 75 Grudges: Also increases Willpower by 270.<br> At 100 Grudges: Also increases Willpower by 360.<br>",
+        "A brutal attack that deals 120 damage to your target and inspires you to push the attack, increasing your Strength by 93 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 93.<br> At 50 Grudges: Also increases Willpower by 186.<br> At 75 Grudges: Also increases Willpower by 279.<br> At 100 Grudges: Also increases Willpower by 372.<br>",
+        "A brutal attack that deals 123 damage to your target and inspires you to push the attack, increasing your Strength by 96 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 96.<br> At 50 Grudges: Also increases Willpower by 192.<br> At 75 Grudges: Also increases Willpower by 288.<br> At 100 Grudges: Also increases Willpower by 384.<br>",
+        "A brutal attack that deals 126 damage to your target and inspires you to push the attack, increasing your Strength by 99 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 99.<br> At 50 Grudges: Also increases Willpower by 198.<br> At 75 Grudges: Also increases Willpower by 297.<br> At 100 Grudges: Also increases Willpower by 396.<br>",
+        "A brutal attack that deals 130 damage to your target and inspires you to push the attack, increasing your Strength by 102 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 102.<br> At 50 Grudges: Also increases Willpower by 204.<br> At 75 Grudges: Also increases Willpower by 306.<br> At 100 Grudges: Also increases Willpower by 408.<br>",
+        "A brutal attack that deals 133 damage to your target and inspires you to push the attack, increasing your Strength by 105 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 105.<br> At 50 Grudges: Also increases Willpower by 210.<br> At 75 Grudges: Also increases Willpower by 315.<br> At 100 Grudges: Also increases Willpower by 420.<br>",
+        "A brutal attack that deals 136 damage to your target and inspires you to push the attack, increasing your Strength by 108 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 108.<br> At 50 Grudges: Also increases Willpower by 216.<br> At 75 Grudges: Also increases Willpower by 324.<br> At 100 Grudges: Also increases Willpower by 432.<br>",
+        "A brutal attack that deals 140 damage to your target and inspires you to push the attack, increasing your Strength by 111 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 111.<br> At 50 Grudges: Also increases Willpower by 222.<br> At 75 Grudges: Also increases Willpower by 333.<br> At 100 Grudges: Also increases Willpower by 444.<br>",
+        "A brutal attack that deals 143 damage to your target and inspires you to push the attack, increasing your Strength by 114 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 114.<br> At 50 Grudges: Also increases Willpower by 228.<br> At 75 Grudges: Also increases Willpower by 342.<br> At 100 Grudges: Also increases Willpower by 456.<br>",
+        "A brutal attack that deals 146 damage to your target and inspires you to push the attack, increasing your Strength by 117 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 117.<br> At 50 Grudges: Also increases Willpower by 234.<br> At 75 Grudges: Also increases Willpower by 351.<br> At 100 Grudges: Also increases Willpower by 468.<br>",
+        "A brutal attack that deals 150 damage to your target and inspires you to push the attack, increasing your Strength by 120 for 20 seconds. Will also affect your Oath Friend if they are within 50 feet. <br><br> At 25 Grudges: Also increases Willpower by 120.<br> At 50 Grudges: Also increases Willpower by 240.<br> At 75 Grudges: Also increases Willpower by 360.<br> At 100 Grudges: Also increases Willpower by 480.<br>"
+      ],
+      "path": "c"
     },
     {
       "id": 1356,
@@ -1197,11 +1710,30 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 119 damage to your target and prepare yourself for their attacks, increasing your armor by 618 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
-      "category": "Ability"
-    },    
-	{
-	  "id": 14419,
+      "description": "You deal 75 damage to your target and prepare yourself for their attacks, increasing your armor by 618 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+      "category": "Ability",
+      "descriptions": [
+        "You deal 75 damage to your target and prepare yourself for their attacks, increasing your armor by 618 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 77 damage to your target and prepare yourself for their attacks, increasing your armor by 643 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 80 damage to your target and prepare yourself for their attacks, increasing your armor by 668 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 82 damage to your target and prepare yourself for their attacks, increasing your armor by 693 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 85 damage to your target and prepare yourself for their attacks, increasing your armor by 717 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 87 damage to your target and prepare yourself for their attacks, increasing your armor by 742 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 90 damage to your target and prepare yourself for their attacks, increasing your armor by 767 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 92 damage to your target and prepare yourself for their attacks, increasing your armor by 792 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 95 damage to your target and prepare yourself for their attacks, increasing your armor by 816 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 97 damage to your target and prepare yourself for their attacks, increasing your armor by 841 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 100 damage to your target and prepare yourself for their attacks, increasing your armor by 866 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 102 damage to your target and prepare yourself for their attacks, increasing your armor by 891 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 105 damage to your target and prepare yourself for their attacks, increasing your armor by 915 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 107 damage to your target and prepare yourself for their attacks, increasing your armor by 940 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 110 damage to your target and prepare yourself for their attacks, increasing your armor by 965 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet.",
+        "You deal 112 damage to your target and prepare yourself for their attacks, increasing your armor by 990 for 20 seconds.<br>Your Oath Friend's armor will also be increased if they are within 50 feet."
+      ],
+      "path": "c"
+    },
+    {
+      "id": 14419,
       "image": "new/23413",
       "name": "Modify War Engine",
       "type": "Buff",
@@ -1212,11 +1744,11 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "You shield the Ram absorbing 1500 damage over the next 30 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14420,
+      "description": "You shield the Ram absorbing 1,500 damage over the next 30 seconds.",
+      "category": "Ability"
+    },
+    {
+      "id": 14420,
       "image": "new/23402",
       "name": "Bulwark",
       "type": "Healing",
@@ -1228,10 +1760,10 @@
       "cooldown": "5m cooldown",
       "note": "Only usable on Doors",
       "description": "Repairs a friendly keep door for 5% of it's total health over 15 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14418,
+      "category": "Ability"
+    },
+    {
+      "id": 14418,
       "image": "new/23405",
       "name": "Deflect Oil",
       "type": "Buff",
@@ -1243,10 +1775,10 @@
       "cooldown": "30s cooldown",
       "note": "",
       "description": "10% reduction in damage taken by Oil siege engines. You will also protect two other group mates within 30 feet. Only one effect of this type may be on a player at a time.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 15102,
+      "category": "Ability"
+    },
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1257,11 +1789,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1273,10 +1805,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1288,10 +1820,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1303,10 +1835,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1317,11 +1849,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1333,10 +1865,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1348,10 +1880,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1362,11 +1894,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1378,10 +1910,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1392,11 +1924,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1408,10 +1940,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1423,10 +1955,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1438,10 +1970,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1453,10 +1985,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1467,11 +1999,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1483,10 +2015,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1497,11 +2029,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1513,10 +2045,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1528,10 +2060,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1543,10 +2075,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1558,10 +2090,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1572,11 +2104,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1588,10 +2120,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1603,10 +2135,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1618,10 +2150,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1633,10 +2165,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1647,8 +2179,8 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	}
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    }
   ]
 }

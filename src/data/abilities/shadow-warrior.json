@@ -22,7 +22,7 @@
     9137,
     542,
     550,
-	649,
+    649,
     648,
     9118,
     9080,
@@ -32,37 +32,37 @@
     9081,
     9092,
     9116,
-	9138,
-	14406,
-	14407,
-	14408,
-	15100,
-	15101,
-	15102,
-	15115,
-	15116,
-	15117,
-	15124,
-	15125,
-	15126,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    9138,
+    14406,
+    14407,
+    14408,
+    15100,
+    15101,
+    15102,
+    15115,
+    15116,
+    15117,
+    15124,
+    15125,
+    15126,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -85,8 +85,8 @@
         9101,
         9082,
         9104,
-		9088
-	  ]
+        9088
+      ]
     },
     "b": {
       "name": "Path of Assault",
@@ -147,8 +147,9 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Grants Assault Stance",
-      "description": "A close-combat stance which increases your Strength and Weapon Skill by 120, and increases your Armor by the same amount that you receive from items.<br>While in Assault Stance; your Ballistic Skill from items will also count towards your Strength, your Ranged Power from items will also count towards your Melee Power, and your Ranged Critical chance from items will also count towards your Melee Critical chance.You may only use a single Stance at a time.",
-      "category": "Ability"
+      "description": "A close-combat stance which increases your Strength and Weapon Skill by 120, and increases your Armor by the same amount that you receive from items.<br><br>While in Assault Stance; your Ballistic Skill from items will also count towards your Strength, your Ranged Power from items will also count towards your Melee Power, and your Ranged Critical chance from items will also count towards your Melee Critical chance.<br><br>You may only use a single Stance at a time.",
+      "category": "Ability",
+      "clientId": 9090
     },
     {
       "id": 819,
@@ -177,7 +178,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Any time you kill an enemy, you will instantly regain 321 health.",
+      "description": "Any time you kill an enemy, you will instantly regain 292 health.",
       "category": "CareerTactic"
     },
     {
@@ -222,7 +223,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "If an enemy dodges any of your attacks, you will regain 75 Action Points.<BR>This effect will not trigger more than once every 3 seconds.",
+      "description": "If an enemy dodges any of your attacks, you will regain 75 Action Points.<br>This effect will not trigger more than once every 3 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -312,7 +313,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "All of your ranged attacks will explode for the next 10 seconds, dealing 300 damage to all enemies within 20 feet of your target.<BR>This effect will not trigger more than once every second.",
+      "description": "All of your ranged attacks will explode for the next 10 seconds, dealing 300 damage to all enemies within 20 feet of your target.<br>This effect will not trigger more than once every second.",
       "category": "Morale"
     },
     {
@@ -327,7 +328,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -387,7 +388,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You deal 1200 damage to all enemies within 30 feet and staggers the target for up to 9 seconds, preventing all actions unless they are damaged.",
+      "description": "You deal 1,200 damage to all enemies within 30 feet and staggers the target for up to 6 seconds, preventing all actions unless they are damaged.",
       "category": "Morale"
     },
     {
@@ -402,7 +403,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your Strength, Ballistic Skill, and Weapon Skill by 138, but reduces your Toughness by 138.",
+      "description": "Increases your Strength, Ballistic Skill, and Weapon Skill by 120, but reduces your Toughness by 120.",
       "category": "CareerTactic"
     },
     {
@@ -432,7 +433,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Removes all Hexes, Curses, Cripples, and Ailments from you.  You regain 250 Action Points.",
+      "description": "Removes all Hexes, Curses, Cripples, and Ailments from you. You regain 250 Action Points.",
       "category": "Morale"
     },
     {
@@ -447,7 +448,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your Ballistic Skill by 160.",
+      "description": "Increases your Ballistic Skill by 160",
       "category": "CareerTactic"
     },
     {
@@ -507,7 +508,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Grants Scout Stance",
-      "description": "A long-distance bow stance that increases your Ballistic Skill and Initiative by 80 and the range of your bow attacks by 10%.<BR><BR>You may only use a single Stance at a time.",
+      "description": "A long-distance bow stance that increases your Ballistic Skill and Initiative by 80 and the range of your bow attacks by 10%.<br><br>You may only use a single Stance at a time.",
       "category": "Ability"
     },
     {
@@ -522,7 +523,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Grants Skirmish Stance",
-      "description": "A close-range bow stance that increases your Toughness by 80 and the chance that your bow attacks will critically hit by 5%. You gain the ability to autoattack while moving while in this stance.<BR><BR>You may only use a single Stance at a time.",
+      "description": "A close-range bow stance that increases your Toughness by 80 and the chance that your bow attacks will critically hit by 5%. You gain the ability to autoattack while moving while in this stance.<br><br>You may only use a single Stance at a time.",
       "category": "Ability"
     },
     {
@@ -537,7 +538,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Flame Arrow's damage over time is increased to 471 damage.",
+      "description": "Flame Arrow's damage over time is increased to 405 damage.",
       "category": "CareerTactic"
     },
     {
@@ -597,8 +598,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1600 damage to all enemies within 30 feet.",
-      "category": "Morale"
+      "description": "Deals 1,600 damage to all enemies within 30 feet.",
+      "category": "Morale",
+      "descriptions": [
+        "Deals 1,600 damage to all enemies within 30 feet.",
+        "Deals 1,648 damage to all enemies within 30 feet.",
+        "Deals 1,704 damage to all enemies within 30 feet.",
+        "Deals 1,760 damage to all enemies within 30 feet.",
+        "Deals 1,808 damage to all enemies within 30 feet.",
+        "Deals 1,864 damage to all enemies within 30 feet.",
+        "Deals 1,920 damage to all enemies within 30 feet.",
+        "Deals 1,968 damage to all enemies within 30 feet.",
+        "Deals 2,024 damage to all enemies within 30 feet.",
+        "Deals 2,080 damage to all enemies within 30 feet.",
+        "Deals 2,128 damage to all enemies within 30 feet.",
+        "Deals 2,184 damage to all enemies within 30 feet.",
+        "Deals 2,240 damage to all enemies within 30 feet.",
+        "Deals 2,288 damage to all enemies within 30 feet.",
+        "Deals 2,344 damage to all enemies within 30 feet.",
+        "Deals 2,400 damage to all enemies within 30 feet."
+      ],
+      "path": "b"
     },
     {
       "id": 9116,
@@ -642,8 +662,27 @@
       "incant": "1.0s cast",
       "cooldown": "20s cooldown",
       "note": "Requires Skirmish Stance",
-      "description": "A Crippling shot that deals 216 damage and reduces your target's Initiative by 50 for 20 seconds. This ability will continue to build up even if you move.",
-      "category": "Ability"
+      "description": "A Crippling shot that deals 50 damage, reduces your target's Initiative by 50 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+      "category": "Ability",
+      "descriptions": [
+        "A Crippling shot that deals 50 damage, reduces your target's Initiative by 50 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 51 damage, reduces your target's Initiative by 52 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 53 damage, reduces your target's Initiative by 54 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 55 damage, reduces your target's Initiative by 56 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 56 damage, reduces your target's Initiative by 58 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 58 damage, reduces your target's Initiative by 60 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 60 damage, reduces your target's Initiative by 62 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 61 damage, reduces your target's Initiative by 64 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 63 damage, reduces your target's Initiative by 66 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 65 damage, reduces your target's Initiative by 68 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 66 damage, reduces your target's Initiative by 70 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 68 damage, reduces your target's Initiative by 72 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 70 damage, reduces your target's Initiative by 74 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 71 damage, reduces your target's Initiative by 76 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 73 damage, reduces your target's Initiative by 78 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move.",
+        "A Crippling shot that deals 75 damage, reduces your target's Initiative by 80 for 20 seconds, and knocks the target down for 3 seconds. This ability will continue to build up even if you move."
+      ],
+      "path": "c"
     },
     {
       "id": 9126,
@@ -672,8 +711,27 @@
       "incant": "3.0s cast",
       "cooldown": "5s cooldown",
       "note": "Requires Scout Stance",
-      "description": "Deals 658 Corporeal damage to your target.",
-      "category": "Ability"
+      "description": "Deals 600 Corporeal damage to your target.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 600 Corporeal damage to your target.",
+        "Deals 619 Corporeal damage to your target.",
+        "Deals 638 Corporeal damage to your target.",
+        "Deals 660 Corporeal damage to your target.",
+        "Deals 679 Corporeal damage to your target.",
+        "Deals 698 Corporeal damage to your target.",
+        "Deals 720 Corporeal damage to your target.",
+        "Deals 739 Corporeal damage to your target.",
+        "Deals 758 Corporeal damage to your target.",
+        "Deals 780 Corporeal damage to your target.",
+        "Deals 799 Corporeal damage to your target.",
+        "Deals 818 Corporeal damage to your target.",
+        "Deals 840 Corporeal damage to your target.",
+        "Deals 859 Corporeal damage to your target.",
+        "Deals 878 Corporeal damage to your target.",
+        "Deals 900 Corporeal damage to your target."
+      ],
+      "path": "a"
     },
     {
       "id": 2741,
@@ -688,7 +746,8 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Eagle's Eye now builds up 1 seconds faster, but the cost is increased by 20 Action Points.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "clientId": 9120
     },
     {
       "id": 9105,
@@ -702,8 +761,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Scout Stance",
-      "description": "Deals 1198 damage if your target is below 20% hit points, or 586 damage otherwise.",
-      "category": "Ability"
+      "description": "Deals 575 damage if your target is below 20% hit points, or 200 damage otherwise.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 575 damage if your target is below 20% hit points, or 200 damage otherwise.",
+        "Deals 593 damage if your target is below 20% hit points, or 206 damage otherwise.",
+        "Deals 611 damage if your target is below 20% hit points, or 213 damage otherwise.",
+        "Deals 632 damage if your target is below 20% hit points, or 220 damage otherwise.",
+        "Deals 650 damage if your target is below 20% hit points, or 226 damage otherwise.",
+        "Deals 669 damage if your target is below 20% hit points, or 233 damage otherwise.",
+        "Deals 690 damage if your target is below 20% hit points, or 240 damage otherwise.",
+        "Deals 708 damage if your target is below 20% hit points, or 246 damage otherwise.",
+        "Deals 726 damage if your target is below 20% hit points, or 253 damage otherwise.",
+        "Deals 747 damage if your target is below 20% hit points, or 260 damage otherwise.",
+        "Deals 765 damage if your target is below 20% hit points, or 266 damage otherwise.",
+        "Deals 784 damage if your target is below 20% hit points, or 273 damage otherwise.",
+        "Deals 805 damage if your target is below 20% hit points, or 280 damage otherwise.",
+        "Deals 823 damage if your target is below 20% hit points, or 286 damage otherwise.",
+        "Deals 841 damage if your target is below 20% hit points, or 293 damage otherwise.",
+        "Deals 862 damage if your target is below 20% hit points, or 300 damage otherwise."
+      ],
+      "path": "a"
     },
     {
       "id": 9142,
@@ -718,7 +796,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "You repeatedly shoot arrows at the ground for 10 seconds, dealing 146 damage every second to all enemies within 20 feet of that spot.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 146 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 150 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 155 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 160 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 164 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 170 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 175 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 179 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 184 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 189 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 194 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 199 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 204 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 208 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 213 damage every second to all enemies within 20 feet of that spot.",
+        "You repeatedly shoot arrows at the ground for 10 seconds, dealing 219 damage every second to all enemies within 20 feet of that spot."
+      ],
+      "path": "a"
     },
     {
       "id": 9130,
@@ -747,8 +844,27 @@
       "incant": "3.0s cast",
       "cooldown": "13s cooldown",
       "note": "",
-      "description": "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 79 damage per hit.  If the target is building up an ability, then your strikes will deal 142 damage instead.  This ability will end if you break your concentration or run out of action points.",
-      "category": "Ability"
+      "description": "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 62 damage per hit. If the target is building up an ability, then your strikes will deal 125 damage instead. This ability will end if you break your concentration or run out of action points.",
+      "category": "Ability",
+      "descriptions": [
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 62 damage per hit. If the target is building up an ability, then your strikes will deal 125 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 64 damage per hit. If the target is building up an ability, then your strikes will deal 129 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 66 damage per hit. If the target is building up an ability, then your strikes will deal 133 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 68 damage per hit. If the target is building up an ability, then your strikes will deal 137 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 70 damage per hit. If the target is building up an ability, then your strikes will deal 141 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 72 damage per hit. If the target is building up an ability, then your strikes will deal 145 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 75 damage per hit. If the target is building up an ability, then your strikes will deal 150 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 77 damage per hit. If the target is building up an ability, then your strikes will deal 154 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 79 damage per hit. If the target is building up an ability, then your strikes will deal 158 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 81 damage per hit. If the target is building up an ability, then your strikes will deal 162 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 83 damage per hit. If the target is building up an ability, then your strikes will deal 166 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 85 damage per hit. If the target is building up an ability, then your strikes will deal 170 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 87 damage per hit. If the target is building up an ability, then your strikes will deal 175 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 89 damage per hit. If the target is building up an ability, then your strikes will deal 179 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 91 damage per hit. If the target is building up an ability, then your strikes will deal 183 damage instead. This ability will end if you break your concentration or run out of action points.",
+        "You unleash a punishing series of attacks on your enemy for up to 3 seconds, striking them twice per second and dealing 93 damage per hit. If the target is building up an ability, then your strikes will deal 187 damage instead. This ability will end if you break your concentration or run out of action points."
+      ],
+      "path": "b"
     },
     {
       "id": 9131,
@@ -778,7 +894,8 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Reduces the action point costs of all abilities within the Path Of Assault by 35%.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "clientId": 9129
     },
     {
       "id": 9108,
@@ -792,8 +909,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Requires Assault Stance",
-      "description": "A Crippling attack which deals 252 damage and knocks down your target for 3 seconds.",
-      "category": "Ability"
+      "description": "A Crippling attack which deals 200 damage and knocks down your target for 3 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A Crippling attack which deals 200 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 206 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 213 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 220 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 226 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 233 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 240 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 246 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 253 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 260 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 266 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 273 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 280 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 286 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 293 damage and knocks down your target for 3 seconds.",
+        "A Crippling attack which deals 300 damage and knocks down your target for 3 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 9134,
@@ -822,8 +958,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Scout Stance",
-      "description": "An Ailment which deals 169 Elemental damage to your target and then explodes, dealing an additional 267 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
-      "category": "Ability"
+      "description": "An Ailment which deals 125 Elemental damage to your target and then explodes, dealing an additional 201 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+      "category": "Ability",
+      "descriptions": [
+        "An Ailment which deals 125 Elemental damage to your target and then explodes, dealing an additional 201 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 129 Elemental damage to your target and then explodes, dealing an additional 207 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 133 Elemental damage to your target and then explodes, dealing an additional 216 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 137 Elemental damage to your target and then explodes, dealing an additional 222 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 141 Elemental damage to your target and then explodes, dealing an additional 228 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 145 Elemental damage to your target and then explodes, dealing an additional 234 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 150 Elemental damage to your target and then explodes, dealing an additional 243 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 154 Elemental damage to your target and then explodes, dealing an additional 249 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 158 Elemental damage to your target and then explodes, dealing an additional 255 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 162 Elemental damage to your target and then explodes, dealing an additional 261 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 166 Elemental damage to your target and then explodes, dealing an additional 270 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 170 Elemental damage to your target and then explodes, dealing an additional 276 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 175 Elemental damage to your target and then explodes, dealing an additional 282 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 179 Elemental damage to your target and then explodes, dealing an additional 288 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 183 Elemental damage to your target and then explodes, dealing an additional 297 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them.",
+        "An Ailment which deals 187 Elemental damage to your target and then explodes, dealing an additional 303 Elemental damage over 9 seconds to the target and all other enemies within 20 feet of them."
+      ],
+      "path": "a"
     },
     {
       "id": 9133,
@@ -852,8 +1007,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Target must be Ailing",
-      "description": "An Ailment which deals 498 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker.  Only usable on a target that is already Ailing.",
-      "category": "Ability"
+      "description": "An Ailment which deals 366 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+      "category": "Ability",
+      "descriptions": [
+        "An Ailment which deals 366 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 378 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 390 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 402 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 414 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 426 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 441 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 450 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 462 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 477 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 489 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 501 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 513 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 525 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 537 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing.",
+        "An Ailment which deals 549 damage to your target over 9 seconds and causes all healing effects used on them to become 50% weaker. Only usable on a target that is already Ailing."
+      ],
+      "path": "c"
     },
     {
       "id": 9132,
@@ -882,8 +1056,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Skirmish Stance",
-      "description": "Deals 278 damage to all enemies in an arc in front of you, up to 40 feet away.",
-      "category": "Ability"
+      "description": "Deals 225 damage to all enemies in an arc in front of you, up to 40 feet away.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 225 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 232 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 240 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 247 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 255 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 262 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 270 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 277 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 285 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 292 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 300 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 307 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 315 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 322 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 330 damage to all enemies in an arc in front of you, up to 40 feet away.",
+        "Deals 337 damage to all enemies in an arc in front of you, up to 40 feet away."
+      ],
+      "path": "c"
     },
     {
       "id": 9144,
@@ -898,7 +1091,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "Deals 800 damage to all enemies in front of you, up to 40 feet away, and an additional 800 damage over 10 seconds.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "Deals 800 damage to all enemies in front of you, up to 40 feet away, and an additional 800 damage over 10 seconds.",
+        "Deals 824 damage to all enemies in front of you, up to 40 feet away, and an additional 820 damage over 10 seconds.",
+        "Deals 852 damage to all enemies in front of you, up to 40 feet away, and an additional 850 damage over 10 seconds.",
+        "Deals 880 damage to all enemies in front of you, up to 40 feet away, and an additional 880 damage over 10 seconds.",
+        "Deals 904 damage to all enemies in front of you, up to 40 feet away, and an additional 900 damage over 10 seconds.",
+        "Deals 932 damage to all enemies in front of you, up to 40 feet away, and an additional 930 damage over 10 seconds.",
+        "Deals 960 damage to all enemies in front of you, up to 40 feet away, and an additional 960 damage over 10 seconds.",
+        "Deals 984 damage to all enemies in front of you, up to 40 feet away, and an additional 980 damage over 10 seconds.",
+        "Deals 1,012 damage to all enemies in front of you, up to 40 feet away, and an additional 1,010 damage over 10 seconds.",
+        "Deals 1,040 damage to all enemies in front of you, up to 40 feet away, and an additional 1,040 damage over 10 seconds.",
+        "Deals 1,064 damage to all enemies in front of you, up to 40 feet away, and an additional 1,060 damage over 10 seconds.",
+        "Deals 1,092 damage to all enemies in front of you, up to 40 feet away, and an additional 1,090 damage over 10 seconds.",
+        "Deals 1,120 damage to all enemies in front of you, up to 40 feet away, and an additional 1,120 damage over 10 seconds.",
+        "Deals 1,144 damage to all enemies in front of you, up to 40 feet away, and an additional 1,140 damage over 10 seconds.",
+        "Deals 1,172 damage to all enemies in front of you, up to 40 feet away, and an additional 1,170 damage over 10 seconds.",
+        "Deals 1,200 damage to all enemies in front of you, up to 40 feet away, and an additional 1,200 damage over 10 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9095,
@@ -912,8 +1124,27 @@
       "incant": "1.0s cast",
       "cooldown": "30s cooldown",
       "note": "Requires Scout Stance",
-      "description": "A Crippling shot that deals 266 damage and silences your target for 4 seconds, making them unable to use magic.",
-      "category": "Ability"
+      "description": "A Crippling shot that deals 200 damage and silences your target for 4 seconds, making them unable to use magic.",
+      "category": "Ability",
+      "descriptions": [
+        "A Crippling shot that deals 200 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 206 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 213 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 220 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 226 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 233 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 240 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 246 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 253 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 260 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 266 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 273 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 280 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 286 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 293 damage and silences your target for 4 seconds, making them unable to use magic.",
+        "A Crippling shot that deals 300 damage and silences your target for 4 seconds, making them unable to use magic."
+      ],
+      "path": "a"
     },
     {
       "id": 9101,
@@ -927,8 +1158,27 @@
       "incant": "3.0s cast",
       "cooldown": "7s cooldown",
       "note": "Requires Scout or Skirmish Stance",
-      "description": "You move with blinding speed as you quickly fire several shots at your target, dealing 97 damage to the enemy twice per second for up to 3 seconds.  This effect will end if you break your concentration, or run out of a ction points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
-      "category": "Ability"
+      "description": "You move with blinding speed as you quickly fire several shots at your target, dealing 75 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+      "category": "Ability",
+      "descriptions": [
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 75 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 77 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 80 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 82 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 85 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 87 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 90 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 92 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 95 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 97 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 100 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 102 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 105 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 107 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 110 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage.",
+        "You move with blinding speed as you quickly fire several shots at your target, dealing 112 damage to the enemy twice per second for up to 3 seconds. This effect will end if you break your concentration, or run out of action points.<br>If you are Vengeful, then the shots will deal 10% more damage."
+      ],
+      "path": "a"
     },
     {
       "id": 9082,
@@ -942,8 +1192,27 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A well aimed arrow that deals 354 damage.",
-      "category": "Ability"
+      "description": "A well aimed arrow that deals 266 damage.",
+      "category": "Ability",
+      "descriptions": [
+        "A well aimed arrow that deals 266 damage.",
+        "A well aimed arrow that deals 273 damage.",
+        "A well aimed arrow that deals 283 damage.",
+        "A well aimed arrow that deals 292 damage.",
+        "A well aimed arrow that deals 300 damage.",
+        "A well aimed arrow that deals 309 damage.",
+        "A well aimed arrow that deals 319 damage.",
+        "A well aimed arrow that deals 327 damage.",
+        "A well aimed arrow that deals 336 damage.",
+        "A well aimed arrow that deals 345 damage.",
+        "A well aimed arrow that deals 353 damage.",
+        "A well aimed arrow that deals 363 damage.",
+        "A well aimed arrow that deals 372 damage.",
+        "A well aimed arrow that deals 380 damage.",
+        "A well aimed arrow that deals 389 damage.",
+        "A well aimed arrow that deals 399 damage."
+      ],
+      "path": "a"
     },
     {
       "id": 9104,
@@ -957,8 +1226,27 @@
       "incant": "1.5s cast",
       "cooldown": "5s cooldown",
       "note": "Requires Scout or Assault Stance",
-      "description": "An attack which deals 241 damage and reduces your target's armor by 618 and reduces their chance to block by 10% for 10 seconds.",
-      "category": "Ability"
+      "description": "An attack which deals 175 damage and reduces your target's armor by 618 and reduces their chance to block by 10% for 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "An attack which deals 175 damage and reduces your target's armor by 618 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 180 damage and reduces your target's armor by 643 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 186 damage and reduces your target's armor by 668 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 192 damage and reduces your target's armor by 693 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 198 damage and reduces your target's armor by 717 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 204 damage and reduces your target's armor by 742 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 210 damage and reduces your target's armor by 767 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 215 damage and reduces your target's armor by 792 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 221 damage and reduces your target's armor by 816 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 227 damage and reduces your target's armor by 841 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 233 damage and reduces your target's armor by 866 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 239 damage and reduces your target's armor by 891 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 245 damage and reduces your target's armor by 915 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 250 damage and reduces your target's armor by 940 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 256 damage and reduces your target's armor by 965 and reduces their chance to block by 10% for 10 seconds.",
+        "An attack which deals 262 damage and reduces your target's armor by 990 and reduces their chance to block by 10% for 10 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 1556,
@@ -969,11 +1257,31 @@
       "minrank": "21",
       "cost": "30 Action Points",
       "range": "100ft range",
-      "incant": "2s cast",
+      "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "Deals 579 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
-      "category": "Ability"
+      "description": "Deals 133 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+      "category": "Ability",
+      "clientId": 9103,
+      "descriptions": [
+        "Deals 133 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 136 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 140 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 146 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 150 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 154 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 159 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 163 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 167 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 172 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 176 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 180 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 186 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 190 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 194 damage to your target and reduces range on their abilities to 75% for the next 3 seconds.",
+        "Deals 199 damage to your target and reduces range on their abilities to 75% for the next 3 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9098,
@@ -987,8 +1295,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Requires Assault Stance",
-      "description": "A Crippling attack that deals 202 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
-      "category": "Ability"
+      "description": "A Crippling attack that deals 150 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+      "category": "Ability",
+      "descriptions": [
+        "A Crippling attack that deals 150 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 155 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 160 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 165 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 170 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 175 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 180 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 185 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 190 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 195 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 200 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 205 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 210 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 215 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 220 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons.",
+        "A Crippling attack that deals 225 damage and disarms your target for 4 seconds, making them unable to use melee or ranged weapons."
+      ],
+      "path": "b"
     },
     {
       "id": 9083,
@@ -1002,8 +1329,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Deals 202 damage to your target.",
-      "category": "Ability"
+      "description": "Deals 150 damage to your target.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 150 damage to your target.",
+        "Deals 155 damage to your target.",
+        "Deals 160 damage to your target.",
+        "Deals 165 damage to your target.",
+        "Deals 170 damage to your target.",
+        "Deals 175 damage to your target.",
+        "Deals 180 damage to your target.",
+        "Deals 185 damage to your target.",
+        "Deals 190 damage to your target.",
+        "Deals 195 damage to your target.",
+        "Deals 200 damage to your target.",
+        "Deals 205 damage to your target.",
+        "Deals 210 damage to your target.",
+        "Deals 215 damage to your target.",
+        "Deals 220 damage to your target.",
+        "Deals 225 damage to your target."
+      ],
+      "path": "b"
     },
     {
       "id": 9091,
@@ -1017,8 +1363,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires Assault or Skirmish Stance",
-      "description": "An Ailment which deals 468 damage over 9 seconds.",
-      "category": "Ability"
+      "description": "An Ailment which deals 366 damage over 9 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "An Ailment which deals 366 damage over 9 seconds.",
+        "An Ailment which deals 378 damage over 9 seconds.",
+        "An Ailment which deals 390 damage over 9 seconds.",
+        "An Ailment which deals 402 damage over 9 seconds.",
+        "An Ailment which deals 414 damage over 9 seconds.",
+        "An Ailment which deals 426 damage over 9 seconds.",
+        "An Ailment which deals 441 damage over 9 seconds.",
+        "An Ailment which deals 450 damage over 9 seconds.",
+        "An Ailment which deals 462 damage over 9 seconds.",
+        "An Ailment which deals 477 damage over 9 seconds.",
+        "An Ailment which deals 489 damage over 9 seconds.",
+        "An Ailment which deals 501 damage over 9 seconds.",
+        "An Ailment which deals 513 damage over 9 seconds.",
+        "An Ailment which deals 525 damage over 9 seconds.",
+        "An Ailment which deals 537 damage over 9 seconds.",
+        "An Ailment which deals 549 damage over 9 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 9107,
@@ -1032,8 +1397,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Assault Stance",
-      "description": "Deals 209 damage to all enemies in an arc in front of you, up to 25 feet away.",
-      "category": "Ability"
+      "description": "Deals 175 damage to all enemies in an arc in front of you, up to 25 feet away.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 175 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 180 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 186 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 192 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 198 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 204 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 210 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 215 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 221 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 227 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 233 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 239 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 245 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 250 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 256 damage to all enemies in an arc in front of you, up to 25 feet away.",
+        "Deals 262 damage to all enemies in an arc in front of you, up to 25 feet away."
+      ],
+      "path": "b"
     },
     {
       "id": 9099,
@@ -1047,8 +1431,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Requires Assault Stance",
-      "description": "A quick strike which deals 127 damage to your target and interrupts any ability that they were building up.",
-      "category": "Ability"
+      "description": "A quick strike which deals 75 damage to your target and interrupts any ability that they were building up.",
+      "category": "Ability",
+      "descriptions": [
+        "A quick strike which deals 75 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 77 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 80 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 82 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 85 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 87 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 90 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 92 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 95 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 97 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 100 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 102 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 105 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 107 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 110 damage to your target and interrupts any ability that they were building up.",
+        "A quick strike which deals 112 damage to your target and interrupts any ability that they were building up."
+      ],
+      "path": "b"
     },
     {
       "id": 9086,
@@ -1057,13 +1460,32 @@
       "type": "Damaging",
       "spec": "Path of Assault",
       "minrank": "4",
-      "cost": "40 Action Points",
+      "cost": "35 Action Points",
       "range": "5ft range",
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Target must be facing away from you<br>Requires Scout or Assault Stance",
-      "description": "Deals 277 damage to your target, and makes monsters hate you less than normal.  Only usable when you are behind the target.If you are Vengeful, then this attack may be used from any position.",
-      "category": "Ability"
+      "description": "Deals 250 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 250 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 258 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 266 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 275 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 283 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 291 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 300 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 308 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 316 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 325 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 333 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 341 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 350 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 358 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 366 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position.",
+        "Deals 375 damage to your target, and makes monsters hate you less than normal. Only usable when you are behind the target.<br>If you are Vengeful, then this attack may be used from any position."
+      ],
+      "path": "b"
     },
     {
       "id": 9087,
@@ -1077,8 +1499,27 @@
       "incant": "1.0s cast",
       "cooldown": "15s cooldown",
       "note": "Requires Scout or Skirmish Stance",
-      "description": "An Ailment which deals 566 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
-      "category": "Ability"
+      "description": "An Ailment which deals 150 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "An Ailment which deals 150 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 155 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 160 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 165 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 170 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 175 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 180 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 185 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 190 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 195 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 200 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 205 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 210 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 215 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 220 damage and snares your target, reducing their run speed by 40% for 10 seconds.",
+        "An Ailment which deals 225 damage and snares your target, reducing their run speed by 40% for 10 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9093,
@@ -1092,8 +1533,27 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "Requires Assault or Skirmish Stance",
-      "description": "Deals 216 damage to your target. This ability will continue to build up even if you move.",
-      "category": "Ability"
+      "description": "Deals 150 damage to your target. This ability will continue to build up even if you move.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 150 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 155 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 160 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 165 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 170 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 175 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 180 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 185 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 190 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 195 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 200 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 205 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 210 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 215 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 220 damage to your target. This ability will continue to build up even if you move.",
+        "Deals 225 damage to your target. This ability will continue to build up even if you move."
+      ],
+      "path": "c"
     },
     {
       "id": 9100,
@@ -1107,8 +1567,27 @@
       "incant": "2s cast",
       "cooldown": "No cooldown",
       "note": "Requires Skirmish Stance",
-      "description": "A piercing arrow which deals 285 damage to all enemies in front of you, up to 65 feet away.  This ability will continue to build up even if you move.",
-      "category": "Ability"
+      "description": "A piercing arrow which deals 232 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+      "category": "Ability",
+      "descriptions": [
+        "A piercing arrow which deals 232 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 239 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 247 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 255 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 263 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 271 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 279 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 285 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 293 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 301 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 309 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 317 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 325 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 332 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 340 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
+        "A piercing arrow which deals 348 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move."
+      ],
+      "path": "c"
     },
     {
       "id": 9110,
@@ -1122,8 +1601,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Skirmish Stance<br>Target must be facing away from you",
-      "description": "Deals 636 damage to your target.  This ability will continue to build up even if you move.  Only usable from behind the target.<br> The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
-      "category": "Ability"
+      "description": "Deals 250 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 250 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 258 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 266 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 275 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 283 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 291 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 300 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 308 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 316 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 325 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 333 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 341 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 350 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 358 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 366 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target.",
+        "Deals 375 damage to your target. This ability will continue to build up even if you move. Only usable from behind the target.<br>The critical chance of the ability is increased by the percentage of life lost on the enemy target."
+      ],
+      "path": "c"
     },
     {
       "id": 9084,
@@ -1137,11 +1635,30 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "An Ailment which deals 760 damage to your target over 15 seconds.",
-      "category": "Ability"
+      "description": "An Ailment which deals 560 damage to your target over 15 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "An Ailment which deals 560 damage to your target over 15 seconds.",
+        "An Ailment which deals 580 damage to your target over 15 seconds.",
+        "An Ailment which deals 595 damage to your target over 15 seconds.",
+        "An Ailment which deals 615 damage to your target over 15 seconds.",
+        "An Ailment which deals 635 damage to your target over 15 seconds.",
+        "An Ailment which deals 650 damage to your target over 15 seconds.",
+        "An Ailment which deals 675 damage to your target over 15 seconds.",
+        "An Ailment which deals 690 damage to your target over 15 seconds.",
+        "An Ailment which deals 710 damage to your target over 15 seconds.",
+        "An Ailment which deals 730 damage to your target over 15 seconds.",
+        "An Ailment which deals 745 damage to your target over 15 seconds.",
+        "An Ailment which deals 765 damage to your target over 15 seconds.",
+        "An Ailment which deals 785 damage to your target over 15 seconds.",
+        "An Ailment which deals 805 damage to your target over 15 seconds.",
+        "An Ailment which deals 820 damage to your target over 15 seconds.",
+        "An Ailment which deals 840 damage to your target over 15 seconds."
+      ],
+      "path": "c"
     },
-	{
-	  "id": 15102,
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1152,11 +1669,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1168,10 +1685,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1183,10 +1700,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1198,10 +1715,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1212,11 +1729,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1228,10 +1745,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1243,10 +1760,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1257,11 +1774,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1273,10 +1790,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1287,11 +1804,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1303,10 +1820,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1318,10 +1835,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1333,10 +1850,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1348,10 +1865,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1362,11 +1879,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1378,10 +1895,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1392,11 +1909,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1408,10 +1925,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1423,10 +1940,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1438,10 +1955,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1453,10 +1970,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1467,11 +1984,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1483,10 +2000,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1498,10 +2015,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1513,10 +2030,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1528,10 +2045,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1542,10 +2059,10 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
       "id": 14408,
       "image": "new/23406",
       "name": "Diminish War Engine",
@@ -1590,8 +2107,8 @@
       "description": "Siege Targetted buff. Increases damage done by that siege engine by 2% for 10 seconds.",
       "category": "Ability"
     },
-	{
-	  "id": 649,
+    {
+      "id": 649,
       "image": "new/23166",
       "name": "Unshakable Focus",
       "type": "Buff",
@@ -1603,10 +2120,10 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "A cold unyielding focus causes all your attacks to deal 100% more damage for 7 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 9138,
+      "category": "Ability"
+    },
+    {
+      "id": 9138,
       "image": "new/13335",
       "name": "Outrider Patrol",
       "type": "Damaging",
@@ -1617,8 +2134,8 @@
       "incant": "Instant Cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Arrows strike the ground at a spot you select, dealing 1200 damage to all enemies within 20 feet of that spot.",
-      "category": "Ability"	  
-	}
+      "description": "Arrows strike the ground at a spot you select, dealing 1,200 damage to all enemies within 20 feet of that spot.",
+      "category": "Ability"
+    }
   ]
 }

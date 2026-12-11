@@ -1,6 +1,8 @@
+import { shallowEqual, useSelector } from 'react-redux';
 import css from '../css/components/PopoverAbility.module.css';
 
-import { Ability } from '../helpers/abilities';
+import { Ability, abilityDescription } from '../helpers/abilities';
+import { State } from '../reducers';
 
 const renderNote = (note: string) => {
   if (note) {
@@ -18,6 +20,15 @@ const PopoverAbility = ({
   data: Ability;
   imgSrc: string;
 }) => {
+  const pathMeters = useSelector(
+    (state: State) => ({
+      a: state.pathMeterA,
+      b: state.pathMeterB,
+      c: state.pathMeterC,
+    }),
+    shallowEqual,
+  );
+  const description = abilityDescription(data, pathMeters);
   return (
     <div>
       <img alt={data.name} src={imgSrc} className={css.image} />
@@ -44,7 +55,7 @@ const PopoverAbility = ({
       {renderNote(data.note)}
       <p
         className={css.description}
-        dangerouslySetInnerHTML={{ __html: data.description }}
+        dangerouslySetInnerHTML={{ __html: description }}
       />
     </div>
   );

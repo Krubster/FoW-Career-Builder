@@ -32,38 +32,38 @@
     9003,
     505,
     9057,
-	9044,
-	9049,
-	14418,
-	14419,
-	14420,
-	15100,
-	15101,
-	15102,
-	15115,
-	15116,
-	15117,
-	15124,
-	15125,
-	15126,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    9044,
+    9049,
+    14418,
+    14419,
+    14420,
+    15100,
+    15101,
+    15102,
+    15115,
+    15116,
+    15117,
+    15124,
+    15125,
+    15126,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -161,7 +161,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Roots up to 4 enemies within 30 feet of you, making them unable to move for 10 seconds. Root has a 50% chance to break whenever hit.",
+      "description": "Roots up to 4 enemies within 30 feet of you, making them unable to move for 5 seconds. Root has a 50% chance to break whenever hit.",
       "category": "Ability"
     },
     {
@@ -191,7 +191,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You become protected by a magical shell for a few moments which will strike back at any attacker for 600 damage and absorb up to 3600 damage for up to 10 seconds.",
+      "description": "You become protected by a magical shell for a few moments which will strike back at any attacker for 600 damage and absorb up to 3,600 damage for up to 10 seconds.",
       "category": "Morale"
     },
     {
@@ -207,7 +207,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "When Blade Enchants trigger they will now restore 270 health over 10 seconds to your group members within 100 feet of you.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "When Blade Enchants trigger they will now restore 270 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 275 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 285 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 295 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 305 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 310 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 320 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 330 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 340 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 350 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 355 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 365 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 375 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 385 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 395 health over 10 seconds to your group members within 100 feet of you.",
+        "When Blade Enchants trigger they will now restore 405 health over 10 seconds to your group members within 100 feet of you."
+      ],
+      "path": "c"
     },
     {
       "id": 818,
@@ -251,7 +270,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Both you and your target are held tightly in place for 10 seconds, and neither one of you can move.<BR>This effect cannot be dispelled or broken.",
+      "description": "Both you and your target are held tightly in place for 10 seconds, and neither one of you can move.<br>This effect can not be dispelled or broken.",
       "category": "Morale"
     },
     {
@@ -266,7 +285,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A powerful melee attack that reduces armor by 1056 and deals 900 damage over 15 seconds",
+      "description": "A powerful melee attack that reduces armor by 1,056 and deals 900 damage over 15 seconds",
       "category": "Morale"
     },
     {
@@ -311,7 +330,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Ensorcelled Blow will now cause an additional 365 Spirit damage over 5 seconds.",
+      "description": "Ensorcelled Blow will now cause an additional 300 Spirit damage over 5 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -326,7 +345,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -356,7 +375,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Only usable on other players",
-      "description": "You defend one of your groupmates and try to take attacks meant for them.  As long as you are within 30 feet of them, any damage that they suffer will be split evenly between the two of you, and 35% of all hate that they cause will be redirected to you.",
+      "description": "You defend one of your groupmates and try to take attacks meant for them. As long as you are within 30 feet of them, any damage that they suffer will be split evenly between the two of you, and 35% of all hate that they cause will be redirected to you.",
       "category": "Ability"
     },
     {
@@ -386,7 +405,7 @@
       "incant": "12s cast",
       "cooldown": "No cooldown",
       "note": "Requires Shield",
-      "description": "You focus your defenses against enemy fire, increasing your chances to dodge and disrupt by 45% for 12 seconds.  You will also defend all allies behind you, up to 50 feet away, increasing their chances to dodge and disrupt by 15% as long as they remain at your back.  Allies may have this effect stacked on them up to 3 times.<BR>This effect will end if you break your concentration, or run out of action points.",
+      "description": "You focus your defenses against enemy fire, increasing your chances to dodge and disrupt by 45% for 12 seconds. You will also defend all allies behind you, up to 50 feet away, increasing their chances to dodge and disrupt by 15% as long as they remain at your back. Allies may have this effect stacked on them up to 3 times.<br>This effect will end if you break your concentration, or run out of action points.",
       "category": "Ability"
     },
     {
@@ -521,7 +540,7 @@
       "incant": "3.0s cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Repeatedly attack all enemies in a line in front of you, inflicting 300 damage every second  for 3 seconds, up to 65 feet away.",
+      "description": "Repeatedly attack all enemies in a line in front of you, inflicting 300 damage every second for 3 seconds, up to 65 feet away.",
       "category": "Morale"
     },
     {
@@ -551,7 +570,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Target must have an Enchantment",
-      "description": "A shattering attack that removes one Enchantment from your enemy and deals 119 damage.",
+      "description": "A shattering attack that removes one Enchantment from your enemy and do 75 damage.",
       "category": "Ability"
     },
     {
@@ -581,7 +600,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "With a graceful sweep, you quickly change your stance and prepare for battle.<BR><BR>   No Balance:  You gain Improved Balance.<BR>   Improved Balance:  You gain Perfect Balance.<BR>   Perfect Balance:  You gain Improved Balance.",
+      "description": "With a graceful sweep, you quickly change your stance and prepare for battle.<br><br> No Balance: You gain Improved Balance.<br> Improved Balance: You gain Perfect Balance.<br> Perfect Balance: You gain Improved Balance.",
       "category": "Ability"
     },
     {
@@ -596,7 +615,7 @@
       "incant": "Instant cast",
       "cooldown": "15s cooldown",
       "note": "",
-      "description": "You enrage your opponent, interrupting any currently building abilities and making monsters hate you more. While taunted your opponent will take 30% more damage from your attacks. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
+      "description": "You enrage your opponent, interrupting any currently building abilities and forcing monsters to attack you. While taunted your opponent will take 30% more damage from your attacks. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
       "category": "Ability"
     },
     {
@@ -611,7 +630,7 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A basic throwing attack that inflicts 97 damage. Has a chance to deal 696 damage to a severely wounded target if you are behind them.",
+      "description": "A basic throwing attack that inflicts 75 damage. Has a chance to deal 674 damage to a severely wounded target if you are behind them.",
       "category": "Ability"
     },
     {
@@ -641,7 +660,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You magically leap through the air towards your target.  When you land, all enemies around you will become snared for 10 seconds, reducing their run speed by 60%.",
+      "description": "You magically leap through the air towards your target. When you land, all enemies around you will become snared for 10 seconds, reducing their run speed by 60%.",
       "category": "Morale"
     },
     {
@@ -656,8 +675,27 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Quick Incision will now inflict an additional 448 damage over 10 seconds.",
-      "category": "CareerTactic"
+      "description": "Quick Incision will now inflict an additional 360 damage over 10 seconds.",
+      "category": "CareerTactic",
+      "descriptions": [
+        "Quick Incision will now inflict an additional 360 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 368 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 380 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 396 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 404 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 416 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 432 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 440 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 452 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 468 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 476 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 488 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 504 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 512 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 524 damage over 10 seconds.",
+        "Quick Incision will now inflict an additional 540 damage over 10 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9014,
@@ -671,8 +709,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Leads to Improved Balance",
-      "description": "A targeted strike that saps the energy from your target dealing 119 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
-      "category": "Ability"
+      "description": "A targeted strike that saps the energy from your target dealing 75 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A targeted strike that saps the energy from your target dealing 75 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 77 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 80 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 82 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 85 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 87 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 90 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 92 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 95 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 97 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 100 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 102 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 105 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 107 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 110 damage and reducing your opponent's AP by 10 every second for 5 seconds.",
+        "A targeted strike that saps the energy from your target dealing 112 damage and reducing your opponent's AP by 10 every second for 5 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9062,
@@ -701,8 +758,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires Improved Balance<br>Leads to Perfect Balance<br>Requires Great Weapon",
-      "description": "A broad slash that hits all opponents in front of you for 125 damage, as well as increasing hate from monsters.",
-      "category": "Ability"
+      "description": "A broad slash that hits all opponents in front of you for 100 damage, as well as increasing hate from monsters.",
+      "category": "Ability",
+      "descriptions": [
+        "A broad slash that hits all opponents in front of you for 100 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 103 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 106 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 110 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 113 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 116 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 120 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 123 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 126 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 130 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 133 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 136 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 140 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 143 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 146 damage, as well as increasing hate from monsters.",
+        "A broad slash that hits all opponents in front of you for 150 damage, as well as increasing hate from monsters."
+      ],
+      "path": "a"
     },
     {
       "id": 9063,
@@ -731,8 +807,27 @@
       "incant": "3.0s cast",
       "cooldown": "8s cooldown",
       "note": "Requires Perfect Balance<br>Leads to Normal Balance<br>Requires Great Weapon",
-      "description": "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 190 Spirit damage with each hit.",
-      "category": "Ability"
+      "description": "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 168 Spirit damage with each hit.",
+      "category": "Ability",
+      "descriptions": [
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 168 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 174 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 180 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 185 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 191 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 196 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 202 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 207 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 213 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 219 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 225 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 230 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 236 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 241 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 247 Spirit damage with each hit.",
+        "You focus on your target, slashing repeatedly for up to 3 seconds, striking them up to five times and dealing 252 Spirit damage with each hit."
+      ],
+      "path": "a"
     },
     {
       "id": 9074,
@@ -747,7 +842,26 @@
       "cooldown": "60s cooldown",
       "note": "Requires Great Weapon",
       "description": "A spinning attack that inflicts 800 damage to all enemies within 30 feet and then knocks them away.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "A spinning attack that inflicts 800 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 824 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 852 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 880 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 904 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 932 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 960 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 984 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 1,012 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 1,040 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 1,064 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 1,092 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 1,120 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 1,144 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 1,172 damage to all enemies within 30 feet and then knocks them away.",
+        "A spinning attack that inflicts 1,200 damage to all enemies within 30 feet and then knocks them away."
+      ],
+      "path": "a"
     },
     {
       "id": 9064,
@@ -776,8 +890,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Requires Block, Disrupt, Dodge, or Parry",
-      "description": "Redirects the force of a blocked blow into a devastating attack dealing 169 damage and generating a large amount of additional hate from monsters.",
-      "category": "Ability"
+      "description": "Redirects the force of a blocked blow into a devastating attack dealing 125 damage and generating a large amount of additional hate from monsters.",
+      "category": "Ability",
+      "descriptions": [
+        "Redirects the force of a blocked blow into a devastating attack dealing 125 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 129 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 133 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 137 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 141 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 145 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 150 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 154 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 158 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 162 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 166 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 170 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 175 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 179 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 183 damage and generating a large amount of additional hate from monsters.",
+        "Redirects the force of a blocked blow into a devastating attack dealing 187 damage and generating a large amount of additional hate from monsters."
+      ],
+      "path": "b"
     },
     {
       "id": 9069,
@@ -792,7 +925,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 400 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 400 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 412 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 425 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 440 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 452 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 465 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 480 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 492 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 505 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 520 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 532 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 545 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 560 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 572 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 585 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds.",
+        "On a successful Block, Parry, Dodge or Disrupt you will absorb up to 600 damage over the next 10 seconds. This effect will not trigger more than once every 3 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 9027,
@@ -806,8 +958,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Improved Balance<br>Leads to Perfect Balance<br>Requires Shield",
-      "description": "A calculated shield maneuver that inflicts 144 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 618 points.",
-      "category": "Ability"
+      "description": "A calculated shield maneuver that inflicts 100 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 618 points.",
+      "category": "Ability",
+      "descriptions": [
+        "A calculated shield maneuver that inflicts 100 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 618 points.",
+        "A calculated shield maneuver that inflicts 103 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 643 points.",
+        "A calculated shield maneuver that inflicts 106 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 668 points.",
+        "A calculated shield maneuver that inflicts 110 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 693 points.",
+        "A calculated shield maneuver that inflicts 113 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 717 points.",
+        "A calculated shield maneuver that inflicts 116 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 742 points.",
+        "A calculated shield maneuver that inflicts 120 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 767 points.",
+        "A calculated shield maneuver that inflicts 123 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 792 points.",
+        "A calculated shield maneuver that inflicts 126 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 816 points.",
+        "A calculated shield maneuver that inflicts 130 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 841 points.",
+        "A calculated shield maneuver that inflicts 133 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 866 points.",
+        "A calculated shield maneuver that inflicts 136 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 891 points.",
+        "A calculated shield maneuver that inflicts 140 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 915 points.",
+        "A calculated shield maneuver that inflicts 143 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 940 points.",
+        "A calculated shield maneuver that inflicts 146 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 965 points.",
+        "A calculated shield maneuver that inflicts 150 damage and interrupts any spells being cast. Additionally, for the next 20 seconds, your block rate is increased by 5% and your armor will be increased by 990 points."
+      ],
+      "path": "b"
     },
     {
       "id": 9075,
@@ -821,8 +992,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "Requires Shield",
-      "description": "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3000 damage.",
-      "category": "Morale"
+      "description": "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,000 damage.",
+      "category": "Morale",
+      "descriptions": [
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,000 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,090 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,195 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,300 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,390 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,495 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,600 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,690 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,795 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,900 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 3,990 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 4,095 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 4,200 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 4,290 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 4,395 damage.",
+        "Everyone in your group regains 200 action points and is protected by a magical barrier for 10 seconds which will absorb up to 4,500 damage."
+      ],
+      "path": "b"
     },
     {
       "id": 9070,
@@ -852,7 +1042,26 @@
       "cooldown": "10s cooldown",
       "note": "Leads to Improved Balance",
       "description": "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 550 damage for up to 5 seconds.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 550 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 567 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 585 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 605 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 622 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 640 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 660 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 677 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 695 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 715 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 732 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 750 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 770 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 787 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 805 damage for up to 5 seconds.",
+        "You call upon the magic in your blade to form a barrier to protect you, absorbing up to 825 damage for up to 5 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9028,
@@ -866,8 +1075,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Requires Perfect Balance<br>Leads to Normal Balance",
-      "description": "You launch two powerful blows dealing a total of 262 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
-      "category": "Ability"
+      "description": "You launch two powerful blows dealing a total of 174 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+      "category": "Ability",
+      "descriptions": [
+        "You launch two powerful blows dealing a total of 174 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 180 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 186 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 192 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 198 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 204 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 210 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 214 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 220 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 226 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 232 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 238 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 244 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 250 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 256 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects.",
+        "You launch two powerful blows dealing a total of 262 Spirit damage and knocking your opponent down for 3 seconds. Your group members within 100 feet become Unstoppable for 4 seconds, granting immunity to all Stun, Knockdown, Disarm, or Silence effects."
+      ],
+      "path": "b"
     },
     {
       "id": 2884,
@@ -882,7 +1110,27 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 88 health over 3 seconds.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "clientId": 9067,
+      "descriptions": [
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 88 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 92 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 96 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 96 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 100 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 104 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 108 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 108 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 112 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 116 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 120 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 120 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 124 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 128 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 132 health over 3 seconds.",
+        "Path of Hoeth abilities will place an effect on your target for 10 seconds. During this time, any allies who strike the target will recover 132 health over 3 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9030,
@@ -896,8 +1144,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Requires Perfect Balance<br>Leads to Normal Balance",
-      "description": "You release two swift blows that deal 109 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
-      "category": "Ability"
+      "description": "You release two swift blows that deal 87 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You release two swift blows that deal 87 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 90 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 93 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 96 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 99 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 102 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 105 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 107 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 110 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 113 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 116 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 119 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 122 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 125 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 128 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds.",
+        "You release two swift blows that deal 131 Spirit damage each, interrupting any building attack and will Silence your target for 4 seconds. The winds then aid group members within 100 feet for the next 10 seconds by decreasing the cooldown of abilities used by 5 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9076,
@@ -911,8 +1178,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "All enemies within 30 feet suffer 1200 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
-      "category": "Morale"
+      "description": "All enemies within 30 feet suffer 1,200 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+      "category": "Morale",
+      "descriptions": [
+        "All enemies within 30 feet suffer 1,200 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,235 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,275 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,320 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,355 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,395 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,440 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,475 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,515 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,560 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,595 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,635 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,680 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,715 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,755 Spiritual damage over 12 seconds, and will steadily lose 28 Morale.",
+        "All enemies within 30 feet suffer 1,800 Spiritual damage over 12 seconds, and will steadily lose 28 Morale."
+      ],
+      "path": "c"
     },
     {
       "id": 9021,
@@ -927,7 +1213,26 @@
       "cooldown": "No cooldown",
       "note": "Requires Great Weapon",
       "description": "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 100 Spirit damage.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 100 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 103 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 106 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 110 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 113 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 116 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 120 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 123 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 126 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 130 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 133 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 136 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 140 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 143 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 146 Spirit damage.",
+        "You spin your greatsword with astounding speed forming a wall of steel between you and your opponent. Increasing your chance to Dodge, Disrupt and Parry attacks by 50% and whenever you defend against attack you will reflect back 150 Spirit damage."
+      ],
+      "path": "a"
     },
     {
       "id": 9004,
@@ -941,8 +1246,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires Improved Balance<br>Leads to Perfect Balance",
-      "description": "A rapid slash to your opponents legs that deals 119 damage and snares them by 40% for 10 seconds.",
-      "category": "Ability"
+      "description": "A rapid slash to your opponents legs that deals 75 damage and snares them by 40% for 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A rapid slash to your opponents legs that deals 75 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 77 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 80 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 82 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 85 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 87 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 90 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 92 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 95 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 97 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 100 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 102 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 105 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 107 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 110 damage and snares them by 40% for 10 seconds.",
+        "A rapid slash to your opponents legs that deals 112 damage and snares them by 40% for 10 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9009,
@@ -956,8 +1280,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 75 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.You may only have 1 Blade Enchantment active at a time.",
-      "category": "Ability"
+      "description": "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 75 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 75 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 78 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 81 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 84 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 87 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 90 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 93 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 96 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 99 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 102 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 105 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 108 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 111 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 114 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 117 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of nature. All your melee attacks gain a 25% chance to randomly steal 120 stat points from targets within 30 feet of you for 10 seconds. During this time, both you and groupmates within 100 feet will benefit from the stolen stats.<br><br>You may only have 1 Blade Enchantment active at a time."
+      ],
+      "path": "a"
     },
     {
       "id": 9031,
@@ -971,8 +1314,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Leads to Improved Balance",
-      "description": "A fierce attack that deals 144 damage and cannot be Blocked or Parried.",
-      "category": "Ability"
+      "description": "A fierce attack that deals 100 damage and cannot be Blocked or Parried.",
+      "category": "Ability",
+      "descriptions": [
+        "A fierce attack that deals 100 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 103 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 106 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 110 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 113 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 116 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 120 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 123 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 126 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 130 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 133 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 136 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 140 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 143 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 146 damage and cannot be Blocked or Parried.",
+        "A fierce attack that deals 150 damage and cannot be Blocked or Parried."
+      ],
+      "path": "a"
     },
     {
       "id": 9022,
@@ -986,8 +1348,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires Perfect Balance<br>Leads to Normal Balance",
-      "description": "A powerful slash that deals 144 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 75 Spirit damage.",
-      "category": "Ability"
+      "description": "A powerful slash that deals 100 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 75 Spirit damage.",
+      "category": "Ability",
+      "descriptions": [
+        "A powerful slash that deals 100 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 75 Spirit damage.",
+        "A powerful slash that deals 103 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 77 Spirit damage.",
+        "A powerful slash that deals 106 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 80 Spirit damage.",
+        "A powerful slash that deals 110 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 82 Spirit damage.",
+        "A powerful slash that deals 113 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 85 Spirit damage.",
+        "A powerful slash that deals 116 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 87 Spirit damage.",
+        "A powerful slash that deals 120 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 90 Spirit damage.",
+        "A powerful slash that deals 123 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 92 Spirit damage.",
+        "A powerful slash that deals 126 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 95 Spirit damage.",
+        "A powerful slash that deals 130 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 97 Spirit damage.",
+        "A powerful slash that deals 133 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 100 Spirit damage.",
+        "A powerful slash that deals 136 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 102 Spirit damage.",
+        "A powerful slash that deals 140 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 105 Spirit damage.",
+        "A powerful slash that deals 143 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 107 Spirit damage.",
+        "A powerful slash that deals 146 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 110 Spirit damage.",
+        "A powerful slash that deals 150 Spirit damage. For the next 10 seconds, each time the target is critically hit, they take an additional 112 Spirit damage."
+      ],
+      "path": "a"
     },
     {
       "id": 9020,
@@ -1001,8 +1382,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 325 damage over 10 seconds.<br>You may only have 1 Blade Enchantment active at a time.",
-      "category": "Ability"
+      "description": "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 325 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 325 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 335 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 345 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 357 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 367 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 378 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 390 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 400 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 410 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 422 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 432 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 443 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 455 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 465 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 475 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirits of the dead. All your melee attacks have a 25% chance to activate a shield that absorbs up to 487 damage over 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time."
+      ],
+      "path": "b"
     },
     {
       "id": 9011,
@@ -1016,8 +1416,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Requires Improved Balance<br>Leads to Perfect Balance",
-      "description": "An overpowering strike that deals 169 damage and decreases your opponent's morale by 100.",
-      "category": "Ability"
+      "description": "An overpowering strike that deals 125 damage and decreases your opponent's morale by 100.",
+      "category": "Ability",
+      "descriptions": [
+        "An overpowering strike that deals 125 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 129 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 133 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 137 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 141 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 145 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 150 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 154 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 158 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 162 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 166 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 170 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 175 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 179 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 183 damage and decreases your opponent's morale by 100.",
+        "An overpowering strike that deals 187 damage and decreases your opponent's morale by 100."
+      ],
+      "path": "b"
     },
     {
       "id": 9002,
@@ -1031,8 +1450,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Leads to Improved Balance",
-      "description": "A swift attack that deals 72 damage and Cripples for an additional 135 damage over 5 seconds. Monsters struck with this technique will hate you more.",
-      "category": "Ability"
+      "description": "A swift attack that deals 50 damage and Cripples for an additional 100 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+      "category": "Ability",
+      "descriptions": [
+        "A swift attack that deals 50 damage and Cripples for an additional 100 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 51 damage and Cripples for an additional 100 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 53 damage and Cripples for an additional 105 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 55 damage and Cripples for an additional 110 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 56 damage and Cripples for an additional 110 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 58 damage and Cripples for an additional 115 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 60 damage and Cripples for an additional 120 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 61 damage and Cripples for an additional 120 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 63 damage and Cripples for an additional 125 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 65 damage and Cripples for an additional 130 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 66 damage and Cripples for an additional 130 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 68 damage and Cripples for an additional 135 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 70 damage and Cripples for an additional 140 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 71 damage and Cripples for an additional 140 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 73 damage and Cripples for an additional 145 damage over 5 seconds. Monsters struck with this technique will hate you more.",
+        "A swift attack that deals 75 damage and Cripples for an additional 150 damage over 5 seconds. Monsters struck with this technique will hate you more."
+      ],
+      "path": "b"
     },
     {
       "id": 9007,
@@ -1046,8 +1484,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires Improved Balance<br>Leads to Perfect Balance",
-      "description": "A guarded strike that deals 144 damage and improves your chance to parry by 25% for 5 seconds.",
-      "category": "Ability"
+      "description": "A guarded strike that deals 100 damage and improves your chance to parry by 25% for 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A guarded strike that deals 100 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 103 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 106 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 110 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 113 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 116 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 120 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 123 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 126 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 130 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 133 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 136 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 140 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 143 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 146 damage and improves your chance to parry by 25% for 5 seconds.",
+        "A guarded strike that deals 150 damage and improves your chance to parry by 25% for 5 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 9006,
@@ -1061,8 +1518,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires Perfect Balance<br>Leads to Normal Balance",
-      "description": "You release two rending blows that deal 97 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
-      "category": "Ability"
+      "description": "You release two rending blows that deal 75 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+      "category": "Ability",
+      "descriptions": [
+        "You release two rending blows that deal 75 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 77 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 80 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 82 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 85 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 87 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 90 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 92 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 95 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 97 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 100 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 102 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 105 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 107 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 110 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%.",
+        "You release two rending blows that deal 112 Spirit damage each, crippling your target for 4 seconds, reducing the damage they deal with every attack to 80%."
+      ],
+      "path": "b"
     },
     {
       "id": 9017,
@@ -1076,8 +1552,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires Improved Balance<br>Leads to Perfect Balance",
-      "description": "The magic from your blade is released in a staggering explosion that deals 120 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 236 for 20 seconds.",
-      "category": "Ability"
+      "description": "The magic from your blade is released in a staggering explosion that deals 100 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 236 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "The magic from your blade is released in a staggering explosion that deals 100 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 236 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 103 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 245 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 106 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 255 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 110 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 264 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 113 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 274 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 116 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 283 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 120 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 292 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 123 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 302 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 126 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 311 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 130 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 321 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 133 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 330 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 136 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 340 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 140 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 349 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 143 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 359 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 146 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 368 for 20 seconds.",
+        "The magic from your blade is released in a staggering explosion that deals 150 damage to all opponents within 30 feet. In addition your opponent's Spiritual resistance will be reduced by 378 for 20 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9015,
@@ -1091,8 +1586,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 157 for  10 seconds.You may only have 1 Blade Enchantment active at a time.",
-      "category": "Ability"
+      "description": "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 157 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+      "category": "Ability",
+      "descriptions": [
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 157 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 163 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 170 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 176 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 182 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 189 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 195 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 201 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 207 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 214 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 220 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 226 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 233 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 239 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 245 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time.",
+        "You enchant your blade with the spirit of the heavens. All your melee attacks gain a 25% chance to reduce all of your target's resistances by 252 for 10 seconds.<br><br>You may only have 1 Blade Enchantment active at a time."
+      ],
+      "path": "c"
     },
     {
       "id": 9012,
@@ -1106,8 +1620,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Requires Perfect Balance<br>Leads to Normal Balance",
-      "description": "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 70 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
-      "category": "Ability"
+      "description": "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 50 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+      "category": "Ability",
+      "descriptions": [
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 50 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 51 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 53 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 55 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 56 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 58 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 60 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 61 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 63 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 65 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 66 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 68 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 70 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 71 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 73 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters.",
+        "You execute a quick spin, rending the air around you and producing a magical shockwave that which deals 75 Spirit damage to all opponents within 30 feet of you, knocking back enemy players and knocking down monsters."
+      ],
+      "path": "c"
     },
     {
       "id": 9010,
@@ -1121,8 +1654,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Leads to Improved Balance",
-      "description": "A quick precision slash that calls out the enchantment in your blade dealing 119 Spirit damage.",
-      "category": "Ability"
+      "description": "A quick precision slash that calls out the enchantment in your blade dealing 75 Spirit damage.",
+      "category": "Ability",
+      "descriptions": [
+        "A quick precision slash that calls out the enchantment in your blade dealing 75 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 77 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 80 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 82 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 85 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 87 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 90 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 92 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 95 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 97 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 100 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 102 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 105 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 107 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 110 Spirit damage.",
+        "A quick precision slash that calls out the enchantment in your blade dealing 112 Spirit damage."
+      ],
+      "path": "c"
     },
     {
       "id": 9019,
@@ -1136,11 +1688,30 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Requires Perfect Balance<br>Leads to Normal Balance",
-      "description": "When your blade hits your opponent it releases a blinding flash of light that deals 219 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
-      "category": "Ability"
+      "description": "When your blade hits your opponent it releases a blinding flash of light that deals 175 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+      "category": "Ability",
+      "descriptions": [
+        "When your blade hits your opponent it releases a blinding flash of light that deals 175 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 180 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 186 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 192 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 198 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 204 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 210 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 215 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 221 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 227 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 233 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 239 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 245 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 250 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 256 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%.",
+        "When your blade hits your opponent it releases a blinding flash of light that deals 262 Spirit damage, and disorients your target for 5 seconds, increasing their build times by 50%."
+      ],
+      "path": "c"
     },
-	{
-	  "id": 15102,
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1151,11 +1722,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1167,10 +1738,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1182,10 +1753,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1197,10 +1768,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1211,11 +1782,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1227,10 +1798,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1242,10 +1813,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1256,11 +1827,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1272,10 +1843,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1286,11 +1857,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1302,10 +1873,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1317,10 +1888,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1332,10 +1903,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1347,10 +1918,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1361,11 +1932,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1377,10 +1948,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1391,11 +1962,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1407,10 +1978,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1422,10 +1993,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1437,10 +2008,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1452,10 +2023,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1466,11 +2037,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1482,10 +2053,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1497,10 +2068,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1512,10 +2083,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1527,10 +2098,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1541,11 +2112,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 14419,
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 14419,
       "image": "new/23413",
       "name": "Modify War Engine",
       "type": "Buff",
@@ -1556,11 +2127,11 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "You shield the Ram absorbing 1500 damage over the next 30 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14420,
+      "description": "You shield the Ram absorbing 1,500 damage over the next 30 seconds.",
+      "category": "Ability"
+    },
+    {
+      "id": 14420,
       "image": "new/23402",
       "name": "Bulwark",
       "type": "Healing",
@@ -1572,10 +2143,10 @@
       "cooldown": "5m cooldown",
       "note": "Only usable on Doors",
       "description": "Repairs a friendly keep door for 5% of it's total health over 15 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14418,
+      "category": "Ability"
+    },
+    {
+      "id": 14418,
       "image": "new/23405",
       "name": "Deflect Oil",
       "type": "Buff",
@@ -1587,10 +2158,10 @@
       "cooldown": "30s cooldown",
       "note": "",
       "description": "10% reduction in damage taken by Oil siege engines. You will also protect two other group mates within 30 feet. Only one effect of this type may be on a player at a time.",
-      "category": "Ability"	  
-	},		
-	{
-	  "id": 9044,
+      "category": "Ability"
+    },
+    {
+      "id": 9044,
       "image": "new/22709",
       "name": "Dampening Talon",
       "type": "Buff",
@@ -1602,10 +2173,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Dragon's Talon will now reduce the target's Block and Parry chance by 10% for 5 seconds.",
-      "category": "CareerTactic"	  
-	},	
-	{
-	  "id": 9049,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 9049,
       "image": "new/22708",
       "name": "Forceful Shock",
       "type": "Buff",
@@ -1617,10 +2188,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Blurring Shock now knocks back players and knocks down monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 9033,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 9033,
       "image": "new/13390",
       "name": "Aethyric Armor",
       "type": "Enchantment",
@@ -1632,7 +2203,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "The power coursing through your blade is extended to your armor, increasing it by 412 and increasing your Disrupt chance by 5%.",
-      "category": "Ability"	  
-	}
+      "category": "Ability",
+      "descriptions": [
+        "The power coursing through your blade is extended to your armor, increasing it by 412 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 429 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 445 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 462 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 478 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 495 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 511 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 528 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 544 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 561 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 577 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 594 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 610 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 627 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 643 and increasing your Disrupt chance by 5%.",
+        "The power coursing through your blade is extended to your armor, increasing it by 660 and increasing your Disrupt chance by 5%."
+      ],
+      "path": "c"
+    }
   ]
 }

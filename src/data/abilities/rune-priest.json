@@ -36,33 +36,33 @@
     1628,
     1626,
     1629,
-	15100,
-	15101,
-	15102,
-	15115,
-	15116,
-	15117,
-	15124,
-	15125,
-	15126,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    15100,
+    15101,
+    15102,
+    15115,
+    15116,
+    15117,
+    15124,
+    15125,
+    15126,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -146,7 +146,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Resurrects all groupmates within 30 feet. Anyone who is brought back from the dead will also be healed for 500 over 9 seconds, and they will deal 20% more damage for 10 seconds.",
+      "description": "Resurrects all groupmates within 30 feet. Anyone who is brought back from the dead will also be healed for 160 over 9 seconds, and they will deal 20% more damage for 10 seconds.",
       "category": "Morale"
     },
     {
@@ -206,7 +206,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Rune of Cleansing will now heal the defensive target for 399 over 9 seconds if an effect was successfully removed.",
+      "description": "Rune of Cleansing will now heal the defensive target for 336 over 9 seconds if an effect was successfully removed.",
       "category": "CareerTactic"
     },
     {
@@ -236,7 +236,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A strong heal that will restore 1800 health to your target.",
+      "description": "A strong heal that will restore 1,800 health to your target.",
       "category": "Morale"
     },
     {
@@ -266,7 +266,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Each group member within 100 feet is surrounded by a protective shield for the next 10 seconds that will absorb up to 4500 damage from melee abilities.",
+      "description": "Each group member within 100 feet is surrounded by a protective shield for the next 10 seconds that will absorb up to 4,500 damage from melee abilities.",
       "category": "Morale"
     },
     {
@@ -281,7 +281,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -326,7 +326,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Increase the armor of all group mates within 100 feet by 1320 and resists by 504 for 10 seconds.",
+      "description": "Increase the armor of all group mates within 100 feet by 1,320 and resists by 504 for 10 seconds.",
       "category": "Morale"
     },
     {
@@ -356,7 +356,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Rune of Life, Rune of Sanctuary and Grimnir's Fury will heal the target for 132 health over 5 seconds and will restore 70 Action Points when the target is resurrected.",
+      "description": "Rune of Life, Rune of Sanctuary and Grimnir's Fury will heal the target for 48 health over 5 seconds and will restore 70 Action Points when the target is resurrected.",
       "category": "CareerTactic"
     },
     {
@@ -401,7 +401,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Each tick of Rune of Regeneration has 25% chance to increase target's armor by 1056 for 10 seconds. Additionally, 10% less armor will be bypassed when they are attacked.",
+      "description": "Each tick of Rune of Regeneration has 25% chance to increase target's armor by 1,056 for 10 seconds. Additionally, 10% less armor will be bypassed when they are attacked.",
       "category": "CareerTactic"
     },
     {
@@ -446,7 +446,7 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "When this ability is toggled on, you gain the Rune of Breaking, converting your Healing Power, Willpower, and Healing Critical Chance bonuses from items into Magic Power, Intelligence, and Magic Critical Chance.<BR><BR>When this ability is toggled off, you gain the Rune of Balance, converting your Magic Power, Intelligence, and Magic Critical Chance bonuses from items into Healing Power, Willpower, and Healing Critical Chance.",
+      "description": "When this ability is toggled on, you gain the Rune of Breaking, converting your Healing Power, Willpower, and Healing Critical Chance bonuses from items into Magic Power, Intelligence, and Magic Critical Chance.<br><br>When this ability is toggled off, you gain the Rune of Balance, converting your Magic Power, Intelligence, and Magic Critical Chance bonuses from items into Healing Power, Willpower, and Healing Critical Chance.",
       "category": "Ability"
     },
     {
@@ -476,7 +476,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Inflicts 600 damage to the target and reduces their Action Points by 200.",
+      "description": "Deal 600 damage to target. Lower target's AP by 200.",
       "category": "Morale"
     },
     {
@@ -491,7 +491,7 @@
       "incant": "3.0s cast",
       "cooldown": "6s cooldown",
       "note": "Only usable on Dead Players",
-      "description": "Restores life to a slain ally, reviving them with 20% of their health.",
+      "description": "Resurrect target friendly dead player and restore 20% of their health.",
       "category": "Ability"
     },
     {
@@ -521,7 +521,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Self Heal for 1200 then an additional 2403 health over 9 seconds.",
+      "description": "Self Heal for 1,200 then an additional 2,403 health over 9 seconds.",
       "category": "Morale"
     },
     {
@@ -536,7 +536,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You call upon a regenerative rune, restoring 1755 health over 15 seconds to your target.",
+      "description": "Heals for 1,500 life over 15 seconds",
       "category": "Ability"
     },
     {
@@ -551,7 +551,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A rune which ruptures the ground underfoot, knocking back targets within 30 feet of you. Monsters will be knocked down.",
+      "description": "Knockbacks targets within 30 feet of you. Monsters will be knocked down.",
       "category": "Ability"
     },
     {
@@ -581,7 +581,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Your target suffers 900 damage over 9 seconds, and you are healed for half of the damage dealt.",
+      "description": "Your target suffers 900 damage over 9 seconds, and you are healed for a half of the damage dealt.",
       "category": "Morale"
     },
     {
@@ -656,7 +656,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Removes the cooldown of Rune of Cleansing, but increases the cost to 40 Action Points.",
+      "description": "Cooldown on Rune of Cleansing is removed and the cost increased to 40 Action Points.",
       "category": "CareerTactic"
     },
     {
@@ -731,8 +731,27 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Deals 310 Elemental damage to your target and heals your Defensive target for the damage dealt.",
-      "category": "Ability"
+      "description": "Deals 232 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 232 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 239 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 247 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 255 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 263 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 271 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 279 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 285 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 293 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 301 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 309 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 317 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 325 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 332 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 340 Elemental damage to your target and heals your Defensive target for the damage dealt.",
+        "Deals 348 Elemental damage to your target and heals your Defensive target for the damage dealt."
+      ],
+      "path": "a"
     },
     {
       "id": 1633,
@@ -761,8 +780,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "Wounds your target for 245 Elemental damage and Staggers the target for 9 seconds, preventing all actions unless they're damaged.",
-      "category": "Ability"
+      "description": "Wounds your target for 225 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+      "category": "Ability",
+      "descriptions": [
+        "Wounds your target for 225 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 232 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 240 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 247 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 255 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 262 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 270 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 277 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 285 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 292 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 300 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 307 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 315 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 322 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 330 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged.",
+        "Wounds your target for 337 Elemental damage and Staggers the target for 6 seconds, preventing all actions unless they're damaged."
+      ],
+      "path": "a"
     },
     {
       "id": 1648,
@@ -777,7 +815,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "Deals 800 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "Deals 800 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 824 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 852 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 880 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 904 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 932 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 960 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 984 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 1,012 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 1,040 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 1,064 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 1,092 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 1,120 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 1,144 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 1,172 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt.",
+        "Deals 1,200 damage to all enemies within 30 feet and then heals all group members within 100 feet for all damage dealt."
+      ],
+      "path": "a"
     },
     {
       "id": 1635,
@@ -836,8 +893,27 @@
       "incant": "6.0s cast",
       "cooldown": "11s cooldown",
       "note": "",
-      "description": "Channeled. Deals 1323 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
-      "category": "Ability"
+      "description": "Channeled. Deals 1,050 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+      "category": "Ability",
+      "descriptions": [
+        "Channeled. Deals 1,050 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,085 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,120 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,155 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,190 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,225 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,260 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,295 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,330 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,365 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,400 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,435 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,470 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,505 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,540 Elemental damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,575 Elemental damage over 6 seconds. 100% chance to be setback while casting."
+      ],
+      "path": "b"
     },
     {
       "id": 1637,
@@ -866,8 +942,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "Deals 1162 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
-      "category": "Ability"
+      "description": "Deals 924 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 924 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 952 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 980 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,015 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,043 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,078 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,113 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,141 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,169 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,204 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,232 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,260 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,295 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,323 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,351 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt.",
+        "Deals 1,386 Elemental damage over 24 seconds and heals your defensive target for the amount of damage dealt."
+      ],
+      "path": "b"
     },
     {
       "id": 1649,
@@ -881,8 +976,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Heals your groupmates within 100 feet 1596 health over 15 seconds and gives 375 Action Points over 15 seconds",
-      "category": "Morale"
+      "description": "Heals your groupmates within 100 feet 1,596 health over 15 seconds and gives 375 Action Points over 15 seconds",
+      "category": "Morale",
+      "descriptions": [
+        "Heals your groupmates within 100 feet 1,596 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 1,638 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 1,698 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 1,752 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 1,800 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 1,854 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 1,914 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 1,962 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 2,016 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 2,070 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 2,118 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 2,178 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 2,232 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 2,280 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 2,334 health over 15 seconds and gives 375 Action Points over 15 seconds",
+        "Heals your groupmates within 100 feet 2,394 health over 15 seconds and gives 375 Action Points over 15 seconds"
+      ],
+      "path": "b"
     },
     {
       "id": 1640,
@@ -911,8 +1025,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "You may only have 1 Master Rune active",
-      "description": "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 146 health every 3 seconds while the Master rune is active.",
-      "category": "Ability"
+      "description": "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 140 health every 3 seconds while the Master rune is active.",
+      "category": "Ability",
+      "descriptions": [
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 140 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 144 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 148 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 153 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 158 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 163 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 168 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 172 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 176 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 181 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 186 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 191 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 196 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 200 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 204 health every 3 seconds while the Master rune is active.",
+        "Inscribes a Master rune into the ground for 30 seconds. Heals Groupmates within 100 feet of the Rune of Adamant for 209 health every 3 seconds while the Master rune is active."
+      ],
+      "path": "c"
     },
     {
       "id": 1638,
@@ -941,8 +1074,27 @@
       "incant": "2.0s cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Buffs you or a friendly player with a pulsing area of effect that deals 256 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
-      "category": "Ability"
+      "description": "Buffs you or a friendly player with a pulsing area of effect that deals 232 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Buffs you or a friendly player with a pulsing area of effect that deals 232 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 239 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 247 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 255 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 263 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 271 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 279 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 285 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 293 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 301 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 309 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 317 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 325 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 332 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 340 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds.",
+        "Buffs you or a friendly player with a pulsing area of effect that deals 348 Elemental damage every 3 seconds to all enemies within to 30 feet for 15 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1639,
@@ -957,7 +1109,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 475 damage over 10 seconds.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 475 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 490 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 505 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 522 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 537 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 552 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 570 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 585 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 600 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 617 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 632 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 647 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 665 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 680 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 695 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 712 damage over 10 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 1619,
@@ -971,7 +1142,7 @@
       "incant": "5.0s cast",
       "cooldown": "3m cooldown",
       "note": "",
-      "description": "Resurrects all fallen groupmembers within 30 feet, and does not cause Resurrection Sickness.  Anyone resurrected by this effect will regain 50% of their hit points.",
+      "description": "Resurrects all fallen groupmembers within 30 feet, and does not cause Resurrection Sickness. Anyone resurrected by this effect will regain 50% of their hit points.",
       "category": "Ability"
     },
     {
@@ -986,8 +1157,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Deals 1600 damage to all targets 40 feet in front of you.",
-      "category": "Morale"
+      "description": "Deals 1,600 damage to all targets 40 feet in front of you.",
+      "category": "Morale",
+      "descriptions": [
+        "Deals 1,600 damage to all targets 40 feet in front of you.",
+        "Deals 1,648 damage to all targets 40 feet in front of you.",
+        "Deals 1,704 damage to all targets 40 feet in front of you.",
+        "Deals 1,760 damage to all targets 40 feet in front of you.",
+        "Deals 1,808 damage to all targets 40 feet in front of you.",
+        "Deals 1,864 damage to all targets 40 feet in front of you.",
+        "Deals 1,920 damage to all targets 40 feet in front of you.",
+        "Deals 1,968 damage to all targets 40 feet in front of you.",
+        "Deals 2,024 damage to all targets 40 feet in front of you.",
+        "Deals 2,080 damage to all targets 40 feet in front of you.",
+        "Deals 2,128 damage to all targets 40 feet in front of you.",
+        "Deals 2,184 damage to all targets 40 feet in front of you.",
+        "Deals 2,240 damage to all targets 40 feet in front of you.",
+        "Deals 2,288 damage to all targets 40 feet in front of you.",
+        "Deals 2,344 damage to all targets 40 feet in front of you.",
+        "Deals 2,400 damage to all targets 40 feet in front of you."
+      ],
+      "path": "c"
     },
     {
       "id": 1586,
@@ -1001,8 +1191,27 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Your rune calls down a bolt of electricity, dealing 277 Elemental damage to your target.",
-      "category": "Ability"
+      "description": "Deals 199 Elemental damage.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 199 Elemental damage.",
+        "Deals 206 Elemental damage.",
+        "Deals 212 Elemental damage.",
+        "Deals 219 Elemental damage.",
+        "Deals 226 Elemental damage.",
+        "Deals 232 Elemental damage.",
+        "Deals 239 Elemental damage.",
+        "Deals 246 Elemental damage.",
+        "Deals 252 Elemental damage.",
+        "Deals 259 Elemental damage.",
+        "Deals 266 Elemental damage.",
+        "Deals 272 Elemental damage.",
+        "Deals 279 Elemental damage.",
+        "Deals 285 Elemental damage.",
+        "Deals 292 Elemental damage.",
+        "Deals 299 Elemental damage."
+      ],
+      "path": "a"
     },
     {
       "id": 1596,
@@ -1016,8 +1225,27 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Restores 919 health.This is a fragile spell, and will always be set back by a large amount if you are damaged while casting it.",
-      "category": "Ability"
+      "description": "Restores 750 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+      "category": "Ability",
+      "descriptions": [
+        "Restores 750 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 774 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 798 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 825 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 849 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 873 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 900 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 924 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 948 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 975 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 999 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 1,023 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 1,050 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 1,074 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 1,098 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Restores 1,125 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it."
+      ],
+      "path": "a"
     },
     {
       "id": 1594,
@@ -1031,8 +1259,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "Your rune releases a scorching blast, inflicting 234 Elemental damage to your target.",
-      "category": "Ability"
+      "description": "Deals 175 Elemental damage",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 175 Elemental damage",
+        "Deals 180 Elemental damage",
+        "Deals 186 Elemental damage",
+        "Deals 192 Elemental damage",
+        "Deals 198 Elemental damage",
+        "Deals 204 Elemental damage",
+        "Deals 210 Elemental damage",
+        "Deals 215 Elemental damage",
+        "Deals 221 Elemental damage",
+        "Deals 227 Elemental damage",
+        "Deals 233 Elemental damage",
+        "Deals 239 Elemental damage",
+        "Deals 245 Elemental damage",
+        "Deals 250 Elemental damage",
+        "Deals 256 Elemental damage",
+        "Deals 262 Elemental damage"
+      ],
+      "path": "a"
     },
     {
       "id": 1606,
@@ -1047,7 +1294,26 @@
       "cooldown": "3m cooldown",
       "note": "",
       "description": "Increases target group member's Wounds by 100 for 60 seconds. Heals target for value of HP increase.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Increases target group member's Wounds by 100 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 104 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 108 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 112 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 116 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 120 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 124 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 128 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 132 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 136 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 140 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 144 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 148 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 152 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 156 for 60 seconds. Heals target for value of HP increase.",
+        "Increases target group member's Wounds by 160 for 60 seconds. Heals target for value of HP increase."
+      ],
+      "path": "a"
     },
     {
       "id": 1591,
@@ -1061,8 +1327,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases target group member's Strength, Ballistic Skill, and Intelligence by 50 for 1 hour. The rune holder may activate to inflict 234 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
-      "category": "Ability"
+      "description": "Increases target group member's Strength, Ballistic Skill, and Intelligence by 50 for 1 hour. The rune holder may activate to inflict 175 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+      "category": "Ability",
+      "descriptions": [
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 50 for 1 hour. The rune holder may activate to inflict 175 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 52 for 1 hour. The rune holder may activate to inflict 180 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 54 for 1 hour. The rune holder may activate to inflict 186 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 56 for 1 hour. The rune holder may activate to inflict 192 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 58 for 1 hour. The rune holder may activate to inflict 198 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 60 for 1 hour. The rune holder may activate to inflict 204 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 62 for 1 hour. The rune holder may activate to inflict 210 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 64 for 1 hour. The rune holder may activate to inflict 215 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 66 for 1 hour. The rune holder may activate to inflict 221 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 68 for 1 hour. The rune holder may activate to inflict 227 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 70 for 1 hour. The rune holder may activate to inflict 233 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 72 for 1 hour. The rune holder may activate to inflict 239 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 74 for 1 hour. The rune holder may activate to inflict 245 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 76 for 1 hour. The rune holder may activate to inflict 250 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 78 for 1 hour. The rune holder may activate to inflict 256 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases target group member's Strength, Ballistic Skill, and Intelligence by 80 for 1 hour. The rune holder may activate to inflict 262 Elemental damage to a target.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time."
+      ],
+      "path": "a"
     },
     {
       "id": 1587,
@@ -1076,8 +1361,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Grungni blesses your target, restoring 295 health.",
-      "category": "Ability"
+      "description": "Heals 210 to defensive target.",
+      "category": "Ability",
+      "descriptions": [
+        "Heals 210 to defensive target.",
+        "Heals 216 to defensive target.",
+        "Heals 223 to defensive target.",
+        "Heals 231 to defensive target.",
+        "Heals 237 to defensive target.",
+        "Heals 244 to defensive target.",
+        "Heals 252 to defensive target.",
+        "Heals 258 to defensive target.",
+        "Heals 265 to defensive target.",
+        "Heals 273 to defensive target.",
+        "Heals 279 to defensive target.",
+        "Heals 286 to defensive target.",
+        "Heals 294 to defensive target.",
+        "Heals 300 to defensive target.",
+        "Heals 307 to defensive target.",
+        "Heals 315 to defensive target."
+      ],
+      "path": "a"
     },
     {
       "id": 1607,
@@ -1091,8 +1395,27 @@
       "incant": "1.0s cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "A potent rune which suppresses magic, silencing and wounding your target for 375 Elemental damage over 4 seconds.",
-      "category": "Ability"
+      "description": "Silences and wounds target for 300 Elemental damage over 4 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Silences and wounds target for 300 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 310 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 320 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 330 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 340 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 350 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 360 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 370 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 380 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 390 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 405 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 410 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 425 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 430 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 445 Elemental damage over 4 seconds.",
+        "Silences and wounds target for 450 Elemental damage over 4 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1593,
@@ -1106,8 +1429,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "Target absorbs up to 550 damage over 10 seconds. When the effect fades, the target recovers 205 health.",
-      "category": "Ability"
+      "description": "Target absorbs up to 550 damage over 10 seconds. When the effect fades, the target recovers 120 health.",
+      "category": "Ability",
+      "descriptions": [
+        "Target absorbs up to 550 damage over 10 seconds. When the effect fades, the target recovers 120 health.",
+        "Target absorbs up to 567 damage over 10 seconds. When the effect fades, the target recovers 124 health.",
+        "Target absorbs up to 585 damage over 10 seconds. When the effect fades, the target recovers 128 health.",
+        "Target absorbs up to 605 damage over 10 seconds. When the effect fades, the target recovers 132 health.",
+        "Target absorbs up to 622 damage over 10 seconds. When the effect fades, the target recovers 136 health.",
+        "Target absorbs up to 640 damage over 10 seconds. When the effect fades, the target recovers 140 health.",
+        "Target absorbs up to 660 damage over 10 seconds. When the effect fades, the target recovers 144 health.",
+        "Target absorbs up to 677 damage over 10 seconds. When the effect fades, the target recovers 148 health.",
+        "Target absorbs up to 695 damage over 10 seconds. When the effect fades, the target recovers 152 health.",
+        "Target absorbs up to 715 damage over 10 seconds. When the effect fades, the target recovers 156 health.",
+        "Target absorbs up to 732 damage over 10 seconds. When the effect fades, the target recovers 160 health.",
+        "Target absorbs up to 750 damage over 10 seconds. When the effect fades, the target recovers 164 health.",
+        "Target absorbs up to 770 damage over 10 seconds. When the effect fades, the target recovers 168 health.",
+        "Target absorbs up to 787 damage over 10 seconds. When the effect fades, the target recovers 172 health.",
+        "Target absorbs up to 805 damage over 10 seconds. When the effect fades, the target recovers 176 health.",
+        "Target absorbs up to 825 damage over 10 seconds. When the effect fades, the target recovers 180 health."
+      ],
+      "path": "b"
     },
     {
       "id": 1599,
@@ -1121,8 +1463,27 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Restores 267 health, then continues to restore 330 health over 5 seconds.",
-      "category": "Ability"
+      "description": "Restores 225 health, then continues to restore 260 health over 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Restores 225 health, then continues to restore 260 health over 5 seconds.",
+        "Restores 232 health, then continues to restore 270 health over 5 seconds.",
+        "Restores 239 health, then continues to restore 275 health over 5 seconds.",
+        "Restores 247 health, then continues to restore 285 health over 5 seconds.",
+        "Restores 254 health, then continues to restore 295 health over 5 seconds.",
+        "Restores 261 health, then continues to restore 305 health over 5 seconds.",
+        "Restores 270 health, then continues to restore 315 health over 5 seconds.",
+        "Restores 277 health, then continues to restore 320 health over 5 seconds.",
+        "Restores 284 health, then continues to restore 330 health over 5 seconds.",
+        "Restores 292 health, then continues to restore 340 health over 5 seconds.",
+        "Restores 299 health, then continues to restore 345 health over 5 seconds.",
+        "Restores 306 health, then continues to restore 355 health over 5 seconds.",
+        "Restores 315 health, then continues to restore 365 health over 5 seconds.",
+        "Restores 322 health, then continues to restore 375 health over 5 seconds.",
+        "Restores 329 health, then continues to restore 380 health over 5 seconds.",
+        "Restores 337 health, then continues to restore 390 health over 5 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1589,
@@ -1136,8 +1497,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You set your target ablaze, burning them for 610 Elemental damage over 15 seconds.",
-      "category": "Ability"
+      "description": "Deals 435 Elemental damage over 15 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 435 Elemental damage over 15 seconds.",
+        "Deals 450 Elemental damage over 15 seconds.",
+        "Deals 465 Elemental damage over 15 seconds.",
+        "Deals 480 Elemental damage over 15 seconds.",
+        "Deals 495 Elemental damage over 15 seconds.",
+        "Deals 505 Elemental damage over 15 seconds.",
+        "Deals 525 Elemental damage over 15 seconds.",
+        "Deals 535 Elemental damage over 15 seconds.",
+        "Deals 550 Elemental damage over 15 seconds.",
+        "Deals 565 Elemental damage over 15 seconds.",
+        "Deals 580 Elemental damage over 15 seconds.",
+        "Deals 595 Elemental damage over 15 seconds.",
+        "Deals 610 Elemental damage over 15 seconds.",
+        "Deals 625 Elemental damage over 15 seconds.",
+        "Deals 640 Elemental damage over 15 seconds.",
+        "Deals 655 Elemental damage over 15 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 1600,
@@ -1151,8 +1531,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increase targeted group member's Initiative and Willpower by 50 for 1 hour. The rune holder may activate it to inflict 488 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
-      "category": "Ability"
+      "description": "Increase targeted group member's Initiative and Willpower by 50 for 1 hour. The rune holder may activate it to inflict 428 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+      "category": "Ability",
+      "descriptions": [
+        "Increase targeted group member's Initiative and Willpower by 50 for 1 hour. The rune holder may activate it to inflict 428 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 52 for 1 hour. The rune holder may activate it to inflict 440 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 54 for 1 hour. The rune holder may activate it to inflict 456 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 56 for 1 hour. The rune holder may activate it to inflict 472 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 58 for 1 hour. The rune holder may activate it to inflict 484 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 60 for 1 hour. The rune holder may activate it to inflict 500 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 62 for 1 hour. The rune holder may activate it to inflict 516 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 64 for 1 hour. The rune holder may activate it to inflict 528 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 66 for 1 hour. The rune holder may activate it to inflict 540 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 68 for 1 hour. The rune holder may activate it to inflict 556 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 70 for 1 hour. The rune holder may activate it to inflict 572 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 72 for 1 hour. The rune holder may activate it to inflict 584 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 74 for 1 hour. The rune holder may activate it to inflict 600 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 76 for 1 hour. The rune holder may activate it to inflict 612 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 78 for 1 hour. The rune holder may activate it to inflict 628 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increase targeted group member's Initiative and Willpower by 80 for 1 hour. The rune holder may activate it to inflict 644 Elemental damage over 9 seconds.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time."
+      ],
+      "path": "b"
     },
     {
       "id": 1601,
@@ -1166,8 +1565,27 @@
       "incant": "1.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "Heals target for 525 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
-      "category": "Ability"
+      "description": "Heals target for 441 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+      "category": "Ability",
+      "descriptions": [
+        "Heals target for 441 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 456 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 468 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 486 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 498 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 513 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 531 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 543 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 558 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 573 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 588 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 603 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 618 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 633 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 645 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people.",
+        "Heals target for 663 life over 9 seconds, and will then bounce to and heal other allies within 30 feet of the previous target. Effect will not hit the same target more than once, and will heal up to 6 people."
+      ],
+      "path": "c"
     },
     {
       "id": 1603,
@@ -1181,8 +1599,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "Deals 189 Elemental damage to all targets within 30 feet of you.",
-      "category": "Ability"
+      "description": "Deals 150 Elemental damage to all targets within 30 feet of you.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 150 Elemental damage to all targets within 30 feet of you.",
+        "Deals 155 Elemental damage to all targets within 30 feet of you.",
+        "Deals 160 Elemental damage to all targets within 30 feet of you.",
+        "Deals 165 Elemental damage to all targets within 30 feet of you.",
+        "Deals 170 Elemental damage to all targets within 30 feet of you.",
+        "Deals 175 Elemental damage to all targets within 30 feet of you.",
+        "Deals 180 Elemental damage to all targets within 30 feet of you.",
+        "Deals 185 Elemental damage to all targets within 30 feet of you.",
+        "Deals 190 Elemental damage to all targets within 30 feet of you.",
+        "Deals 195 Elemental damage to all targets within 30 feet of you.",
+        "Deals 200 Elemental damage to all targets within 30 feet of you.",
+        "Deals 205 Elemental damage to all targets within 30 feet of you.",
+        "Deals 210 Elemental damage to all targets within 30 feet of you.",
+        "Deals 215 Elemental damage to all targets within 30 feet of you.",
+        "Deals 220 Elemental damage to all targets within 30 feet of you.",
+        "Deals 225 Elemental damage to all targets within 30 feet of you."
+      ],
+      "path": "c"
     },
     {
       "id": 1597,
@@ -1196,8 +1633,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "Deals 524 Elemental damage over 9 seconds to targets 40 feet in front of you.",
-      "category": "Ability"
+      "description": "Deals 368 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+      "category": "Ability",
+      "descriptions": [
+        "Deals 368 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 380 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 392 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 404 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 416 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 428 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 444 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 452 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 464 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 480 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 492 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 504 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 516 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 528 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 540 Elemental damage over 9 seconds to targets 40 feet in front of you.",
+        "Deals 552 Elemental damage over 9 seconds to targets 40 feet in front of you."
+      ],
+      "path": "c"
     },
     {
       "id": 1588,
@@ -1211,8 +1667,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases targeted group member's Resists by 157 for 1 hour. The rune holder may activate it to inflict 344 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
-      "category": "Ability"
+      "description": "Increases targeted group member's Resists by 157 for 1 hour. The rune holder may activate it to inflict 264 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+      "category": "Ability",
+      "descriptions": [
+        "Increases targeted group member's Resists by 157 for 1 hour. The rune holder may activate it to inflict 264 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 163 for 1 hour. The rune holder may activate it to inflict 268 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 170 for 1 hour. The rune holder may activate it to inflict 280 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 176 for 1 hour. The rune holder may activate it to inflict 288 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 182 for 1 hour. The rune holder may activate it to inflict 296 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 189 for 1 hour. The rune holder may activate it to inflict 304 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 195 for 1 hour. The rune holder may activate it to inflict 316 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 201 for 1 hour. The rune holder may activate it to inflict 324 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 207 for 1 hour. The rune holder may activate it to inflict 332 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 214 for 1 hour. The rune holder may activate it to inflict 340 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 220 for 1 hour. The rune holder may activate it to inflict 348 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 226 for 1 hour. The rune holder may activate it to inflict 360 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 233 for 1 hour. The rune holder may activate it to inflict 368 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 239 for 1 hour. The rune holder may activate it to inflict 376 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 245 for 1 hour. The rune holder may activate it to inflict 384 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time.",
+        "Increases targeted group member's Resists by 252 for 1 hour. The rune holder may activate it to inflict 396 Elemental damage over 9 seconds to all targets within 30 feet.<br>You may only give a player one Oath Rune, but players may bear multiple Oath Runes of different types at the same time."
+      ],
+      "path": "c"
     },
     {
       "id": 1604,
@@ -1226,12 +1701,30 @@
       "incant": "2.5s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Heals all groupmembers within 100 feet for 679 health.",
-      "category": "Ability"
+      "description": "Heals all groupmembers within 100 feet for 510 health.",
+      "category": "Ability",
+      "descriptions": [
+        "Heals all groupmembers within 100 feet for 510 health.",
+        "Heals all groupmembers within 100 feet for 526 health.",
+        "Heals all groupmembers within 100 feet for 542 health.",
+        "Heals all groupmembers within 100 feet for 561 health.",
+        "Heals all groupmembers within 100 feet for 577 health.",
+        "Heals all groupmembers within 100 feet for 593 health.",
+        "Heals all groupmembers within 100 feet for 612 health.",
+        "Heals all groupmembers within 100 feet for 628 health.",
+        "Heals all groupmembers within 100 feet for 644 health.",
+        "Heals all groupmembers within 100 feet for 663 health.",
+        "Heals all groupmembers within 100 feet for 679 health.",
+        "Heals all groupmembers within 100 feet for 695 health.",
+        "Heals all groupmembers within 100 feet for 714 health.",
+        "Heals all groupmembers within 100 feet for 730 health.",
+        "Heals all groupmembers within 100 feet for 746 health.",
+        "Heals all groupmembers within 100 feet for 765 health."
+      ],
+      "path": "c"
     },
-
-	{
-	  "id": 15102,
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1242,11 +1735,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1258,10 +1751,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1273,10 +1766,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1288,10 +1781,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1302,11 +1795,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1318,10 +1811,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1333,10 +1826,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1347,11 +1840,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1363,10 +1856,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1377,11 +1870,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1393,10 +1886,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1408,10 +1901,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1423,10 +1916,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1438,10 +1931,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1452,11 +1945,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1468,10 +1961,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1482,11 +1975,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1498,10 +1991,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1513,10 +2006,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1528,10 +2021,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1543,10 +2036,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1557,11 +2050,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1573,10 +2066,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1588,10 +2081,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1603,10 +2096,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1618,10 +2111,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1632,8 +2125,8 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	}
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    }
   ]
 }

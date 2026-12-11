@@ -33,36 +33,36 @@
     797,
     8584,
     8585,
-	14414,
-	14415,
-	14416,
-	15102,
-	15100,
-	15101,
-	15115,
-	15117,
-	15116,
-	15124,
-	15126,
-	15125,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    14414,
+    14415,
+    14416,
+    15102,
+    15100,
+    15101,
+    15115,
+    15117,
+    15116,
+    15124,
+    15126,
+    15125,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -146,7 +146,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Resurrects all groupmates within 30 feet. Anyone who is brought back from the dead will also be healed for 424 over 9 seconds, and they will deal 20% more damage for 10 seconds.",
+      "description": "Resurrects all groupmates within 30 feet. Anyone who is brought back from the dead will also be healed for 160 over 9 seconds, and they will deal 20% more damage for 10 seconds.",
       "category": "Morale"
     },
     {
@@ -191,7 +191,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "All opponents within 30 feet of you are knocked back, and monsters are knocked down for 2 seconds.",
+      "description": "All opponents within 30 feet of you are knocked back, and monsters are knocked down for 3 seconds.",
       "category": "Ability"
     },
     {
@@ -251,7 +251,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A strong heal that will restore 1800 health to your target.",
+      "description": "A strong heal that will restore 1,800 health to your target.",
       "category": "Morale"
     },
     {
@@ -281,7 +281,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Each group member within 100 feet is surrounded by a protective shield for the next 10 seconds that will absorb up to 4500 damage from melee abilities.",
+      "description": "Each group member within 100 feet is surrounded by a protective shield for the next 10 seconds that will absorb up to 4,500 damage from melee abilities.",
       "category": "Morale"
     },
     {
@@ -296,7 +296,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Tzeentch's Cordial will now heal an additional 220 health after the effect ends.",
+      "description": "Tzeentch's Cordial will now heal an additional 180 health after the effect ends.",
       "category": "CareerTactic"
     },
     {
@@ -356,7 +356,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Increase the armor of all group mates within 100 feet by 1518 and resists by 579 for 10 seconds.",
+      "description": "Increase the armor of all group mates within 100 feet by 1,320 and resists by 504 for 10 seconds.",
       "category": "Morale"
     },
     {
@@ -371,7 +371,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -401,7 +401,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Target must be Cursed or Hexed",
-      "description": "You call upon the power of chaos, removing one Curse or Hex from your defensive target.",
+      "description": "One Curse or Hex is removed by the chaos.",
       "category": "Ability"
     },
     {
@@ -416,7 +416,7 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "When this ability is toggled on, you are the Harbinger of Doom, converting your Healing Power, Willpower, and Healing Critical Chance bonuses from items into Magic Power, Intelligence, and Magic Critical Chance.<BR><BR>When this ability is toggled off, you are the Harbinger of Change, converting your Magic Power, Intelligence, and Magic Critical Chance bonuses from items into Healing Power, Willpower, and Healing Critical Chance.",
+      "description": "When this ability is toggled on, you are the Harbinger of Doom, converting your Healing Power, Willpower, and Healing Critical Chance bonuses from items into Magic Power, Intelligence, and Magic Critical Chance.<br><br>When this ability is toggled off, you are the Harbinger of Change, converting your Magic Power, Intelligence, and Magic Critical Chance bonuses from items into Healing Power, Willpower, and Healing Critical Chance.",
       "category": "Ability"
     },
     {
@@ -521,7 +521,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You silence disbelievers and inflict 1218 damage over 7 seconds within 30 feet around you.",
+      "description": "You silence disbelievers and inflict 1,218 damage over 7 seconds within 30 feet around you.",
       "category": "Morale"
     },
     {
@@ -551,7 +551,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Heals your target for 1700 over 15 seconds.",
+      "description": "Heals your target for 1,500 over 15 seconds.",
       "category": "Ability"
     },
     {
@@ -566,7 +566,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Reduces your target's armor by 1320 and all resistances by 504 for 15 seconds.",
+      "description": "Reduces your target's armor by 1,320 and all resistances by 504 for 15 seconds.",
       "category": "Morale"
     },
     {
@@ -596,7 +596,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Any time you are attacked, there is a 25% chance that you will absorb up to 375 damage.<BR>This effect will not trigger more than once every 3 seconds.",
+      "description": "Any time you are attacked, there is a 25% chance that you will absorb up to 375 damage.<br>This effect will not trigger more than once every 3 seconds.",
       "category": "CareerTactic"
     },
     {
@@ -611,7 +611,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Each tick of Tzeentch's Cordial has 25% chance to increase target's armor by 1056 for 10 seconds. Additionally, 10% less armor will be bypassed when they are attacked.",
+      "description": "Each tick of Tzeentch's Cordial has 25% chance to increase target's armor by 1,056 for 10 seconds. Additionally, 10% less armor will be bypassed when they are attacked.",
       "category": "CareerTactic"
     },
     {
@@ -626,7 +626,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Rituals will now pulse 150 Corporeal damage to all targets within 10 feet every 3 seconds based on Mastery level of the Ritual.",
+      "description": "Rituals will now pulse 150 Corporeal damage to all targets within {COM_1_RADI_FEET} every 3 seconds based on Mastery level of the Ritual.",
       "category": "CareerTactic"
     },
     {
@@ -671,7 +671,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Any time you directly heal someone, there is a  25% chance your offensive target will take damage equal to 25% of the healed value.",
+      "description": "Any time you directly heal someone, there is a 25% chance your offensive target will take damage equal to 25% of the healed value.",
       "category": "CareerTactic"
     },
     {
@@ -686,8 +686,27 @@
       "incant": "2.0s cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "Drains 310 health from your target, funneling 150% of the amount drained into your defensive target.",
-      "category": "Ability"
+      "description": "Drains 232 health from your target, funneling 150% of the amount drained into your defensive target.",
+      "category": "Ability",
+      "descriptions": [
+        "Drains 232 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 239 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 247 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 255 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 263 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 271 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 279 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 285 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 293 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 301 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 309 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 317 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 325 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 332 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 340 health from your target, funneling 150% of the amount drained into your defensive target.",
+        "Drains 348 health from your target, funneling 150% of the amount drained into your defensive target."
+      ],
+      "path": "a"
     },
     {
       "id": 8596,
@@ -716,13 +735,32 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "Overwhelms your opponent with power, inflicting 284 damage and Staggers the target for up to 9 seconds, preventing all actions unless they're damaged.",
-      "category": "Ability"
+      "description": "Overwhelms your opponent with power, inflicting 225 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+      "category": "Ability",
+      "descriptions": [
+        "Overwhelms your opponent with power, inflicting 225 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 232 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 240 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 247 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 255 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 262 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 270 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 277 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 285 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 292 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 300 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 307 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 315 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 322 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 330 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged.",
+        "Overwhelms your opponent with power, inflicting 337 damage and Staggers the target for up to 6 seconds, preventing all actions unless they're damaged."
+      ],
+      "path": "a"
     },
     {
       "id": 8611,
       "image": "new/5245",
-      "name": "Tzeentch's Shielding",
+      "name": "Tzeentch’s Shielding",
       "type": "Buff",
       "spec": "Path of Alchemy",
       "minrank": "31",
@@ -731,8 +769,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 5400 damage.",
-      "category": "Morale"
+      "description": "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 3,600 damage.",
+      "category": "Morale",
+      "descriptions": [
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 3,600 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 3,708 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 3,834 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 3,960 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 4,068 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 4,194 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 4,320 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 4,428 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 4,554 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 4,680 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 4,788 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 4,914 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 5,040 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 5,148 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 5,274 damage.",
+        "All group mates within 100 feet are granted 250 Action Points, and for 20 seconds, everyone will absorb up to 5,400 damage."
+      ],
+      "path": "a"
     },
     {
       "id": 8599,
@@ -762,7 +819,26 @@
       "cooldown": "30s cooldown",
       "note": "You may only have 1 Ritual active",
       "description": "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 325 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 325 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 335 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 345 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 357 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 367 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 378 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 390 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 400 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 410 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 422 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 432 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 443 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 455 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 465 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 475 damage for up to 10 seconds. Will not trigger more than once every 2 seconds.",
+        "A Ritual of dominance that lasts for 30 seconds, granting group members in the radius a 20% chance when taking damage to active a shield that will absorb 487 damage for up to 10 seconds. Will not trigger more than once every 2 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 8598,
@@ -791,8 +867,27 @@
       "incant": "6.0s cast",
       "cooldown": "11s cooldown",
       "note": "",
-      "description": "Channeled. Deals 1092 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
-      "category": "Ability"
+      "description": "Channeled. Deals 1,050 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+      "category": "Ability",
+      "descriptions": [
+        "Channeled. Deals 1,050 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,085 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,120 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,155 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,190 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,225 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,260 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,295 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,330 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,365 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,400 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,435 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,470 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,505 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,540 Corporeal damage over 6 seconds. 100% chance to be setback while casting.",
+        "Channeled. Deals 1,575 Corporeal damage over 6 seconds. 100% chance to be setback while casting."
+      ],
+      "path": "b"
     },
     {
       "id": 8597,
@@ -822,7 +917,26 @@
       "cooldown": "10s cooldown",
       "note": "",
       "description": "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 365 Corporeal damage to them.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 365 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 376 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 388 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 401 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 413 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 424 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 438 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 449 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 461 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 474 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 486 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 497 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 511 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 522 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 534 Corporeal damage to them.",
+        "Curses your target for 10 seconds so that whenever they cast a direct heal, it inflicts 547 Corporeal damage to them."
+      ],
+      "path": "b"
     },
     {
       "id": 8612,
@@ -836,8 +950,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "All groupmates within 100 feet are healed for 1596 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
-      "category": "Morale"
+      "description": "All groupmates within 100 feet are healed for 1,596 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+      "category": "Morale",
+      "descriptions": [
+        "All groupmates within 100 feet are healed for 1,596 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 1,638 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 1,698 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 1,752 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 1,800 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 1,854 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 1,914 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 1,962 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 2,016 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 2,070 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 2,118 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 2,178 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 2,232 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 2,280 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 2,334 health over 15 seconds and regain 25 Action Points every second for 15 seconds",
+        "All groupmates within 100 feet are healed for 2,394 health over 15 seconds and regain 25 Action Points every second for 15 seconds"
+      ],
+      "path": "b"
     },
     {
       "id": 8600,
@@ -852,7 +985,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Demon Spittle grows ever more corrosive and now also reduces Armor by 618 and Corporeal resistance by 236.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 618 and Corporeal resistance by 236.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 643 and Corporeal resistance by 245.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 668 and Corporeal resistance by 255.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 693 and Corporeal resistance by 264.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 717 and Corporeal resistance by 274.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 742 and Corporeal resistance by 283.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 767 and Corporeal resistance by 292.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 792 and Corporeal resistance by 302.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 816 and Corporeal resistance by 311.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 841 and Corporeal resistance by 321.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 866 and Corporeal resistance by 330.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 891 and Corporeal resistance by 340.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 915 and Corporeal resistance by 349.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 940 and Corporeal resistance by 359.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 965 and Corporeal resistance by 368.",
+        "Demon Spittle grows ever more corrosive and now also reduces Armor by 990 and Corporeal resistance by 378."
+      ],
+      "path": "c"
     },
     {
       "id": 8577,
@@ -866,8 +1018,27 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "You may only have 1 Ritual active",
-      "description": "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen,  restoring 146 health every 3 seconds to those within 100 feet of the Ritual.",
-      "category": "Ability"
+      "description": "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 140 health every 3 seconds to those within 100 feet of the Ritual.",
+      "category": "Ability",
+      "descriptions": [
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 140 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 144 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 148 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 153 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 158 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 163 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 168 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 172 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 176 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 181 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 186 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 191 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 196 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 200 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 204 health every 3 seconds to those within 100 feet of the Ritual.",
+        "A dark Ritual lasting 30 seconds that infuses your group with the souls of the fallen, restoring 209 health every 3 seconds to those within 100 feet of the Ritual."
+      ],
+      "path": "c"
     },
     {
       "id": 8601,
@@ -891,13 +1062,32 @@
       "type": "Damaging",
       "spec": "Path of Dark Rites",
       "minrank": "25",
-      "cost": "13 Action Points / Sec",
+      "cost": "25 Action Points / Sec",
       "range": "80ft range",
       "incant": "6.0s cast",
       "cooldown": "13s cooldown",
       "note": "",
-      "description": "You channel dark forces into your target and all targets within 30 feet of them, dealing 229 every 2 seconds for up to 6 seconds.",
-      "category": "Ability"
+      "description": "You channel dark forces into your target and all targets within 30 feet of them, dealing 166 every 2 seconds for up to 6 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 166 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 171 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 176 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 182 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 187 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 192 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 199 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 204 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 210 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 215 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 220 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 226 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 232 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 238 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 243 every 2 seconds for up to 6 seconds.",
+        "You channel dark forces into your target and all targets within 30 feet of them, dealing 248 every 2 seconds for up to 6 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 8602,
@@ -912,7 +1102,26 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 475 damage over 10 seconds.",
-      "category": "CareerTactic"
+      "category": "CareerTactic",
+      "descriptions": [
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 475 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 490 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 505 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 522 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 537 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 552 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 570 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 585 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 600 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 617 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 632 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 647 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 665 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 680 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 695 damage over 10 seconds.",
+        "Direct heals you cast have a 25% chance to create a shield on your target that can absorb up to 712 damage over 10 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 8579,
@@ -926,8 +1135,27 @@
       "incant": "Instant cast",
       "cooldown": "26s cooldown",
       "note": "",
-      "description": "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 172 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 2 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<BR>This spell may be toggled off to regain your movement.",
-      "category": "Ability"
+      "description": "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 125 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+      "category": "Ability",
+      "descriptions": [
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 125 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 129 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 133 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 137 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 141 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 145 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 150 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 154 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 158 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 162 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 166 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 170 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 175 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 179 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 183 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement.",
+        "You securely root yourself in place to call fourth ferocious winds for up to 6 seconds that inflict 187 damage every second to targets within 30 feet of you. The fierce winds will knock back players a short distance without granting them immunity, and will knock down monsters for 3 seconds. Targets cannot be knocked back more than once every 1.5 seconds.<br>This spell may be toggled off to regain your movement."
+      ],
+      "path": "c"
     },
     {
       "id": 8613,
@@ -941,8 +1169,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Inflicts 1200 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
-      "category": "Morale"
+      "description": "Inflicts 1,200 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+      "category": "Morale",
+      "descriptions": [
+        "Inflicts 1,200 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,236 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,278 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,320 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,356 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,398 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,440 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,476 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,518 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,560 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,596 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,638 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,680 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,716 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,758 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds.",
+        "Inflicts 1,800 damage to all targets within 30 feet of you, making heals 50% less effective on them for 10 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 8568,
@@ -956,8 +1203,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "A quick bolt of power that deals 234 Corporeal damage.",
-      "category": "Ability"
+      "description": "A quick bolt of power that deals 175 Corporeal damage.",
+      "category": "Ability",
+      "descriptions": [
+        "A quick bolt of power that deals 175 Corporeal damage.",
+        "A quick bolt of power that deals 180 Corporeal damage.",
+        "A quick bolt of power that deals 186 Corporeal damage.",
+        "A quick bolt of power that deals 192 Corporeal damage.",
+        "A quick bolt of power that deals 198 Corporeal damage.",
+        "A quick bolt of power that deals 204 Corporeal damage.",
+        "A quick bolt of power that deals 210 Corporeal damage.",
+        "A quick bolt of power that deals 215 Corporeal damage.",
+        "A quick bolt of power that deals 221 Corporeal damage.",
+        "A quick bolt of power that deals 227 Corporeal damage.",
+        "A quick bolt of power that deals 233 Corporeal damage.",
+        "A quick bolt of power that deals 239 Corporeal damage.",
+        "A quick bolt of power that deals 245 Corporeal damage.",
+        "A quick bolt of power that deals 250 Corporeal damage.",
+        "A quick bolt of power that deals 256 Corporeal damage.",
+        "A quick bolt of power that deals 262 Corporeal damage."
+      ],
+      "path": "a"
     },
     {
       "id": 8548,
@@ -971,8 +1237,27 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Power lashes out and inflicts 277 Corporeal damage.",
-      "category": "Ability"
+      "description": "Power lashes out and inflicts 199 Corporeal damage.",
+      "category": "Ability",
+      "descriptions": [
+        "Power lashes out and inflicts 199 Corporeal damage.",
+        "Power lashes out and inflicts 206 Corporeal damage.",
+        "Power lashes out and inflicts 212 Corporeal damage.",
+        "Power lashes out and inflicts 219 Corporeal damage.",
+        "Power lashes out and inflicts 226 Corporeal damage.",
+        "Power lashes out and inflicts 232 Corporeal damage.",
+        "Power lashes out and inflicts 239 Corporeal damage.",
+        "Power lashes out and inflicts 246 Corporeal damage.",
+        "Power lashes out and inflicts 252 Corporeal damage.",
+        "Power lashes out and inflicts 259 Corporeal damage.",
+        "Power lashes out and inflicts 266 Corporeal damage.",
+        "Power lashes out and inflicts 272 Corporeal damage.",
+        "Power lashes out and inflicts 279 Corporeal damage.",
+        "Power lashes out and inflicts 285 Corporeal damage.",
+        "Power lashes out and inflicts 292 Corporeal damage.",
+        "Power lashes out and inflicts 299 Corporeal damage."
+      ],
+      "path": "a"
     },
     {
       "id": 8551,
@@ -986,8 +1271,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 50.  The bearer of this Mark may also activate it like an ability to inflict 234 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
-      "category": "Ability"
+      "description": "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 50. The bearer of this Mark may also activate it like an ability to inflict 175 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+      "category": "Ability",
+      "descriptions": [
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 50. The bearer of this Mark may also activate it like an ability to inflict 175 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 52. The bearer of this Mark may also activate it like an ability to inflict 180 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 54. The bearer of this Mark may also activate it like an ability to inflict 186 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 56. The bearer of this Mark may also activate it like an ability to inflict 192 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 58. The bearer of this Mark may also activate it like an ability to inflict 198 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 60. The bearer of this Mark may also activate it like an ability to inflict 204 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 62. The bearer of this Mark may also activate it like an ability to inflict 210 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 64. The bearer of this Mark may also activate it like an ability to inflict 215 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 66. The bearer of this Mark may also activate it like an ability to inflict 221 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 68. The bearer of this Mark may also activate it like an ability to inflict 227 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 70. The bearer of this Mark may also activate it like an ability to inflict 233 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 72. The bearer of this Mark may also activate it like an ability to inflict 239 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 74. The bearer of this Mark may also activate it like an ability to inflict 245 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 76. The bearer of this Mark may also activate it like an ability to inflict 250 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 78. The bearer of this Mark may also activate it like an ability to inflict 256 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Strength, Ballistic Skill, and Intelligence by 80. The bearer of this Mark may also activate it like an ability to inflict 262 Corporeal damage.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time."
+      ],
+      "path": "a"
     },
     {
       "id": 8569,
@@ -1001,8 +1305,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A burst of chaos that restores 276 health to an ally.",
-      "category": "Ability"
+      "description": "A burst of chaos that restores 210 health to an ally.",
+      "category": "Ability",
+      "descriptions": [
+        "A burst of chaos that restores 210 health to an ally.",
+        "A burst of chaos that restores 216 health to an ally.",
+        "A burst of chaos that restores 223 health to an ally.",
+        "A burst of chaos that restores 231 health to an ally.",
+        "A burst of chaos that restores 237 health to an ally.",
+        "A burst of chaos that restores 244 health to an ally.",
+        "A burst of chaos that restores 252 health to an ally.",
+        "A burst of chaos that restores 258 health to an ally.",
+        "A burst of chaos that restores 265 health to an ally.",
+        "A burst of chaos that restores 273 health to an ally.",
+        "A burst of chaos that restores 279 health to an ally.",
+        "A burst of chaos that restores 286 health to an ally.",
+        "A burst of chaos that restores 294 health to an ally.",
+        "A burst of chaos that restores 300 health to an ally.",
+        "A burst of chaos that restores 307 health to an ally.",
+        "A burst of chaos that restores 315 health to an ally."
+      ],
+      "path": "a"
     },
     {
       "id": 8566,
@@ -1016,8 +1339,27 @@
       "incant": "2.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Heals your target for 883 health.This is a fragile spell, and will always be set back by a large amount if you are damaged while casting it.",
-      "category": "Ability"
+      "description": "Heals your target for 750 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+      "category": "Ability",
+      "descriptions": [
+        "Heals your target for 750 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 774 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 798 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 825 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 849 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 873 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 900 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 924 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 948 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 975 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 999 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 1,023 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 1,050 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 1,074 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 1,098 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it.",
+        "Heals your target for 1,125 health.<br>This is a fragile spell, and will sometimes be set back by a small amount if you are damaged while casting it."
+      ],
+      "path": "a"
     },
     {
       "id": 8561,
@@ -1032,7 +1374,26 @@
       "cooldown": "3m cooldown",
       "note": "",
       "description": "Increases target's Wounds by 100 for 60 seconds and then heals the recipient for the amount increased.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Increases target's Wounds by 100 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 104 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 108 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 112 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 116 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 120 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 124 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 128 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 132 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 136 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 140 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 144 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 148 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 152 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 156 for 60 seconds and then heals the recipient for the amount increased.",
+        "Increases target's Wounds by 160 for 60 seconds and then heals the recipient for the amount increased."
+      ],
+      "path": "a"
     },
     {
       "id": 8553,
@@ -1046,8 +1407,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Inflicts 610 Corporeal damage over 15 seconds.",
-      "category": "Ability"
+      "description": "Inflicts 435 Corporeal damage over 15 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Inflicts 435 Corporeal damage over 15 seconds.",
+        "Inflicts 450 Corporeal damage over 15 seconds.",
+        "Inflicts 465 Corporeal damage over 15 seconds.",
+        "Inflicts 480 Corporeal damage over 15 seconds.",
+        "Inflicts 495 Corporeal damage over 15 seconds.",
+        "Inflicts 505 Corporeal damage over 15 seconds.",
+        "Inflicts 525 Corporeal damage over 15 seconds.",
+        "Inflicts 535 Corporeal damage over 15 seconds.",
+        "Inflicts 550 Corporeal damage over 15 seconds.",
+        "Inflicts 565 Corporeal damage over 15 seconds.",
+        "Inflicts 580 Corporeal damage over 15 seconds.",
+        "Inflicts 595 Corporeal damage over 15 seconds.",
+        "Inflicts 610 Corporeal damage over 15 seconds.",
+        "Inflicts 625 Corporeal damage over 15 seconds.",
+        "Inflicts 640 Corporeal damage over 15 seconds.",
+        "Inflicts 655 Corporeal damage over 15 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 8564,
@@ -1061,8 +1441,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "For the next 10 seconds, your target will absorb up to 550 damage. When the effect fades they will regain 186 health.",
-      "category": "Ability"
+      "description": "For the next 10 seconds, your target will absorb up to 550 damage. When the effect fades they will regain 120 health.",
+      "category": "Ability",
+      "descriptions": [
+        "For the next 10 seconds, your target will absorb up to 550 damage. When the effect fades they will regain 120 health.",
+        "For the next 10 seconds, your target will absorb up to 567 damage. When the effect fades they will regain 124 health.",
+        "For the next 10 seconds, your target will absorb up to 585 damage. When the effect fades they will regain 128 health.",
+        "For the next 10 seconds, your target will absorb up to 605 damage. When the effect fades they will regain 132 health.",
+        "For the next 10 seconds, your target will absorb up to 622 damage. When the effect fades they will regain 136 health.",
+        "For the next 10 seconds, your target will absorb up to 640 damage. When the effect fades they will regain 140 health.",
+        "For the next 10 seconds, your target will absorb up to 660 damage. When the effect fades they will regain 144 health.",
+        "For the next 10 seconds, your target will absorb up to 677 damage. When the effect fades they will regain 148 health.",
+        "For the next 10 seconds, your target will absorb up to 695 damage. When the effect fades they will regain 152 health.",
+        "For the next 10 seconds, your target will absorb up to 715 damage. When the effect fades they will regain 156 health.",
+        "For the next 10 seconds, your target will absorb up to 732 damage. When the effect fades they will regain 160 health.",
+        "For the next 10 seconds, your target will absorb up to 750 damage. When the effect fades they will regain 164 health.",
+        "For the next 10 seconds, your target will absorb up to 770 damage. When the effect fades they will regain 168 health.",
+        "For the next 10 seconds, your target will absorb up to 787 damage. When the effect fades they will regain 172 health.",
+        "For the next 10 seconds, your target will absorb up to 805 damage. When the effect fades they will regain 176 health.",
+        "For the next 10 seconds, your target will absorb up to 825 damage. When the effect fades they will regain 180 health."
+      ],
+      "path": "b"
     },
     {
       "id": 8565,
@@ -1076,8 +1475,27 @@
       "incant": "1.0s cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "Inflicts 375 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
-      "category": "Ability"
+      "description": "Inflicts 300 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+      "category": "Ability",
+      "descriptions": [
+        "Inflicts 300 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 310 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 320 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 330 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 340 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 350 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 360 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 370 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 380 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 390 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 405 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 410 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 425 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 430 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 445 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic.",
+        "Inflicts 450 Corporeal damage over 4 seconds and silences the target, preventing them from using any magic."
+      ],
+      "path": "b"
     },
     {
       "id": 8556,
@@ -1091,8 +1509,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases a groupmember's Initiative and Willpower by 50.  The bearer of this Mark may activate it like an ability to inflict 552 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
-      "category": "Ability"
+      "description": "Increases a groupmember's Initiative and Willpower by 50. The bearer of this Mark may activate it like an ability to inflict 435 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+      "category": "Ability",
+      "descriptions": [
+        "Increases a groupmember's Initiative and Willpower by 50. The bearer of this Mark may activate it like an ability to inflict 435 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 52. The bearer of this Mark may activate it like an ability to inflict 447 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 54. The bearer of this Mark may activate it like an ability to inflict 462 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 56. The bearer of this Mark may activate it like an ability to inflict 477 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 58. The bearer of this Mark may activate it like an ability to inflict 492 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 60. The bearer of this Mark may activate it like an ability to inflict 504 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 62. The bearer of this Mark may activate it like an ability to inflict 522 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 64. The bearer of this Mark may activate it like an ability to inflict 534 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 66. The bearer of this Mark may activate it like an ability to inflict 549 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 68. The bearer of this Mark may activate it like an ability to inflict 564 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 70. The bearer of this Mark may activate it like an ability to inflict 579 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 72. The bearer of this Mark may activate it like an ability to inflict 591 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 74. The bearer of this Mark may activate it like an ability to inflict 609 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 76. The bearer of this Mark may activate it like an ability to inflict 621 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 78. The bearer of this Mark may activate it like an ability to inflict 636 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases a groupmember's Initiative and Willpower by 80. The bearer of this Mark may activate it like an ability to inflict 651 Corporeal damage over 9 seconds.<br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time."
+      ],
+      "path": "b"
     },
     {
       "id": 8549,
@@ -1106,8 +1543,27 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Restores 258 health to an ally, and then restores an additional 315 health over 5 seconds.",
-      "category": "Ability"
+      "description": "Restores 225 health to an ally, and then restores an additional 260 health over 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "Restores 225 health to an ally, and then restores an additional 260 health over 5 seconds.",
+        "Restores 232 health to an ally, and then restores an additional 270 health over 5 seconds.",
+        "Restores 239 health to an ally, and then restores an additional 275 health over 5 seconds.",
+        "Restores 247 health to an ally, and then restores an additional 285 health over 5 seconds.",
+        "Restores 254 health to an ally, and then restores an additional 295 health over 5 seconds.",
+        "Restores 261 health to an ally, and then restores an additional 305 health over 5 seconds.",
+        "Restores 270 health to an ally, and then restores an additional 315 health over 5 seconds.",
+        "Restores 277 health to an ally, and then restores an additional 320 health over 5 seconds.",
+        "Restores 284 health to an ally, and then restores an additional 330 health over 5 seconds.",
+        "Restores 292 health to an ally, and then restores an additional 340 health over 5 seconds.",
+        "Restores 299 health to an ally, and then restores an additional 345 health over 5 seconds.",
+        "Restores 306 health to an ally, and then restores an additional 355 health over 5 seconds.",
+        "Restores 315 health to an ally, and then restores an additional 365 health over 5 seconds.",
+        "Restores 322 health to an ally, and then restores an additional 375 health over 5 seconds.",
+        "Restores 329 health to an ally, and then restores an additional 380 health over 5 seconds.",
+        "Restores 337 health to an ally, and then restores an additional 390 health over 5 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 8552,
@@ -1121,8 +1577,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "Pains washes over enemies within 30 feet of you, inflicting 189 Corporeal damage.",
-      "category": "Ability"
+      "description": "Pains washes over enemies within 30 feet of you, inflicting 150 Corporeal damage.",
+      "category": "Ability",
+      "descriptions": [
+        "Pains washes over enemies within 30 feet of you, inflicting 150 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 155 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 160 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 165 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 170 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 175 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 180 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 185 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 190 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 195 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 200 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 205 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 210 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 215 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 220 Corporeal damage.",
+        "Pains washes over enemies within 30 feet of you, inflicting 225 Corporeal damage."
+      ],
+      "path": "c"
     },
     {
       "id": 8560,
@@ -1136,8 +1611,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases all your groupmember's resistances by 157.  The bearer of this Mark may activate it to inflict 342 Corporeal damage over 9 seconds to all targets within  30 feet.<br> A player may only bear a single Mark at a time, and all of your Marks will fade if you die.",
-      "category": "Ability"
+      "description": "Increases all your groupmember's resistances by 157. The bearer of this Mark may activate it to inflict 264 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+      "category": "Ability",
+      "descriptions": [
+        "Increases all your groupmember's resistances by 157. The bearer of this Mark may activate it to inflict 264 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 163. The bearer of this Mark may activate it to inflict 270 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 170. The bearer of this Mark may activate it to inflict 279 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 176. The bearer of this Mark may activate it to inflict 288 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 182. The bearer of this Mark may activate it to inflict 297 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 189. The bearer of this Mark may activate it to inflict 306 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 195. The bearer of this Mark may activate it to inflict 315 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 201. The bearer of this Mark may activate it to inflict 324 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 207. The bearer of this Mark may activate it to inflict 333 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 214. The bearer of this Mark may activate it to inflict 342 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 220. The bearer of this Mark may activate it to inflict 351 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 226. The bearer of this Mark may activate it to inflict 360 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 233. The bearer of this Mark may activate it to inflict 369 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 239. The bearer of this Mark may activate it to inflict 375 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 245. The bearer of this Mark may activate it to inflict 384 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time.",
+        "Increases all your groupmember's resistances by 252. The bearer of this Mark may activate it to inflict 396 Corporeal damage over 9 seconds to all targets within 30 feet. <br>You may only give a player one Mark, but players may bear multiple Marks of different types at the same time."
+      ],
+      "path": "c"
     },
     {
       "id": 8557,
@@ -1151,8 +1645,27 @@
       "incant": "1.0s cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 153 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
-      "category": "Ability"
+      "description": "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 441 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+      "category": "Ability",
+      "descriptions": [
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 441 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 456 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 468 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 486 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 498 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 513 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 531 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 543 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 558 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 573 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 588 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 603 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 618 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 633 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 645 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies.",
+        "A bolt of healing energy which instantly leaps to allies within 30 feet of the last affected, restoring 663 health over 9 seconds. This effect will only pass through each target once, and will affect up to 6 allies."
+      ],
+      "path": "c"
     },
     {
       "id": 8562,
@@ -1166,8 +1679,27 @@
       "incant": "2.5s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "All group members within 100 feet of you are healed for 643.",
-      "category": "Ability"
+      "description": "All group members within 100 feet of you are healed for 510.",
+      "category": "Ability",
+      "descriptions": [
+        "All group members within 100 feet of you are healed for 510.",
+        "All group members within 100 feet of you are healed for 526.",
+        "All group members within 100 feet of you are healed for 542.",
+        "All group members within 100 feet of you are healed for 561.",
+        "All group members within 100 feet of you are healed for 577.",
+        "All group members within 100 feet of you are healed for 593.",
+        "All group members within 100 feet of you are healed for 612.",
+        "All group members within 100 feet of you are healed for 628.",
+        "All group members within 100 feet of you are healed for 644.",
+        "All group members within 100 feet of you are healed for 663.",
+        "All group members within 100 feet of you are healed for 679.",
+        "All group members within 100 feet of you are healed for 695.",
+        "All group members within 100 feet of you are healed for 714.",
+        "All group members within 100 feet of you are healed for 730.",
+        "All group members within 100 feet of you are healed for 746.",
+        "All group members within 100 feet of you are healed for 765."
+      ],
+      "path": "c"
     },
     {
       "id": 8563,
@@ -1181,11 +1713,30 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "Spews a vile mixture over everything 40 feet in front of you, dealing 456 Corporeal damage over 9 seconds to all opponents.",
-      "category": "Ability"
+      "description": "Spews a vile mixture over everything 40 feet in front of you, dealing 360 Corporeal damage over 9 seconds to all opponents.",
+      "category": "Ability",
+      "descriptions": [
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 360 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 368 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 380 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 396 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 404 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 416 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 432 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 440 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 452 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 468 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 476 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 488 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 504 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 512 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 524 Corporeal damage over 9 seconds to all opponents.",
+        "Spews a vile mixture over everything 40 feet in front of you, dealing 540 Corporeal damage over 9 seconds to all opponents."
+      ],
+      "path": "c"
     },
-	{
-	  "id": 14415,
+    {
+      "id": 14415,
       "image": "new/23404",
       "name": "Cleanse War Engine",
       "type": "Buff",
@@ -1197,10 +1748,10 @@
       "cooldown": "20s cooldown",
       "note": "Only usable on Siege Engines ",
       "description": "Siege Targetted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14414,
+      "category": "Ability"
+    },
+    {
+      "id": 14414,
       "image": "new/23414",
       "name": "Reinforce War Engine",
       "type": "Buff",
@@ -1212,10 +1763,10 @@
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
       "description": "You heal the ram for 750 health over the next 5 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14416,
+      "category": "Ability"
+    },
+    {
+      "id": 14416,
       "image": "new/23415",
       "name": "Shield the Skies",
       "type": "Buff",
@@ -1226,11 +1777,11 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "Ranged siege engines will deal 90% of the normal damage to you. You will also protect two other groupmates within 40 feet. Only one effect of this type may be on a player at a time.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 15102,
+      "description": "Ranged siege engines will deal 90% of the normal damage to you. You will also protect two other group mates within 40 feet. Only one effect of this type may be on a player at a time.",
+      "category": "Ability"
+    },
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1241,11 +1792,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1257,10 +1808,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1272,10 +1823,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1287,10 +1838,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1301,11 +1852,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1317,10 +1868,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1332,10 +1883,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1346,11 +1897,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1362,10 +1913,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1376,11 +1927,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1392,10 +1943,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1407,10 +1958,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1422,10 +1973,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1437,10 +1988,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1451,11 +2002,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1467,10 +2018,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1481,11 +2032,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1497,10 +2048,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1512,10 +2063,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1527,10 +2078,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1542,10 +2093,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1556,11 +2107,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1572,10 +2123,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -1587,10 +2138,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -1602,10 +2153,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -1617,10 +2168,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -1631,8 +2182,8 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	}
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    }
   ]
 }

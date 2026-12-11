@@ -58,36 +58,36 @@
     9314,
     14123,
     505,
-	14418,
-	14419,
-	14420,
-	15102,
-	15100,
-	15101,
-	15115,
-	15117,
-	15116,
-	15124,
-	15126,
-	15125,
-	15120,
-	15119,
-	15118,
-	15122,
-	15121,
-	15123,
-	15113,
-	15114,
-	15112,
-	15105,
-	15104,
-	15103,
-	15111,
-	15110,
-	15109,
-	15106,
-	15107,
-	15108
+    14418,
+    14419,
+    14420,
+    15102,
+    15100,
+    15101,
+    15115,
+    15117,
+    15116,
+    15124,
+    15126,
+    15125,
+    15120,
+    15119,
+    15118,
+    15122,
+    15121,
+    15123,
+    15113,
+    15114,
+    15112,
+    15105,
+    15104,
+    15103,
+    15111,
+    15110,
+    15109,
+    15106,
+    15107,
+    15108
   ],
   "mastery": {
     "a": {
@@ -185,7 +185,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "The magic infusing your armor springs to life, further increasing your armor by 990 and restoring 2400 health over 20 seconds.",
+      "description": "The magic infusing your armor springs to life, further increasing your armor by 990 and restoring 2,400 health over 20 seconds.",
       "category": "Morale"
     },
     {
@@ -245,7 +245,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Taken aback by your seething contempt, up to 4 enemies within 30 feet are rooted in place, making them unable to move for 10 seconds.  Rooted targets have a 50% chance to break free when they suffer damage.",
+      "description": "Taken aback by your seething contempt, up to 4 enemies within 30 feet are rooted in place, making them unable to move for 5 seconds. Rooted targets have a 50% chance to break free when they suffer damage.",
       "category": "Ability"
     },
     {
@@ -260,7 +260,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You challenge all opponents in front of you, making monsters hate you more. While challenged, your opponents will deal only 70% damage to everyone other than you. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
+      "description": "You challenge all opponents in front of you, forcing monsters to attack you. While challenged, your opponents will deal only 70% damage to everyone other than you. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
       "category": "Ability"
     },
     {
@@ -275,7 +275,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "Both you and your target are held tightly in place for 10 seconds, and neither one of you can move.<BR>This effect cannot be dispelled or broken.",
+      "description": "Both you and your target are held tightly in place for 10 seconds, and neither one of you can move.<br>This effect can not be dispelled or broken.",
       "category": "Morale"
     },
     {
@@ -365,7 +365,7 @@
       "incant": "Instant cast",
       "cooldown": "1.5s cooldown",
       "note": "",
-      "description": "The Witch King has tasked you with watching over one of your pitiful allies. You gain 5 Hatred whenever an enemy dares to attack your protected ally. <BR>This effect can not occur more than once per second.",
+      "description": "The Witch King has tasked you with watching over one of your pitiful allies. You gain 5 Hatred whenever an enemy dares to attack your protected ally. <br>This effect can not occur more than once per second.",
       "category": "Ability"
     },
     {
@@ -380,7 +380,7 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A powerful melee attack that reduces your target's armor by 1056 and deals 900 damage over 15 seconds.",
+      "description": "A powerful melee attack that reduces armor by 1,056 and deals 900 damage over 15 seconds",
       "category": "Morale"
     },
     {
@@ -500,7 +500,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Reduce AP cost of Loathing abilities based on your current Health level.<BR> With 75-51% Health: Reduce cost by 25%. <BR> With 50-26% Health: Reduce cost by 50%.<BR> With 25-0% Health: Reduce cost by 75%.",
+      "description": "Reduce AP cost of Loathing abilities based on your current Health level.<br> With 75-51% Health: Reduce cost by 25%. <br> With 50-26% Health: Reduce cost by 50%.<br> With 25-0% Health: Reduce cost by 75%.",
       "category": "CareerTactic"
     },
     {
@@ -515,7 +515,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds.  You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<BR><BR>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
+      "description": "You run away from the battle in a mad panic, increasing your run speed by 30 for 10 seconds. You immediately lose all of your action points, any career mechanic points, and your Morale will begin to drop, and you will not begin to regain action points until 10 seconds have passed.<br><br>You can use this ability again to cancel the effect early, but you will still remain panicked and will not regain action points for the full duration.",
       "category": "Ability"
     },
     {
@@ -560,7 +560,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Only usable on other players",
-      "description": "You defend one of your groupmates and try to take attacks meant for them.  As long as you are within 30 feet of them, any damage that they suffer will be split evenly between the two of you, and 35% of all hate that they cause will be redirected to you.",
+      "description": "You defend one of your groupmates and try to take attacks meant for them. As long as you are within 30 feet of them, any damage that they suffer will be split evenly between the two of you, and 35% of all hate that they cause will be redirected to you.",
       "category": "Ability"
     },
     {
@@ -605,7 +605,7 @@
       "incant": "12s cast",
       "cooldown": "No cooldown",
       "note": "Requires Shield",
-      "description": "You focus your defenses against enemy fire, increasing your chances to dodge and disrupt by 45% for 12 seconds. You will also defend all allies behind you, up to 50 feet away, increasing their chances to dodge and disrupt by 15% as long as they remain at your back. Allies may have this effect stacked on them up to 3 times.<BR>This effect will end if you break your concentration, or run out of action points.",
+      "description": "You focus your defenses against enemy fire, increasing your chances to dodge and disrupt by 45% for 12 seconds. You will also defend all allies behind you, up to 50 feet away, increasing their chances to dodge and disrupt by 15% as long as they remain at your back. Allies may have this effect stacked on them up to 3 times.<br>This effect will end if you break your concentration, or run out of action points.",
       "category": "Ability"
     },
     {
@@ -830,7 +830,7 @@
       "incant": "3.0s cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You repeatedly attack all enemies in a line in front of you, inflicting 300 damage every second for 3 seconds, up to 65 feet away, for as long as you maintain your concentration.",
+      "description": "Repeatedly attack all enemies in a line in front of you, inflicting 300 damage every second for 3 seconds, up to 65 feet away.",
       "category": "Morale"
     },
     {
@@ -905,7 +905,7 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Target must have an Enchantment",
-      "description": "You shatter one Enchantment from your enemy and deal 348 damage.",
+      "description": "You shatter one Enchantment from your enemy and deal 75 damage.",
       "category": "Ability"
     },
     {
@@ -935,7 +935,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Gain 10 Hate each time an enemy critically hits you.<BR> This effect can only trigger once every second.",
+      "description": "Gain 10 Hate each time an enemy critically hits you.<br> This effect can only trigger once every second.",
       "category": "CareerTactic"
     },
     {
@@ -965,7 +965,7 @@
       "incant": "Instant cast",
       "cooldown": "15s cooldown",
       "note": "",
-      "description": "You enrage your opponent, interrupting any currently building abilities and making monsters hate you more. While taunted your opponent will take 30% more damage from your attacks. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
+      "description": "You enrage your opponent, interrupting any currently building abilities and forcing monsters to attack you. While taunted your opponent will take 30% more damage from your attacks. This effect will fade after 15 seconds or after your opponent has hit you 3 times.",
       "category": "Ability"
     },
     {
@@ -1010,7 +1010,7 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A basic throwing attack that inflicts 104 damage. Has a chance to deal 703 damage to a severely wounded target if you are behind them.",
+      "description": "A basic throwing attack that inflicts 75 damage. Has a chance to deal 674 damage to a severely wounded target if you are behind them.",
       "category": "Ability"
     },
     {
@@ -1070,8 +1070,27 @@
       "incant": "3.0s cast",
       "cooldown": "8s cooldown",
       "note": "",
-      "description": "A flurry of blows that inflicts 283 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
-      "category": "Ability"
+      "description": "A flurry of blows that inflicts 62 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+      "category": "Ability",
+      "descriptions": [
+        "A flurry of blows that inflicts 62 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 64 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 66 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 68 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 70 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 72 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 75 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 77 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 79 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 81 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 83 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 85 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 87 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 89 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 91 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate.",
+        "A flurry of blows that inflicts 93 damage every half second for 3 seconds. Any of these hits that critical will restore 10 Hate."
+      ],
+      "path": "a"
     },
     {
       "id": 9366,
@@ -1087,21 +1106,6 @@
       "note": "",
       "description": "Increase chance to critically hit by 15% for 5 seconds whenever you expend Hate to attack.",
       "category": "CareerTactic"
-    },
-    {
-      "id": 2888,
-      "image": "new/10964",
-      "name": "Malignant Strike!",
-      "type": "Hex",
-      "spec": "Path of Malice",
-      "minrank": "25",
-      "cost": "25 Action Points",
-      "range": "5ft range",
-      "incant": "Instant cast",
-      "cooldown": "20s cooldown",
-      "note": "Requires Great Weapon",
-      "description": "An overwhelming attack which deals 194 damage and knocks the victim down for 3 seconds.",
-      "category": "Ability"
     },
     {
       "id": 9367,
@@ -1130,8 +1134,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Costs 30 Hatred<br>Requires Great Weapon",
-      "description": "A great cleave that strikes all targets 40 feet in front of you for 523 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
-      "category": "Ability"
+      "description": "A great cleave that strikes all targets 40 feet in front of you for 250 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A great cleave that strikes all targets 40 feet in front of you for 250 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 258 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 266 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 275 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 283 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 291 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 300 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 308 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 316 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 325 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 333 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 341 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 350 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 358 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 366 damage and making them 10% more likely to be critically hit by others for 5 seconds.",
+        "A great cleave that strikes all targets 40 feet in front of you for 375 damage and making them 10% more likely to be critically hit by others for 5 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9387,
@@ -1145,8 +1168,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "You spread a wave of malicious loathing  towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 1600 damage over 15 seconds.",
-      "category": "Morale"
+      "description": "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 1,600 damage over 15 seconds.",
+      "category": "Morale",
+      "descriptions": [
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 1,600 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 1,645 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 1,700 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 1,760 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 1,805 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 1,860 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 1,920 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 1,965 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 2,020 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 2,080 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 2,125 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 2,180 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 2,240 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 2,285 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 2,340 damage over 15 seconds.",
+        "You spread a wave of malicious loathing towards all the peons 40 feet in front of you. So searing is this hate that those in your path move 40% slower and suffer 2,400 damage over 15 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9354,
@@ -1160,7 +1202,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Hateful Strike will now increase your Toughness for 20 seconds based on your Hate.<BR> With 30 Hate: Increase Toughness by 15%. <BR> With 60 Hate: Increase Toughness by 30%. <BR> With 90 Hate: Increase Toughness by 45%.",
+      "description": "Hateful Strike will now increase your Toughness for 20 seconds based on your Hate.<br> With 30 Hate: Increase Toughness by 15%. <br> With 60 Hate: Increase Toughness by 30%. <br> With 90 Hate: Increase Toughness by 45%.",
       "category": "CareerTactic"
     },
     {
@@ -1175,8 +1217,27 @@
       "incant": "10s cast",
       "cooldown": "30s cooldown",
       "note": "Requires Shield",
-      "description": "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 126 damage and gain 5 Hatred.",
-      "category": "Ability"
+      "description": "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 125 damage and gain 5 Hatred.",
+      "category": "Ability",
+      "descriptions": [
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 125 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 129 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 133 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 137 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 141 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 145 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 150 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 154 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 158 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 162 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 166 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 170 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 175 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 179 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 183 damage and gain 5 Hatred.",
+        "You ready your blade and defiantly raise your shield to increase your Block rate by 50% for up to 10 seconds. Any time you block during this time you will lash out at your attacker for 187 damage and gain 5 Hatred."
+      ],
+      "path": "b"
     },
     {
       "id": 9369,
@@ -1205,23 +1266,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "A great wave spreads 40 feet in front of you, inflicting 284 damage and reducing movement by 40% for 10 seconds.",
-      "category": "Ability"
-    },
-    {
-      "id": 2745,
-      "image": "new/22704",
-      "name": "Shielded by Hate",
-      "type": "Defensive",
-      "spec": "Path of Loathing",
-      "minrank": "27",
-      "cost": "Tactic",
-      "range": "Self",
-      "incant": "Passive",
-      "cooldown": "No cooldown",
-      "note": "",
-      "description": "Your chance to Block is increased by 1% per 10 Hatred.",
-      "category": "CareerTactic"
+      "description": "A great wave spreads 40 feet in front of you, inflicting 200 damage and reducing movement by 40% for 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A great wave spreads 40 feet in front of you, inflicting 200 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 206 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 213 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 220 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 226 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 233 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 240 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 246 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 253 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 260 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 266 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 273 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 280 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 286 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 293 damage and reducing movement by 40% for 10 seconds.",
+        "A great wave spreads 40 feet in front of you, inflicting 300 damage and reducing movement by 40% for 10 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 2746,
@@ -1235,8 +1300,28 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 618 and you will become less likely to be Critically hit depending on your Hatred.  With 30 Hate: 15% less likely to be Critically hit.  With 60 Hate: 30% less likely to be Critically hit. With 90 Hate: 45% less likely to be Critically hit.",
-      "category": "Ability"
+      "description": "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 618 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+      "category": "Ability",
+      "clientId": 9346,
+      "descriptions": [
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 618 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 643 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 668 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 693 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 717 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 742 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 767 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 792 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 816 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 841 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 866 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 891 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 915 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 940 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 965 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit.",
+        "Your intense fury allows you to shrug off the greatest of hits. For 10 seconds your Armor is increased by 990 and you will become less likely to be Critically hit depending on your Hatred. <br> With 30 Hate: 15% less likely to be Critically hit. <br> With 60 Hate: 30% less likely to be Critically hit.<br> With 90 Hate: 45% less likely to be Critically hit."
+      ],
+      "path": "b"
     },
     {
       "id": 9386,
@@ -1251,7 +1336,26 @@
       "cooldown": "60s cooldown",
       "note": "",
       "description": "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 800 health.",
-      "category": "Morale"
+      "category": "Morale",
+      "descriptions": [
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 800 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 824 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 852 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 880 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 904 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 932 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 960 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 984 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 1,012 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 1,040 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 1,064 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 1,092 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 1,120 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 1,144 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 1,172 health.",
+        "Khaine's favor shines on those with strength and skill, so for the next 10 seconds anytime anyone in your group blocks an attack, each group member within 100 feet regains 1,200 health."
+      ],
+      "path": "b"
     },
     {
       "id": 9371,
@@ -1280,8 +1384,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Costs 20 Hatred",
-      "description": "A particularly insulting strike that deals 423 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
-      "category": "Ability"
+      "description": "A particularly insulting strike that deals 150 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A particularly insulting strike that deals 150 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 155 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 160 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 165 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 170 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 175 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 180 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 185 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 190 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 195 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 200 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 205 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 210 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 215 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 220 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds.",
+        "A particularly insulting strike that deals 225 damage and causes your target to spend an additional 20 Action Points whenever they activate an ability for the next 10 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9373,
@@ -1310,7 +1433,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "",
-      "description": "For up to 10 seconds your superior training allows you to easily Parry the next 4 attacks made against you. Any defense made in this time will restore Action Points to everyone in your group within 100 feet of you based on your Hatred.<br>  With 30 Hate: Restores 5 AP.<br>  With 60 Hate: Restores 10 AP.<br>  With 90 Hate: Restores 15 AP",
+      "description": "For up to 10 seconds your superior training allows you to easily Parry the next 4 attacks made against you. Any defense made in this time will restore Action Points to everyone in your group within 100 feet of you based on your Hatred. <br> With 30 Hate: Restores 5 AP. <br> With 60 Hate: Restores 10 AP.<br> With 90 Hate: Restores 15 AP",
       "category": "Ability"
     },
     {
@@ -1340,8 +1463,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "Costs 10 Hatred every 3 seconds.",
-      "description": "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 290 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
-      "category": "Ability"
+      "description": "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 250 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+      "category": "Ability",
+      "descriptions": [
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 250 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 258 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 266 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 275 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 283 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 291 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 300 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 308 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 316 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 325 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 333 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 341 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 350 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 358 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 366 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate.",
+        "You focus your Hatred inward, cursing yourself for your weakness, and force yourself to march on by recovering 375 health every 3 seconds for up to 30 seconds. This effect will end if you run out of Hate."
+      ],
+      "path": "c"
     },
     {
       "id": 9388,
@@ -1355,8 +1497,27 @@
       "incant": "Instant cast",
       "cooldown": "60s cooldown",
       "note": "",
-      "description": "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1200 damage and are Silenced for 5 seconds.",
-      "category": "Morale"
+      "description": "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,200 damage and are Silenced for 5 seconds.",
+      "category": "Morale",
+      "descriptions": [
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,200 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,236 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,278 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,320 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,356 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,398 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,440 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,476 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,518 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,560 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,596 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,638 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,680 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,716 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,758 damage and are Silenced for 5 seconds.",
+        "A fierce curse in the Witch Kings name brings overwhelming pain to those who hear it. Opponents within 30 feet of you receive 1,800 damage and are Silenced for 5 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9335,
@@ -1370,8 +1531,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Costs 20 Hatred",
-      "description": "A merciless attack that weakens your target, dealing 423 damage and reducing their Toughness by 75 for 20 seconds.",
-      "category": "Ability"
+      "description": "A merciless attack that weakens your target, dealing 150 damage and reducing their Toughness by 75 for 20 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A merciless attack that weakens your target, dealing 150 damage and reducing their Toughness by 75 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 155 damage and reducing their Toughness by 78 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 160 damage and reducing their Toughness by 81 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 165 damage and reducing their Toughness by 84 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 170 damage and reducing their Toughness by 87 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 175 damage and reducing their Toughness by 90 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 180 damage and reducing their Toughness by 93 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 185 damage and reducing their Toughness by 96 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 190 damage and reducing their Toughness by 99 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 195 damage and reducing their Toughness by 102 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 200 damage and reducing their Toughness by 105 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 205 damage and reducing their Toughness by 108 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 210 damage and reducing their Toughness by 111 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 215 damage and reducing their Toughness by 114 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 220 damage and reducing their Toughness by 117 for 20 seconds.",
+        "A merciless attack that weakens your target, dealing 225 damage and reducing their Toughness by 120 for 20 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9320,
@@ -1385,8 +1565,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A piercing blow that deals 373 damage and ignores 25% of your target's armor.",
-      "category": "Ability"
+      "description": "A piercing blow that deals 100 damage and ignores 25% of your target's armor.",
+      "category": "Ability",
+      "descriptions": [
+        "A piercing blow that deals 100 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 103 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 106 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 110 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 113 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 116 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 120 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 123 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 126 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 130 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 133 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 136 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 140 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 143 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 146 damage and ignores 25% of your target's armor.",
+        "A piercing blow that deals 150 damage and ignores 25% of your target's armor."
+      ],
+      "path": "a"
     },
     {
       "id": 9323,
@@ -1400,8 +1599,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Costs 30 Hatred",
-      "description": "A sweeping strike that rakes across targets up to 25 feet in front of you for 351 damage",
-      "category": "Ability"
+      "description": "A sweeping strike that rakes across targets up to 25 feet in front of you for 150 damage",
+      "category": "Ability",
+      "descriptions": [
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 150 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 155 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 160 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 165 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 170 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 175 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 180 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 185 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 190 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 195 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 200 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 205 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 210 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 215 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 220 damage",
+        "A sweeping strike that rakes across targets up to 25 feet in front of you for 225 damage"
+      ],
+      "path": "a"
     },
     {
       "id": 9329,
@@ -1415,8 +1633,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Improves with Hatred",
-      "description": "Cuts open a vicious wound, dealing 373 damage and weakens the victim's armor based on Hatred. With 25 Hate: Armor reduced by 200.  With 50 Hate: Armor reduced by 400. With 75 Hate: Armor reduced by 600. With 100 Hate: Armor reduced by 800.",
-      "category": "Ability"
+      "description": "Cuts open a vicious wound, dealing 100 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 200. <br> With 50 Hate: Armor reduced by 400.<br> With 75 Hate: Armor reduced by 600.<br> With 100 Hate: Armor reduced by 800.",
+      "category": "Ability",
+      "descriptions": [
+        "Cuts open a vicious wound, dealing 100 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 200. <br> With 50 Hate: Armor reduced by 400.<br> With 75 Hate: Armor reduced by 600.<br> With 100 Hate: Armor reduced by 800.",
+        "Cuts open a vicious wound, dealing 103 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 208. <br> With 50 Hate: Armor reduced by 416.<br> With 75 Hate: Armor reduced by 624.<br> With 100 Hate: Armor reduced by 832.",
+        "Cuts open a vicious wound, dealing 106 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 216. <br> With 50 Hate: Armor reduced by 432.<br> With 75 Hate: Armor reduced by 648.<br> With 100 Hate: Armor reduced by 864.",
+        "Cuts open a vicious wound, dealing 110 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 224. <br> With 50 Hate: Armor reduced by 448.<br> With 75 Hate: Armor reduced by 672.<br> With 100 Hate: Armor reduced by 896.",
+        "Cuts open a vicious wound, dealing 113 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 232. <br> With 50 Hate: Armor reduced by 464.<br> With 75 Hate: Armor reduced by 696.<br> With 100 Hate: Armor reduced by 928.",
+        "Cuts open a vicious wound, dealing 116 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 240. <br> With 50 Hate: Armor reduced by 480.<br> With 75 Hate: Armor reduced by 720.<br> With 100 Hate: Armor reduced by 960.",
+        "Cuts open a vicious wound, dealing 120 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 248. <br> With 50 Hate: Armor reduced by 496.<br> With 75 Hate: Armor reduced by 744.<br> With 100 Hate: Armor reduced by 992.",
+        "Cuts open a vicious wound, dealing 123 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 256. <br> With 50 Hate: Armor reduced by 512.<br> With 75 Hate: Armor reduced by 768.<br> With 100 Hate: Armor reduced by 1,024.",
+        "Cuts open a vicious wound, dealing 126 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 264. <br> With 50 Hate: Armor reduced by 528.<br> With 75 Hate: Armor reduced by 792.<br> With 100 Hate: Armor reduced by 1,056.",
+        "Cuts open a vicious wound, dealing 130 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 272. <br> With 50 Hate: Armor reduced by 544.<br> With 75 Hate: Armor reduced by 816.<br> With 100 Hate: Armor reduced by 1,088.",
+        "Cuts open a vicious wound, dealing 133 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 280. <br> With 50 Hate: Armor reduced by 560.<br> With 75 Hate: Armor reduced by 840.<br> With 100 Hate: Armor reduced by 1,120.",
+        "Cuts open a vicious wound, dealing 136 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 288. <br> With 50 Hate: Armor reduced by 576.<br> With 75 Hate: Armor reduced by 864.<br> With 100 Hate: Armor reduced by 1,152.",
+        "Cuts open a vicious wound, dealing 140 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 296. <br> With 50 Hate: Armor reduced by 592.<br> With 75 Hate: Armor reduced by 888.<br> With 100 Hate: Armor reduced by 1,184.",
+        "Cuts open a vicious wound, dealing 143 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 304. <br> With 50 Hate: Armor reduced by 608.<br> With 75 Hate: Armor reduced by 912.<br> With 100 Hate: Armor reduced by 1,216.",
+        "Cuts open a vicious wound, dealing 146 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 312. <br> With 50 Hate: Armor reduced by 624.<br> With 75 Hate: Armor reduced by 936.<br> With 100 Hate: Armor reduced by 1,248.",
+        "Cuts open a vicious wound, dealing 150 damage and weakens the victim's armor based on Hatred.<br> With 25 Hate: Armor reduced by 320. <br> With 50 Hate: Armor reduced by 640.<br> With 75 Hate: Armor reduced by 960.<br> With 100 Hate: Armor reduced by 1,280."
+      ],
+      "path": "a"
     },
     {
       "id": 9318,
@@ -1430,8 +1667,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 645 damage over 10 seconds.",
-      "category": "Ability"
+      "description": "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 165 damage over 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 165 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 170 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 175 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 180 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 190 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 195 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 200 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 205 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 210 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 215 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 220 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 225 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 235 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 240 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 245 damage over 10 seconds.",
+        "A maiming strike that allows you to further toy with your opponent by reducing their movement speed by 40% and dealing 250 damage over 10 seconds."
+      ],
+      "path": "a"
     },
     {
       "id": 9321,
@@ -1445,8 +1701,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Requires Block",
-      "description": "A fierce strike that slams your opponent to the ground, dealing 423 damage and knocking them down for 2 seconds or more based on Hate.   With 30 Hate: Knocks down for 3 seconds.  With 60 Hate: Knocks down for 4 seconds. With 90 Hate: Knocks down for 5 seconds.",
-      "category": "Ability"
+      "description": "A fierce strike that slams your opponent to the ground, dealing 150 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A fierce strike that slams your opponent to the ground, dealing 150 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 155 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 160 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 165 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 170 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 175 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 180 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 185 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 190 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 195 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 200 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 205 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 210 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 215 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 220 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds.",
+        "A fierce strike that slams your opponent to the ground, dealing 225 damage and knocking them down for 2 seconds or more based on Hate. <br> With 30 Hate: Knocks down for 3 seconds. <br> With 60 Hate: Knocks down for 4 seconds.<br> With 90 Hate: Knocks down for 5 seconds."
+      ],
+      "path": "b"
     },
     {
       "id": 9315,
@@ -1460,8 +1735,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A vindictive blow that deals 348 damage and builds double threat.",
-      "category": "Ability"
+      "description": "A vindictive blow that deals 75 damage and builds double threat.",
+      "category": "Ability",
+      "descriptions": [
+        "A vindictive blow that deals 75 damage and builds double threat.",
+        "A vindictive blow that deals 77 damage and builds double threat.",
+        "A vindictive blow that deals 80 damage and builds double threat.",
+        "A vindictive blow that deals 82 damage and builds double threat.",
+        "A vindictive blow that deals 85 damage and builds double threat.",
+        "A vindictive blow that deals 87 damage and builds double threat.",
+        "A vindictive blow that deals 90 damage and builds double threat.",
+        "A vindictive blow that deals 92 damage and builds double threat.",
+        "A vindictive blow that deals 95 damage and builds double threat.",
+        "A vindictive blow that deals 97 damage and builds double threat.",
+        "A vindictive blow that deals 100 damage and builds double threat.",
+        "A vindictive blow that deals 102 damage and builds double threat.",
+        "A vindictive blow that deals 105 damage and builds double threat.",
+        "A vindictive blow that deals 107 damage and builds double threat.",
+        "A vindictive blow that deals 110 damage and builds double threat.",
+        "A vindictive blow that deals 112 damage and builds double threat."
+      ],
+      "path": "b"
     },
     {
       "id": 9316,
@@ -1475,8 +1769,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 348 damage and increase your Toughness by 75 for 20 seconds and will recover health based on your Hate and damage inflicted.Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet.   With 30 Hate: Recovers 25% of damage inflicted. With 60 Hate: Recovers 50% of damage inflicted. With 90 Hate: Recovers 75% of damage inflicted.",
-      "category": "Ability"
+      "description": "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 75 damage and increase your Toughness by 75 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+      "category": "Ability",
+      "descriptions": [
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 75 damage and increase your Toughness by 75 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 77 damage and increase your Toughness by 78 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 80 damage and increase your Toughness by 81 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 82 damage and increase your Toughness by 84 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 85 damage and increase your Toughness by 87 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 87 damage and increase your Toughness by 90 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 90 damage and increase your Toughness by 93 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 92 damage and increase your Toughness by 96 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 95 damage and increase your Toughness by 99 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 97 damage and increase your Toughness by 102 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 100 damage and increase your Toughness by 105 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 102 damage and increase your Toughness by 108 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 105 damage and increase your Toughness by 111 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 107 damage and increase your Toughness by 114 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 110 damage and increase your Toughness by 117 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted.",
+        "The pathetic display of fighting skill shown by your opponent instills an even greater urge to destroy them. You lash out for 112 damage and increase your Toughness by 120 for 20 seconds and will recover health based on your Hate and damage inflicted.<br>Your Dark Protector will regain health and receive increased Toughness if they are within 50 feet. <br> With 30 Hate: Recovers 25% of damage inflicted.<br> With 60 Hate: Recovers 50% of damage inflicted. <br> With 90 Hate: Recovers 75% of damage inflicted."
+      ],
+      "path": "b"
     },
     {
       "id": 9328,
@@ -1490,8 +1803,27 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "",
-      "description": "An overwhelming blow that deals 423 damage and will knockback your target based on your Hate.<br>  With 30 Hate: Medium Knockback.<br>  With 60 Hate: Long Knockback.<br>  With 90 Hate: Very Long Knockback.",
-      "category": "Ability"
+      "description": "An overwhelming blow that deals 150 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+      "category": "Ability",
+      "descriptions": [
+        "An overwhelming blow that deals 150 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 155 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 160 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 165 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 170 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 175 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 180 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 185 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 190 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 195 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 200 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 205 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 210 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 215 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 220 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback.",
+        "An overwhelming blow that deals 225 damage and will knockback your target based on your Hate.<br> With 30 Hate: Medium Knockback. <br> With 60 Hate: Long Knockback.<br> With 90 Hate: Very Long Knockback."
+      ],
+      "path": "b"
     },
     {
       "id": 9333,
@@ -1505,8 +1837,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Improves with Hatred",
-      "description": "A heartless attack that inflicts 348 damage and target's Critical hit chance will be reduced based on your Hate.<br>  With 25 Hate: Critical chance reduced 5%.<br>  With 50 Hate: Critical chance reduced 10%.<br>  With 75 Hate: Critical chance reduced 15%.<br>  With 100 Hate: Critical chance reduced 20%.",
-      "category": "Ability"
+      "description": "A heartless attack that inflicts 75 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+      "category": "Ability",
+      "descriptions": [
+        "A heartless attack that inflicts 75 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 77 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 80 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 82 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 85 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 87 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 90 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 92 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 95 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 97 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 100 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 102 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 105 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 107 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 110 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%.",
+        "A heartless attack that inflicts 112 damage and target's Critical hit chance will be reduced based on your Hate.<br> With 25 Hate: Critical chance reduced 5%. <br> With 50 Hate: Critical chance reduced 10%.<br> With 75 Hate: Critical chance reduced 15%.<br> With 100 Hate: Critical chance reduced 20%."
+      ],
+      "path": "b"
     },
     {
       "id": 9336,
@@ -1521,7 +1872,26 @@
       "cooldown": "10s cooldown",
       "note": "Costs 15 Hatred",
       "description": "Your overwhelming hate shields you from up to 625 damage over 10 seconds.",
-      "category": "Ability"
+      "category": "Ability",
+      "descriptions": [
+        "Your overwhelming hate shields you from up to 625 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 645 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 665 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 687 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 707 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 727 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 750 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 770 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 790 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 812 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 832 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 852 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 875 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 895 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 915 damage over 10 seconds.",
+        "Your overwhelming hate shields you from up to 937 damage over 10 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9317,
@@ -1535,8 +1905,27 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "A vile attack that crushes your target's will to live, inflicting 348 damage and lowering their Intelligence and Willpower by 25 for 20 seconds. This effect can be stacked up to 3 times.",
-      "category": "Ability"
+      "description": "A vile attack that crushes your target's will to live, inflicting 75 damage and lowering their Intelligence and Willpower by 25 for 20 seconds. This effect can be stacked up to 3 times.",
+      "category": "Ability",
+      "descriptions": [
+        "A vile attack that crushes your target's will to live, inflicting 75 damage and lowering their Intelligence and Willpower by 25 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 77 damage and lowering their Intelligence and Willpower by 26 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 80 damage and lowering their Intelligence and Willpower by 27 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 82 damage and lowering their Intelligence and Willpower by 28 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 85 damage and lowering their Intelligence and Willpower by 29 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 87 damage and lowering their Intelligence and Willpower by 30 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 90 damage and lowering their Intelligence and Willpower by 31 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 92 damage and lowering their Intelligence and Willpower by 32 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 95 damage and lowering their Intelligence and Willpower by 33 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 97 damage and lowering their Intelligence and Willpower by 34 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 100 damage and lowering their Intelligence and Willpower by 35 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 102 damage and lowering their Intelligence and Willpower by 36 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 105 damage and lowering their Intelligence and Willpower by 37 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 107 damage and lowering their Intelligence and Willpower by 38 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 110 damage and lowering their Intelligence and Willpower by 39 for 20 seconds. This effect can be stacked up to 3 times.",
+        "A vile attack that crushes your target's will to live, inflicting 112 damage and lowering their Intelligence and Willpower by 40 for 20 seconds. This effect can be stacked up to 3 times."
+      ],
+      "path": "c"
     },
     {
       "id": 9331,
@@ -1550,8 +1939,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Costs 30 Hatred",
-      "description": "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 150 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
-      "category": "Ability"
+      "description": "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 75 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 75 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 77 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 80 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 82 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 85 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 87 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 90 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 92 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 95 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 97 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 100 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 102 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 105 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 107 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 110 damage and their chance to Block and Parry is reduced by 10% for 15 seconds.",
+        "A bone chilling howl that strikes fear in all opponents 30 feet from you. Those affected suffer 112 damage and their chance to Block and Parry is reduced by 10% for 15 seconds."
+      ],
+      "path": "c"
     },
     {
       "id": 9327,
@@ -1565,8 +1973,27 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "",
-      "description": "A surge of malevolence slams into your foe dealing 398 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br>  With 30 Hate: Reduce AP by 10.<br>  With 60 Hate: Reduce AP by 20.<br>  With 90 Hate: Reduce AP by 30.",
-      "category": "Ability"
+      "description": "A surge of malevolence slams into your foe dealing 125 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+      "category": "Ability",
+      "descriptions": [
+        "A surge of malevolence slams into your foe dealing 125 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 129 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 133 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 137 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 141 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 145 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 150 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 154 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 158 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 162 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 166 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 170 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 175 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 179 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 183 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30.",
+        "A surge of malevolence slams into your foe dealing 187 damage and interrupting them. Will also reduce your opponent's Action Points based on your Hate.<br> With 30 Hate: Reduce AP by 10. <br> With 60 Hate: Reduce AP by 20.<br> With 90 Hate: Reduce AP by 30."
+      ],
+      "path": "c"
     },
     {
       "id": 9324,
@@ -1580,8 +2007,27 @@
       "incant": "Instant cast",
       "cooldown": "5s cooldown",
       "note": "Improves with Hatred",
-      "description": "A vicious blow to the head that deals 373 damage and increases the Strength by 75 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet.<br>  With 25 Hate: Willpower increased by 75.<br>  With 50 Hate: Willpower increased by 150.<br>  With 75 Hate: Willpower increased by 225.<br>  With 100 Hate: Willpower increased by 300.",
-      "category": "Ability"
+      "description": "A vicious blow to the head that deals 100 damage and increases the Strength by 75 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 75. <br> With 50 Hate: Willpower increased by 150.<br> With 75 Hate: Willpower increased by 225.<br> With 100 Hate: Willpower increased by 300.",
+      "category": "Ability",
+      "descriptions": [
+        "A vicious blow to the head that deals 100 damage and increases the Strength by 75 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 75. <br> With 50 Hate: Willpower increased by 150.<br> With 75 Hate: Willpower increased by 225.<br> With 100 Hate: Willpower increased by 300.",
+        "A vicious blow to the head that deals 103 damage and increases the Strength by 78 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 78. <br> With 50 Hate: Willpower increased by 156.<br> With 75 Hate: Willpower increased by 234.<br> With 100 Hate: Willpower increased by 312.",
+        "A vicious blow to the head that deals 106 damage and increases the Strength by 81 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 81. <br> With 50 Hate: Willpower increased by 162.<br> With 75 Hate: Willpower increased by 243.<br> With 100 Hate: Willpower increased by 324.",
+        "A vicious blow to the head that deals 110 damage and increases the Strength by 84 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 84. <br> With 50 Hate: Willpower increased by 168.<br> With 75 Hate: Willpower increased by 252.<br> With 100 Hate: Willpower increased by 336.",
+        "A vicious blow to the head that deals 113 damage and increases the Strength by 87 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 87. <br> With 50 Hate: Willpower increased by 174.<br> With 75 Hate: Willpower increased by 261.<br> With 100 Hate: Willpower increased by 348.",
+        "A vicious blow to the head that deals 116 damage and increases the Strength by 90 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 90. <br> With 50 Hate: Willpower increased by 180.<br> With 75 Hate: Willpower increased by 270.<br> With 100 Hate: Willpower increased by 360.",
+        "A vicious blow to the head that deals 120 damage and increases the Strength by 93 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 93. <br> With 50 Hate: Willpower increased by 186.<br> With 75 Hate: Willpower increased by 279.<br> With 100 Hate: Willpower increased by 372.",
+        "A vicious blow to the head that deals 123 damage and increases the Strength by 96 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 96. <br> With 50 Hate: Willpower increased by 192.<br> With 75 Hate: Willpower increased by 288.<br> With 100 Hate: Willpower increased by 384.",
+        "A vicious blow to the head that deals 126 damage and increases the Strength by 99 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 99. <br> With 50 Hate: Willpower increased by 198.<br> With 75 Hate: Willpower increased by 297.<br> With 100 Hate: Willpower increased by 396.",
+        "A vicious blow to the head that deals 130 damage and increases the Strength by 102 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 102. <br> With 50 Hate: Willpower increased by 204.<br> With 75 Hate: Willpower increased by 306.<br> With 100 Hate: Willpower increased by 408.",
+        "A vicious blow to the head that deals 133 damage and increases the Strength by 105 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 105. <br> With 50 Hate: Willpower increased by 210.<br> With 75 Hate: Willpower increased by 315.<br> With 100 Hate: Willpower increased by 420.",
+        "A vicious blow to the head that deals 136 damage and increases the Strength by 108 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 108. <br> With 50 Hate: Willpower increased by 216.<br> With 75 Hate: Willpower increased by 324.<br> With 100 Hate: Willpower increased by 432.",
+        "A vicious blow to the head that deals 140 damage and increases the Strength by 111 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 111. <br> With 50 Hate: Willpower increased by 222.<br> With 75 Hate: Willpower increased by 333.<br> With 100 Hate: Willpower increased by 444.",
+        "A vicious blow to the head that deals 143 damage and increases the Strength by 114 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 114. <br> With 50 Hate: Willpower increased by 228.<br> With 75 Hate: Willpower increased by 342.<br> With 100 Hate: Willpower increased by 456.",
+        "A vicious blow to the head that deals 146 damage and increases the Strength by 117 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 117. <br> With 50 Hate: Willpower increased by 234.<br> With 75 Hate: Willpower increased by 351.<br> With 100 Hate: Willpower increased by 468.",
+        "A vicious blow to the head that deals 150 damage and increases the Strength by 120 and also increasing Willpower based on Hatred for the next 20 seconds.<br>Your Dark Protector will receive increased Strength and Willpower if they are within 50 feet. <br> With 25 Hate: Willpower increased by 120. <br> With 50 Hate: Willpower increased by 240.<br> With 75 Hate: Willpower increased by 360.<br> With 100 Hate: Willpower increased by 480."
+      ],
+      "path": "c"
     },
     {
       "id": 9342,
@@ -1595,11 +2041,30 @@
       "incant": "Instant cast",
       "cooldown": "10s cooldown",
       "note": "Costs 15 Hatred<br>Requires Block or Parry",
-      "description": "A retaliatory strike that that slowly cuts through your foe for 915 damage over 10 seconds.",
-      "category": "Ability"
-    },    
-	{
-	  "id": 14419,
+      "description": "A retaliatory strike that that slowly cuts through your foe for 525 damage over 10 seconds.",
+      "category": "Ability",
+      "descriptions": [
+        "A retaliatory strike that that slowly cuts through your foe for 525 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 540 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 555 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 575 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 590 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 610 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 630 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 645 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 660 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 680 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 695 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 715 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 735 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 750 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 765 damage over 10 seconds.",
+        "A retaliatory strike that that slowly cuts through your foe for 785 damage over 10 seconds."
+      ],
+      "path": "a"
+    },
+    {
+      "id": 14419,
       "image": "new/23413",
       "name": "Modify War Engine",
       "type": "Buff",
@@ -1610,11 +2075,11 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "You shield the Ram absorbing 1500 damage over the next 30 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14420,
+      "description": "You shield the Ram absorbing 1,500 damage over the next 30 seconds.",
+      "category": "Ability"
+    },
+    {
+      "id": 14420,
       "image": "new/23402",
       "name": "Bulwark",
       "type": "Healing",
@@ -1626,10 +2091,10 @@
       "cooldown": "5m cooldown",
       "note": "Only usable on Doors",
       "description": "Repairs a friendly keep door for 5% of it's total health over 15 seconds.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 14418,
+      "category": "Ability"
+    },
+    {
+      "id": 14418,
       "image": "new/23405",
       "name": "Deflect Oil",
       "type": "Buff",
@@ -1638,13 +2103,13 @@
       "cost": "No AP Cost",
       "range": "Self",
       "incant": "15s cast",
-      "cooldown": "5m cooldown",
+      "cooldown": "30s cooldown",
       "note": "",
       "description": "10% reduction in damage taken by Oil siege engines. You will also protect two other group mates within 30 feet. Only one effect of this type may be on a player at a time.",
-      "category": "Ability"	  
-	},
-	{
-	  "id": 15102,
+      "category": "Ability"
+    },
+    {
+      "id": 15102,
       "image": "new/22736",
       "name": "Aethyric Insight",
       "type": "Buff",
@@ -1655,11 +2120,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15100,
+      "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15100,
       "image": "new/22736",
       "name": "Aethyric Pandemonium",
       "type": "Buff",
@@ -1671,10 +2136,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15101,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15101,
       "image": "new/22736",
       "name": "Aethyric Ward",
       "type": "Buff",
@@ -1686,10 +2151,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Daemon monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	
-	},
-	{
-	  "id": 15115,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15115,
       "image": "new/22725",
       "name": "Apotheosis of Flesh",
       "type": "Buff",
@@ -1701,10 +2166,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15117,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15117,
       "image": "new/22725",
       "name": "Apotheosis of Mind",
       "type": "Buff",
@@ -1715,11 +2180,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15116,
+      "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15116,
       "image": "new/22725",
       "name": "Apotheosis of Spirit",
       "type": "Buff",
@@ -1731,10 +2196,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Magical Beast, Dragonoid, and Forest Spirit monsters, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15124,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15124,
       "image": "new/22718",
       "name": "Benediction of Morr",
       "type": "Buff",
@@ -1746,10 +2211,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15126,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15126,
       "image": "new/22718",
       "name": "Benediction of the Dead",
       "type": "Buff",
@@ -1760,11 +2225,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15125,
+      "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15125,
       "image": "new/22718",
       "name": "Benediction of Winters",
       "type": "Buff",
@@ -1776,10 +2241,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You deal 5% more damage to all enemy Undead monsters, and take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15120,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15120,
       "image": "new/22731",
       "name": "Boon of Persistence",
       "type": "Buff",
@@ -1790,11 +2255,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15119,
+      "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15119,
       "image": "new/22731",
       "name": "Boon of Tenacity",
       "type": "Buff",
@@ -1806,10 +2271,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15118,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15118,
       "image": "new/22731",
       "name": "Boon of the Impalpable",
       "type": "Buff",
@@ -1821,10 +2286,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Dwarf, Elf, or Human monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15122,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15122,
       "image": "new/22716",
       "name": "Cunning Assault",
       "type": "Buff",
@@ -1836,10 +2301,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15121,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15121,
       "image": "new/22716",
       "name": "Cunning Evasion",
       "type": "Buff",
@@ -1851,10 +2316,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15123,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15123,
       "image": "new/22716",
       "name": "Cunning Stratagem",
       "type": "Buff",
@@ -1865,11 +2330,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%.  You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15113,
+      "description": "Increases your chances to defend against attacks made by enemy Skaven monsters by 5%, and increases your chance to critically hit them by 5%. You will gain 50% more experience from these enemies.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15113,
       "image": "new/22725",
       "name": "Favour of the Gods",
       "type": "Buff",
@@ -1881,10 +2346,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15114,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15114,
       "image": "new/22725",
       "name": "Favour of the Mad",
       "type": "Buff",
@@ -1895,11 +2360,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them.  As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15112,
+      "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%, and you take 5% less damage from them. As long as you are attacking a monster of this type, your abilities will cool down 2 seconds faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15112,
       "image": "new/22725",
       "name": "Favour the Daemonic",
       "type": "Buff",
@@ -1911,10 +2376,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Beastmen monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15105,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15105,
       "image": "new/22730",
       "name": "Harrier's Ken",
       "type": "Buff",
@@ -1926,10 +2391,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them. You will gain 50% more experience from these enemies.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15104,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15104,
       "image": "new/22730",
       "name": "Harrier's Pelt",
       "type": "Buff",
@@ -1941,10 +2406,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you, and you take 5% less damage from them.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15103,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15103,
       "image": "new/22730",
       "name": "Harrier's Savagery",
       "type": "Buff",
@@ -1956,10 +2421,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Animal monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15111,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15111,
       "image": "new/22729",
       "name": "Outmaneuver the Clever",
       "type": "Buff",
@@ -1970,11 +2435,11 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15110,
+      "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15110,
       "image": "new/22729",
       "name": "Outmaneuver the Cunning",
       "type": "Buff",
@@ -1986,10 +2451,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you, and any abilities used against them will cost 10% less action points.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15109,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15109,
       "image": "new/22729",
       "name": "Outmaneuver the Dim",
       "type": "Buff",
@@ -2001,10 +2466,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "You can approach 50% closer to an enemy Greenskin monster before it will attack you.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15106,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15106,
       "image": "new/22721",
       "name": "Sky Titan's Bulwark",
       "type": "Buff",
@@ -2016,10 +2481,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15107,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15107,
       "image": "new/22721",
       "name": "Sky Titan's Favor",
       "type": "Buff",
@@ -2031,10 +2496,10 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.",
-      "category": "CareerTactic"	  
-	},
-	{
-	  "id": 15108,
+      "category": "CareerTactic"
+    },
+    {
+      "id": 15108,
       "image": "new/22721",
       "name": "Sky Titan's Strength",
       "type": "Buff",
@@ -2045,8 +2510,8 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%.  As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
-      "category": "CareerTactic"	  
-	}
+      "description": "Increases your chances to defend against attacks made by enemy Ogre, Troll, and Giant monsters by 5%, and increases your chance to critically hit them by 5%. As long as you are attacking an enemy of this type, you gain Morale 25% faster.",
+      "category": "CareerTactic"
+    }
   ]
 }

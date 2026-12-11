@@ -53,9 +53,34 @@ export type Ability = {
   cooldown: string;
   note: string;
   description: string;
+  // Mastery path abilities whose numbers grow with mastery: the description at 0..15 points in `path`.
+  descriptions?: string[];
+  path?: string; // 'a' | 'b' | 'c' (a string: the data is imported JSON)
+  // The 1.4.8 client id, where the builder numbers the ability differently.
+  clientId?: number;
   category: string;
   abilityType?: AbilityType;
 };
+
+// The description for the points spent in the ability's mastery path.
+export function abilityDescription(
+  ability: Ability,
+  pathMeters: { a: number; b: number; c: number },
+): string {
+  const { descriptions, path } = ability;
+  if (
+    !descriptions ||
+    !descriptions.length ||
+    (path !== 'a' && path !== 'b' && path !== 'c')
+  ) {
+    return ability.description;
+  }
+  const points = Math.max(
+    0,
+    Math.min(descriptions.length - 1, pathMeters[path] || 0),
+  );
+  return descriptions[points];
+}
 
 export type LegacyData = {
   abilities: LegacyAbility[];
