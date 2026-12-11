@@ -108,7 +108,8 @@
         2,
         1837,
         3,
-        5
+        5,
+        1838
       ]
     },
     "c": {
@@ -224,7 +225,7 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "When you are dealt damage, there is a 25% chance that 50% of the damage is dealt to your Squig, if it is within 45 feet.",
-      "category": "Ability"
+      "category": "CareerTactic"
     },
     {
       "id": 544,
@@ -514,7 +515,7 @@
       "cooldown": "No cooldown",
       "note": "",
       "description": "A piercing arrow which deals 166 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
-      "category": "Morale",
+      "category": "Ability",
       "descriptions": [
         "A piercing arrow which deals 166 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
         "A piercing arrow which deals 171 damage to all enemies in front of you, up to 65 feet away. This ability will continue to build up even if you move.",
